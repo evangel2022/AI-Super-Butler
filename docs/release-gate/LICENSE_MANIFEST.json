@@ -1,7 +1,7 @@
 {
   "schema": "asb.release-gate.license-manifest.v1",
   "task": "ASB-RELEASE-GATE-001",
-  "generatedAt": "2026-12-18T15:11:42.018Z",
+  "generatedAt": "2026-12-18T15:32:06.275Z",
   "project": {
     "name": "AI Super Butler",
     "license": "MIT",
@@ -33,7 +33,7 @@
   "projectLicense": {
     "spdx": "MIT",
     "file": "LICENSE",
-    "sha256": "ae095a773f8bf7767c8b36ff96e98582f09d77c67f4d5b9d18f794c6293cc6c1",
+    "sha256": "9d1fb4a9097431da15f5bf52ce203bd3ba7f622e2ea21c4ab17b7825af121cd2",
     "redistribution": "MIT: retain copyright + permission notice; no trademark grant."
   },
   "npm": {

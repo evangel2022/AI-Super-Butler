@@ -1,6 +1,18 @@
 # Changelog
 
-All notable changes to AI Super Butler are recorded here. Dates are local (Asia/Shanghai). This project remains uncommitted/no Git history in this working copy; entries describe delivered working-tree milestones.
+All notable changes to AI Super Butler are recorded here. Dates are local (Asia/Shanghai). Entries before v1.0.0 describe the working-tree milestones that were published in the initial public release.
+
+## [v1.0.1] — 2026-12-18 — CI test stabilization, canonical LICENSE, public release metadata
+
+### Fixed
+- `tests/unit/p1.1-frame-pipeline.test.ts`: the silent/crashed-worker timeout test now uses a valid 120 ms timeout (FramePipeline clamps ack timeouts to ≥100 ms) and waits 260 ms. The previous 35 ms/90 ms setup passed only by scheduler luck on slower hosts and failed on fast CI runners; assertions are unchanged.
+
+### Changed
+- Root `LICENSE` is now the canonical MIT text only; the third-party-asset scope note moved to `THIRD_PARTY_NOTICES.md` so GitHub can detect the MIT license correctly. Third-party components remain under their own licenses.
+- Version metadata bumped to **1.0.1** (`package.json`, in-app diagnostics `APP_VERSION`, product stage label).
+
+### Release
+- v1.0.1 is the stable public source release; v1.0.0 remains as the initial public tag (its first CI run and rerun failed on the timing test above). No history was rewritten; fixes are a follow-up commit on `main`.
 
 ## [Unreleased] — ASB-RELEASE-GATE-001 (2026-12-18) — Public release gate closure
 

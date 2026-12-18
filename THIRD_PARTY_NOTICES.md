@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-18 (ASB-RELEASE-GATE-001). This is the human-readable summary. Authoritative per-component details, evidence URLs/files, SHA-256 and redistribution conditions: [`docs/release-gate/LICENSE_MANIFEST.json`](docs/release-gate/LICENSE_MANIFEST.json). **Complete transitive npm license texts:** [`docs/release-gate/licenses/THIRD_PARTY_NOTICES_FULL.md`](docs/release-gate/licenses/THIRD_PARTY_NOTICES_FULL.md) (160 packages, 100 deduplicated full texts; per-package copies under `docs/release-gate/licenses/npm/`). Audit narrative: [`docs/release-gate/LICENSE_AUDIT_REPORT.md`](docs/release-gate/LICENSE_AUDIT_REPORT.md). SBOM: [`docs/release-gate/sbom/asb-release-sbom.cdx.json`](docs/release-gate/sbom/asb-release-sbom.cdx.json).
 
+> **Scope of the root `LICENSE`:** `LICENSE` contains the standard MIT license terms for AI Super Butler's project code, original 3D assets and documentation. Third-party components and assets remain under their own licenses — see the per-component notices below and in the license manifest. Third-party assets are NOT relicensed under MIT.
+
 **Project code, docs, tests, original 3D models/textures:** MIT — see [LICENSE](LICENSE).
 
 ## Public release package — assets actually distributed

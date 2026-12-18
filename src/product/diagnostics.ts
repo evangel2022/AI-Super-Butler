@@ -187,8 +187,8 @@ export interface DiagnosticReport {
   notes: string[];
 }
 
-export const APP_VERSION = '1.0.0';
-export const PRODUCT_STAGE = 'G1 + P1.1 + P1.2–P1.4 · Product Readiness (ASB-PRODUCT-READINESS-001)';
+export const APP_VERSION = '1.0.1';
+export const PRODUCT_STAGE = 'G1 + P1.1 + P1.2–P1.4 · Product Readiness (ASB-PRODUCT-READINESS-001) · Public Release v1.0.1';
 const MANIFEST_URL = '/models/p1/manifest.json';
 
 export function rollupDiagnosticChecks(checks: readonly DiagnosticCheck[]): DiagnosticReport['rollup'] {

@@ -480,14 +480,18 @@ describe('P1.1 FramePipeline: failures, cleanup and resource accounting', () => 
   });
 
   it('times out a silent/crashed worker, terminates it and releases pending frames', async () => {
-    const { pipeline, worker, bitmaps, errors } = setup({ autoAck: false, timeoutMs: 35 });
+    // FramePipeline clamps the ack timeout to >= 100 ms; use a valid timeout
+    // above that floor and wait comfortably longer than it. The previous
+    // 35 ms/90 ms combination only passed by scheduler luck on slower hosts
+    // and failed deterministically on fast CI runners.
+    const { pipeline, worker, bitmaps, errors } = setup({ autoAck: false, timeoutMs: 120 });
     await pipeline.init();
     worker.crashFrames = true;
     await pipeline.submit(ticket(1), {});
     await pipeline.submit(ticket(2), {});
     await settle(2);
     expect(pipeline.getStats().inFlight).toBe(1);
-    await new Promise((resolve) => setTimeout(resolve, 90));
+    await new Promise((resolve) => setTimeout(resolve, 260));
     const stats = pipeline.getStats();
     expect(stats.state).toBe('error');
     expect(stats.timeouts).toBe(1);
