@@ -1,0 +1,12 @@
+{
+  "name": "@esbuild/win32-x64",
+  "version": "0.28.2",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/evanw/esbuild#readme",
+  "author": "Evan Wallace",
+  "description": "The Windows 64-bit binary for esbuild, a JavaScript bundler.",
+  "licenseFileSource": "npm-tarball",
+  "licenseTextId": "L-004",
+  "note": null
+}

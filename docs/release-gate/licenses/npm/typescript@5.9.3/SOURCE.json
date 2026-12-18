@@ -1,0 +1,12 @@
+{
+  "name": "typescript",
+  "version": "5.9.3",
+  "license": "Apache-2.0",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://www.typescriptlang.org/",
+  "author": "Microsoft Corp.",
+  "description": "TypeScript is a language for application scale JavaScript development",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-090",
+  "note": null
+}

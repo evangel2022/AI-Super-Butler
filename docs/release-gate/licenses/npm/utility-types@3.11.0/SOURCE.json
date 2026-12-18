@@ -1,0 +1,12 @@
+{
+  "name": "utility-types",
+  "version": "3.11.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/piotrwitek/utility-types",
+  "author": "Piotr Witek",
+  "description": "Utility Types Collection for TypeScript",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-077",
+  "note": null
+}

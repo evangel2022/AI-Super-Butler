@@ -1,0 +1,12 @@
+{
+  "name": "pathe",
+  "version": "2.0.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/unjs/pathe#readme",
+  "author": "",
+  "description": "Universal filesystem path utils",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-055",
+  "note": null
+}

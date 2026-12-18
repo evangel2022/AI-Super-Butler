@@ -1,0 +1,12 @@
+{
+  "name": "stats-gl",
+  "version": "2.4.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/RenaudRohlinger/stats-gl",
+  "author": "Renaud ROHLINGER",
+  "description": null,
+  "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+  "licenseTextId": "L-063",
+  "note": "README says \"licensed under the MIT License\"; author from package.json; no LICENSE file in npm tarball."
+}

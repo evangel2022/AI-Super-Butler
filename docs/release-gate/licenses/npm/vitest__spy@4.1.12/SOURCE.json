@@ -1,0 +1,12 @@
+{
+  "name": "@vitest/spy",
+  "version": "4.1.12",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://vitest.dev/api/mock",
+  "author": "",
+  "description": "Lightweight Jest compatible spy implementation",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-017",
+  "note": null
+}

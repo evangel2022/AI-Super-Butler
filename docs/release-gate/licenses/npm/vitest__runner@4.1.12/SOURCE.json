@@ -1,0 +1,12 @@
+{
+  "name": "@vitest/runner",
+  "version": "4.1.12",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://vitest.dev/api/advanced/runner",
+  "author": "",
+  "description": "Vitest test runner",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-017",
+  "note": null
+}

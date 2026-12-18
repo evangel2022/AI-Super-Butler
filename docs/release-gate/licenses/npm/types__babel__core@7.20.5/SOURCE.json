@@ -1,0 +1,12 @@
+{
+  "name": "@types/babel__core",
+  "version": "7.20.5",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/babel__core",
+  "author": "",
+  "description": "TypeScript definitions for @babel/core",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

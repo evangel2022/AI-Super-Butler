@@ -1,0 +1,12 @@
+{
+  "name": "expect-type",
+  "version": "1.4.0",
+  "license": "Apache-2.0",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/mmkal/expect-type#readme",
+  "author": "",
+  "description": null,
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-087",
+  "note": null
+}

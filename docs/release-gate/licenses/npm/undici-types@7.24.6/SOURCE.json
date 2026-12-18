@@ -1,0 +1,12 @@
+{
+  "name": "undici-types",
+  "version": "7.24.6",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://undici.nodejs.org",
+  "author": "",
+  "description": "A stand-alone types package for Undici",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-075",
+  "note": null
+}

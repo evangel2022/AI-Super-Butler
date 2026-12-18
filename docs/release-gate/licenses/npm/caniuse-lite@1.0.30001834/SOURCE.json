@@ -1,0 +1,12 @@
+{
+  "name": "caniuse-lite",
+  "version": "1.0.30001834",
+  "license": "CC-BY-4.0",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/browserslist/caniuse-lite#readme",
+  "author": "Ben Briggs",
+  "description": "A smaller version of caniuse-db, with only the essentials!",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-093",
+  "note": null
+}

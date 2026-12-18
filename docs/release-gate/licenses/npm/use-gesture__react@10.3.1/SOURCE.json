@@ -1,0 +1,12 @@
+{
+  "name": "@use-gesture/react",
+  "version": "10.3.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://use-gesture.netlify.app",
+  "author": "Paul Henschel",
+  "description": "React target for @use-gesture",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-015",
+  "note": null
+}

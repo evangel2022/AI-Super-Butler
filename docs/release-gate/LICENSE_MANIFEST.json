@@ -1,0 +1,2892 @@
+{
+  "schema": "asb.release-gate.license-manifest.v1",
+  "task": "ASB-RELEASE-GATE-001",
+  "generatedAt": "2026-12-18T15:11:42.018Z",
+  "project": {
+    "name": "AI Super Butler",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "repository": "https://github.com/evangel2022/AI-Super-Butler.git",
+    "note": "Repository URL supplied by user; no Git remote/push was performed."
+  },
+  "policy": "Public release package contains only assets with clear redistribution terms. Unconfirmed per-weight detector evidence -> removed. Mixkit stock footage -> excluded from public package, local QA only.",
+  "summary": {
+    "npmPackages": 160,
+    "npmProductionPackages": 65,
+    "npmLicenseCounts": {
+      "MIT": 135,
+      "Apache-2.0": 11,
+      "OFL-1.1": 2,
+      "CC-BY-4.0": 1,
+      "ISC": 9,
+      "BSD-3-Clause": 2
+    },
+    "npmCanonicalTemplateFallbacks": 6,
+    "publicModelWeights": 1,
+    "publicWasmFiles": 4,
+    "publicAssetFilesIncludingModelWasm": 58,
+    "excludedAssets": 1,
+    "localOnlyFixtures": 6,
+    "fullNoticeBundle": "docs/release-gate/licenses/THIRD_PARTY_NOTICES_FULL.md",
+    "fullNoticeBundleBytes": 451773
+  },
+  "projectLicense": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "sha256": "ae095a773f8bf7767c8b36ff96e98582f09d77c67f4d5b9d18f794c6293cc6c1",
+    "redistribution": "MIT: retain copyright + permission notice; no trademark grant."
+  },
+  "npm": {
+    "inventory": {
+      "all": "docs/release-gate/raw/pnpm-licenses-all.json",
+      "production": "docs/release-gate/raw/pnpm-licenses-prod.json",
+      "summary": "docs/release-gate/raw/npm-license-summary.json"
+    },
+    "completeNoticeBundle": "docs/release-gate/licenses/THIRD_PARTY_NOTICES_FULL.md",
+    "perPackageDir": "docs/release-gate/licenses/npm/<pkg>@<version>/",
+    "note": "All 160 installed packages have a license text in the bundle. 157 license files came from installed packages, 1 from an official npm tarball, 6 are canonical license templates because the published tarball contains no LICENSE file (provenance and attribution recorded per package; Apache-2.0 text for @mediapipe/tasks-vision + draco3d; MIT for the 4 MIT packages).",
+    "packages": [
+      {
+        "name": "@babel/code-frame",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/compat-data",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/core",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/generator",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-compilation-targets",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-globals",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-module-imports",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-module-transforms",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-plugin-utils",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-string-parser",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-validator-identifier",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helper-validator-option",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/helpers",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-002",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/parser",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-003",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/plugin-transform-react-jsx-self",
+        "version": "7.29.7",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/plugin-transform-react-jsx-source",
+        "version": "7.29.7",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/runtime",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/template",
+        "version": "7.29.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/traverse",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@babel/types",
+        "version": "7.29.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-001",
+        "note": null,
+        "author": "The Babel Team"
+      },
+      {
+        "name": "@dimforge/rapier3d-compat",
+        "version": "0.12.0",
+        "license": "Apache-2.0",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-083",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@esbuild/win32-x64",
+        "version": "0.28.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "npm-tarball",
+        "licenseTextId": "L-004",
+        "note": null,
+        "author": "Evan Wallace"
+      },
+      {
+        "name": "@fontsource-variable/manrope",
+        "version": "5.3.2",
+        "license": "OFL-1.1",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-091",
+        "note": null,
+        "author": "Google Inc."
+      },
+      {
+        "name": "@fontsource/instrument-serif",
+        "version": "5.3.1",
+        "license": "OFL-1.1",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-092",
+        "note": null,
+        "author": "Google Inc."
+      },
+      {
+        "name": "@jridgewell/gen-mapping",
+        "version": "0.3.13",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-005",
+        "note": null,
+        "author": "Justin Ridgewell"
+      },
+      {
+        "name": "@jridgewell/remapping",
+        "version": "2.3.5",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-005",
+        "note": null,
+        "author": "Justin Ridgewell"
+      },
+      {
+        "name": "@jridgewell/resolve-uri",
+        "version": "3.1.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-006",
+        "note": null,
+        "author": "Justin Ridgewell"
+      },
+      {
+        "name": "@jridgewell/sourcemap-codec",
+        "version": "1.6.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-005",
+        "note": null,
+        "author": "Justin Ridgewell"
+      },
+      {
+        "name": "@jridgewell/trace-mapping",
+        "version": "0.3.31",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-005",
+        "note": null,
+        "author": "Justin Ridgewell"
+      },
+      {
+        "name": "@mediapipe/tasks-vision",
+        "version": "0.10.17",
+        "license": "Apache-2.0",
+        "scope": "production",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-084",
+        "note": "npm metadata license Apache-2.0, author mediapipe@google.com; package tarball/README contain no LICENSE file. Apache-2.0 canonical text used (same license as MediaPipe repo).",
+        "author": "mediapipe@google.com"
+      },
+      {
+        "name": "@monogrid/gainmap-js",
+        "version": "3.7.5",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-007",
+        "note": null,
+        "author": "MONOGRID"
+      },
+      {
+        "name": "@playwright/test",
+        "version": "1.65.2",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-085",
+        "note": null,
+        "author": "Microsoft Corporation"
+      },
+      {
+        "name": "@react-three/drei",
+        "version": "10.7.9",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-008",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@react-three/fiber",
+        "version": "9.8.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-009",
+        "note": "author from package.json (Paul Henschel / pmndrs); npm tarball/README has no LICENSE text.",
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "@rolldown/pluginutils",
+        "version": "1.0.0-rc.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-010",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@rollup/rollup-win32-x64-gnu",
+        "version": "4.71.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-011",
+        "note": null,
+        "author": "Lukas Taegert-Atkinson"
+      },
+      {
+        "name": "@rollup/rollup-win32-x64-msvc",
+        "version": "4.71.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-011",
+        "note": null,
+        "author": "Lukas Taegert-Atkinson"
+      },
+      {
+        "name": "@standard-schema/spec",
+        "version": "1.1.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-012",
+        "note": null,
+        "author": "Colin McDonnell"
+      },
+      {
+        "name": "@tweenjs/tween.js",
+        "version": "23.1.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-013",
+        "note": null,
+        "author": "tween.js contributors"
+      },
+      {
+        "name": "@types/babel__core",
+        "version": "7.20.5",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/babel__generator",
+        "version": "7.27.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/babel__template",
+        "version": "7.4.4",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/babel__traverse",
+        "version": "7.28.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/chai",
+        "version": "5.2.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/deep-eql",
+        "version": "4.0.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/draco3d",
+        "version": "1.4.10",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/estree",
+        "version": "1.0.11",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/node",
+        "version": "24.19.5",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/offscreencanvas",
+        "version": "2019.7.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/react",
+        "version": "19.3.4",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/react-dom",
+        "version": "19.3.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/react-reconciler",
+        "version": "0.28.9",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/stats.js",
+        "version": "0.17.4",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/three",
+        "version": "0.187.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@types/webxr",
+        "version": "0.5.24",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-014",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@use-gesture/core",
+        "version": "10.3.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-015",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "@use-gesture/react",
+        "version": "10.3.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-015",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "@vitejs/plugin-react",
+        "version": "5.2.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-016",
+        "note": null,
+        "author": "Evan You"
+      },
+      {
+        "name": "@vitest/expect",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/mocker",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/pretty-format",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/runner",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/snapshot",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/spy",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "@vitest/utils",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-017",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "assertion-error",
+        "version": "2.0.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-018",
+        "note": null,
+        "author": "Jake Luer"
+      },
+      {
+        "name": "base64-js",
+        "version": "1.5.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-019",
+        "note": null,
+        "author": "T. Jameson Little"
+      },
+      {
+        "name": "baseline-browser-mapping",
+        "version": "2.11.44",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-086",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "bidi-js",
+        "version": "1.1.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-020",
+        "note": null,
+        "author": "Jason Johnston"
+      },
+      {
+        "name": "browserslist",
+        "version": "4.29.6",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-021",
+        "note": null,
+        "author": "Andrey Sitnik"
+      },
+      {
+        "name": "buffer",
+        "version": "6.0.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-022",
+        "note": null,
+        "author": "Feross Aboukhadijeh"
+      },
+      {
+        "name": "camera-controls",
+        "version": "3.1.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-023",
+        "note": null,
+        "author": "Yomotsu"
+      },
+      {
+        "name": "caniuse-lite",
+        "version": "1.0.30001834",
+        "license": "CC-BY-4.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-093",
+        "note": null,
+        "author": "Ben Briggs"
+      },
+      {
+        "name": "chai",
+        "version": "6.3.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-024",
+        "note": null,
+        "author": "Jake Luer"
+      },
+      {
+        "name": "convert-source-map",
+        "version": "2.0.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-025",
+        "note": null,
+        "author": "Thorsten Lorenz"
+      },
+      {
+        "name": "cross-env",
+        "version": "7.0.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-026",
+        "note": null,
+        "author": "Kent C. Dodds"
+      },
+      {
+        "name": "cross-spawn",
+        "version": "7.1.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-027",
+        "note": null,
+        "author": "André Cruz"
+      },
+      {
+        "name": "csstype",
+        "version": "3.2.4",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-028",
+        "note": null,
+        "author": "Fredrik Nicol"
+      },
+      {
+        "name": "debug",
+        "version": "4.4.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-029",
+        "note": null,
+        "author": "Josh Junon"
+      },
+      {
+        "name": "detect-gpu",
+        "version": "5.0.70",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-030",
+        "note": null,
+        "author": "Tim van Scherpenzeel"
+      },
+      {
+        "name": "draco3d",
+        "version": "1.5.9",
+        "license": "Apache-2.0",
+        "scope": "production",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-084",
+        "note": "npm metadata license Apache-2.0, author Google Draco Team; tarball has no LICENSE file. Apache-2.0 canonical text used.",
+        "author": "Google Draco Team"
+      },
+      {
+        "name": "electron-to-chromium",
+        "version": "1.5.511",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-094",
+        "note": null,
+        "author": "Kilian Valkhof"
+      },
+      {
+        "name": "es-module-lexer",
+        "version": "2.3.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-031",
+        "note": null,
+        "author": "Guy Bedford"
+      },
+      {
+        "name": "esbuild",
+        "version": "0.28.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-032",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "escalade",
+        "version": "3.2.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-033",
+        "note": null,
+        "author": "Luke Edwards"
+      },
+      {
+        "name": "estree-walker",
+        "version": "3.0.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-034",
+        "note": null,
+        "author": "Rich Harris"
+      },
+      {
+        "name": "expect-type",
+        "version": "1.4.0",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-087",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "fdir",
+        "version": "6.5.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-035",
+        "note": null,
+        "author": "thecodrr"
+      },
+      {
+        "name": "fflate",
+        "version": "0.6.11",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-036",
+        "note": null,
+        "author": "Arjun Barrett"
+      },
+      {
+        "name": "gensync",
+        "version": "1.0.0-beta.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-037",
+        "note": null,
+        "author": "Logan Smyth"
+      },
+      {
+        "name": "glsl-noise",
+        "version": "0.0.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-038",
+        "note": null,
+        "author": "Ian McEwan, Ashima Arts, Stefan Gustavson"
+      },
+      {
+        "name": "hls.js",
+        "version": "1.7.5",
+        "license": "Apache-2.0",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-088",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "ieee754",
+        "version": "1.2.1",
+        "license": "BSD-3-Clause",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-099",
+        "note": null,
+        "author": "Feross Aboukhadijeh"
+      },
+      {
+        "name": "immediate",
+        "version": "3.0.6",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-039",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "is-promise",
+        "version": "2.2.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-040",
+        "note": null,
+        "author": "ForbesLindesay"
+      },
+      {
+        "name": "isexe",
+        "version": "2.0.0",
+        "license": "ISC",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-095",
+        "note": null,
+        "author": "Isaac Z. Schlueter"
+      },
+      {
+        "name": "its-fine",
+        "version": "2.1.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-041",
+        "note": null,
+        "author": "Cody Bennett"
+      },
+      {
+        "name": "js-tokens",
+        "version": "4.0.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-042",
+        "note": null,
+        "author": "Simon Lydell"
+      },
+      {
+        "name": "jsesc",
+        "version": "3.1.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-043",
+        "note": null,
+        "author": "Mathias Bynens"
+      },
+      {
+        "name": "json5",
+        "version": "2.2.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-044",
+        "note": null,
+        "author": "Aseem Kishore"
+      },
+      {
+        "name": "lie",
+        "version": "3.3.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-045",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "lru-cache",
+        "version": "5.1.1",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-095",
+        "note": null,
+        "author": "Isaac Z. Schlueter"
+      },
+      {
+        "name": "maath",
+        "version": "0.10.8",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-046",
+        "note": "pmndrs ecosystem; package metadata license MIT; npm tarball has no README/LICENSE. Upstream fetch blocked; canonical text used.",
+        "author": "pmndrs"
+      },
+      {
+        "name": "magic-string",
+        "version": "0.30.21",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-047",
+        "note": null,
+        "author": "Rich Harris"
+      },
+      {
+        "name": "meshline",
+        "version": "3.3.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-048",
+        "note": null,
+        "author": "Jaume Sanchez"
+      },
+      {
+        "name": "meshoptimizer",
+        "version": "1.1.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-049",
+        "note": null,
+        "author": "Arseny Kapoulkine"
+      },
+      {
+        "name": "ms",
+        "version": "2.1.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-050",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "nanoid",
+        "version": "3.3.20",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-051",
+        "note": null,
+        "author": "Andrey Sitnik"
+      },
+      {
+        "name": "node-releases",
+        "version": "2.0.69",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-052",
+        "note": null,
+        "author": "Sergey Rubanov"
+      },
+      {
+        "name": "obug",
+        "version": "2.2.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-053",
+        "note": null,
+        "author": "Kevin Deng"
+      },
+      {
+        "name": "path-key",
+        "version": "3.1.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-054",
+        "note": null,
+        "author": "Sindre Sorhus"
+      },
+      {
+        "name": "pathe",
+        "version": "2.0.3",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-055",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "picocolors",
+        "version": "1.1.1",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-096",
+        "note": null,
+        "author": "Alexey Raspopov"
+      },
+      {
+        "name": "picomatch",
+        "version": "4.0.7",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-056",
+        "note": null,
+        "author": "Jon Schlinkert"
+      },
+      {
+        "name": "playwright",
+        "version": "1.65.2",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-085",
+        "note": null,
+        "author": "Microsoft Corporation"
+      },
+      {
+        "name": "playwright-core",
+        "version": "1.65.2",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-085",
+        "note": null,
+        "author": "Microsoft Corporation"
+      },
+      {
+        "name": "postcss",
+        "version": "8.5.35",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-057",
+        "note": null,
+        "author": "Andrey Sitnik"
+      },
+      {
+        "name": "potpack",
+        "version": "1.0.2",
+        "license": "ISC",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-097",
+        "note": null,
+        "author": "Vladimir Agafonkin"
+      },
+      {
+        "name": "promise-worker-transferable",
+        "version": "1.0.4",
+        "license": "Apache-2.0",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-089",
+        "note": null,
+        "author": "Roman Viskin"
+      },
+      {
+        "name": "react",
+        "version": "19.3.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-058",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "react-dom",
+        "version": "19.3.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-058",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "react-refresh",
+        "version": "0.18.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-058",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "react-use-measure",
+        "version": "2.1.7",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-059",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "require-from-string",
+        "version": "2.0.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-060",
+        "note": null,
+        "author": "Vsevolod Strukchinsky"
+      },
+      {
+        "name": "rollup",
+        "version": "4.71.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-011",
+        "note": null,
+        "author": "Rich Harris"
+      },
+      {
+        "name": "scheduler",
+        "version": "0.28.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-058",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "semver",
+        "version": "6.3.2",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-095",
+        "note": null,
+        "author": "GitHub Inc."
+      },
+      {
+        "name": "shebang-command",
+        "version": "2.0.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-061",
+        "note": null,
+        "author": "Kevin Mårtensson"
+      },
+      {
+        "name": "shebang-regex",
+        "version": "3.0.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-054",
+        "note": null,
+        "author": "Sindre Sorhus"
+      },
+      {
+        "name": "siginfo",
+        "version": "2.0.0",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-098",
+        "note": null,
+        "author": "Emil Bay"
+      },
+      {
+        "name": "source-map-js",
+        "version": "1.3.0",
+        "license": "BSD-3-Clause",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-100",
+        "note": null,
+        "author": "Valentin 7rulnik Semirulnik"
+      },
+      {
+        "name": "stackback",
+        "version": "0.0.2",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-062",
+        "note": "author from package.json; npm tarball has no LICENSE file. Canonical MIT text used.",
+        "author": "Roman Shtylman"
+      },
+      {
+        "name": "stats-gl",
+        "version": "2.4.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+        "licenseTextId": "L-063",
+        "note": "README says \"licensed under the MIT License\"; author from package.json; no LICENSE file in npm tarball.",
+        "author": "Renaud ROHLINGER"
+      },
+      {
+        "name": "stats.js",
+        "version": "0.17.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-064",
+        "note": null,
+        "author": "mrdoob"
+      },
+      {
+        "name": "std-env",
+        "version": "4.3.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-065",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "suspend-react",
+        "version": "0.1.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-066",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "three",
+        "version": "0.187.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-067",
+        "note": null,
+        "author": "mrdoob"
+      },
+      {
+        "name": "three-mesh-bvh",
+        "version": "0.8.3",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-068",
+        "note": null,
+        "author": "Garrett Johnson"
+      },
+      {
+        "name": "three-stdlib",
+        "version": "2.36.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-069",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "tinybench",
+        "version": "2.9.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-070",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "tinyexec",
+        "version": "1.5.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-071",
+        "note": null,
+        "author": "James Garbutt"
+      },
+      {
+        "name": "tinyglobby",
+        "version": "0.2.17",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-072",
+        "note": null,
+        "author": "Superchupu"
+      },
+      {
+        "name": "tinyrainbow",
+        "version": "3.2.1",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-070",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "troika-three-text",
+        "version": "0.52.5",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-073",
+        "note": null,
+        "author": "Jason Johnston"
+      },
+      {
+        "name": "troika-three-utils",
+        "version": "0.52.5",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-073",
+        "note": null,
+        "author": "Jason Johnston"
+      },
+      {
+        "name": "troika-worker-utils",
+        "version": "0.52.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-073",
+        "note": null,
+        "author": "Jason Johnston"
+      },
+      {
+        "name": "tunnel-rat",
+        "version": "0.1.2",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-074",
+        "note": null,
+        "author": "Paul Henschel"
+      },
+      {
+        "name": "typescript",
+        "version": "5.9.3",
+        "license": "Apache-2.0",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-090",
+        "note": null,
+        "author": "Microsoft Corp."
+      },
+      {
+        "name": "undici-types",
+        "version": "7.24.6",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-075",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "update-browserslist-db",
+        "version": "1.4.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-076",
+        "note": null,
+        "author": "Andrey Sitnik"
+      },
+      {
+        "name": "use-sync-external-store",
+        "version": "1.7.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-058",
+        "note": null,
+        "author": ""
+      },
+      {
+        "name": "utility-types",
+        "version": "3.11.0",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-077",
+        "note": null,
+        "author": "Piotr Witek"
+      },
+      {
+        "name": "vite",
+        "version": "7.3.8",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-078",
+        "note": null,
+        "author": "Evan You"
+      },
+      {
+        "name": "vitest",
+        "version": "4.1.12",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-079",
+        "note": null,
+        "author": "Anthony Fu"
+      },
+      {
+        "name": "webgl-constants",
+        "version": "1.1.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-080",
+        "note": null,
+        "author": "Tim van Scherpenzeel"
+      },
+      {
+        "name": "webgl-sdf-generator",
+        "version": "1.1.1",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-020",
+        "note": null,
+        "author": "Jason Johnston"
+      },
+      {
+        "name": "which",
+        "version": "2.0.2",
+        "license": "ISC",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-095",
+        "note": null,
+        "author": "Isaac Z. Schlueter"
+      },
+      {
+        "name": "why-is-node-running",
+        "version": "2.3.0",
+        "license": "MIT",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-081",
+        "note": null,
+        "author": "Mathias Buus"
+      },
+      {
+        "name": "yallist",
+        "version": "3.1.1",
+        "license": "ISC",
+        "scope": "development",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-095",
+        "note": null,
+        "author": "Isaac Z. Schlueter"
+      },
+      {
+        "name": "zustand",
+        "version": "4.5.7",
+        "license": "MIT",
+        "scope": "production",
+        "licenseFileSource": "installed-package",
+        "licenseTextId": "L-082",
+        "note": null,
+        "author": "Paul Henschel"
+      }
+    ]
+  },
+  "fonts": [
+    {
+      "package": "@fontsource-variable/manrope",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "evidence": [
+        "docs/release-gate/licenses/OFL-Manrope.txt"
+      ],
+      "redistribution": "SIL OFL 1.1; bundled via @fontsource; do not sell fonts standalone."
+    },
+    {
+      "package": "@fontsource/instrument-serif",
+      "version": "5.3.1",
+      "license": "OFL-1.1",
+      "evidence": [
+        "docs/release-gate/licenses/OFL-InstrumentSerif.txt"
+      ],
+      "redistribution": "SIL OFL 1.1; bundled via @fontsource; do not sell fonts standalone."
+    }
+  ],
+  "publicAssets": [
+    {
+      "path": "public/assets/character/person.glb",
+      "bytes": 3930028,
+      "sha256": "9dd8ae136b0538cd70dd4f2468b4a2574546e46bfffc60a40215589590bb7c73",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/hdri/day.hdr",
+      "bytes": 7279910,
+      "sha256": "fe1cbe0b62d5a4696626afc7b66d172a8de670b9092af1fdee9302d86748fde1",
+      "type": "hdri",
+      "license": "CC0-1.0",
+      "source": "Poly Haven garden_nook (Dimitrios Savva / Jarod Guest)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/a/garden_nook",
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "CC0 1.0: no attribution required; provenance recorded; original HDRI file."
+    },
+    {
+      "path": "public/assets/hdri/night.hdr",
+      "bytes": 6838156,
+      "sha256": "6f4f09d4385c5774a0d093882b053d97eb63fa331b3878c8e66707426eb031b9",
+      "type": "hdri",
+      "license": "CC0-1.0",
+      "source": "Poly Haven rogland_clear_night (Greg Zaal)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/a/rogland_clear_night",
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "CC0 1.0: no attribution required; provenance recorded; original HDRI file."
+    },
+    {
+      "path": "public/assets/room/living-room.glb",
+      "bytes": 34567188,
+      "sha256": "359274100b2cedf9022f62cb0e7c681dfb30eacf9d8e643d5bf8ca4137eedc7f",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/ac_display.jpg",
+      "bytes": 9528,
+      "sha256": "b9e0eb6fac85cfdc2ca5c44ecd8a30e418bd2504e179c95845e67995eed6bbb9",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/art_entry_diffuse.jpg",
+      "bytes": 193909,
+      "sha256": "431b64c4656d04cff1328ea48c5684c145566f020a1df892d887f00d5744f38d",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/art_entry_normal.jpg",
+      "bytes": 77716,
+      "sha256": "b49260a075ed940856b34fdd560bf8e94efd781657b6ba99083bab27bf8376e9",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/art_main_diffuse.jpg",
+      "bytes": 391829,
+      "sha256": "636198584147c580ead1d6458af20b3a54cf4f6aa804a89fad4e519cec2aa2b8",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/art_main_normal.jpg",
+      "bytes": 112218,
+      "sha256": "883fb030a0f7721cb619e34e0fd2fb29ce1bdec84660dc32363111b69f86a392",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/bark_diffuse.jpg",
+      "bytes": 41898,
+      "sha256": "d59658547f182d8cb7a5a8381f73a1632063d242092ce0c2955d2c76add2c826",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/bark_normal.jpg",
+      "bytes": 40550,
+      "sha256": "7bd627f4c3b72666c0810786ef7ef65855307446e3f3ed34ef9728639edea58f",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/bark_rough.jpg",
+      "bytes": 540,
+      "sha256": "e29b7ea3cd63b48eda371c6d3fcd5b5b2eda1742e13c3ea977d216e52fbba67f",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/book_materia.jpg",
+      "bytes": 225221,
+      "sha256": "b236132085b959c76a9973f1270a7d20b968937b0718fd56124426f5605663f4",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/book_quietform.jpg",
+      "bytes": 133779,
+      "sha256": "88ac9b3b74128903052a90dac3d1a9c7ba1bd4e5b81340b73428b1461ed59687",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/book_terra.jpg",
+      "bytes": 203784,
+      "sha256": "b7864ed84a32bfe39a44ec3f4a6a6138f20e0be2e26ebbfc87e0638a63e9ba8c",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/boucle_diffuse.jpg",
+      "bytes": 669544,
+      "sha256": "d58e12e4b3f2992f94fb7d159f49662e1147edad5d02a52903ba4c38bc84b674",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/boucle_normal.jpg",
+      "bytes": 277078,
+      "sha256": "d2455e8d66a544cee2086ba4c0818f4e1405cb09d4b75df055c2e4eda3e82c62",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/boucle_rough.jpg",
+      "bytes": 135787,
+      "sha256": "bcfaa621dc3d8bd23aaf70eb7d307b82cabb09ac5780c5a67aa0f7da49f1ab1a",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/ceramic_cream_diffuse.jpg",
+      "bytes": 183604,
+      "sha256": "4c2fec12e2b4cbbe675ac132e1c0f00978b8a0f870addcd3ca56364624c68a0e",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/ceramic_olive_diffuse.jpg",
+      "bytes": 103449,
+      "sha256": "93f8f093b338cdb5265919f19f77bcdfec5e60083c5d8f9364891e4e783ac44c",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/ceramic_rust_diffuse.jpg",
+      "bytes": 128340,
+      "sha256": "8f702bccfbf820120cac955e065f8bf5fa31f507436f46331f09a288977c66eb",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/fringe_diffuse.jpg",
+      "bytes": 36238,
+      "sha256": "028220280bdd7b74793fd6a11649c6b150861a0303e1994606406c175af3f915",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/kilim_diffuse.jpg",
+      "bytes": 258264,
+      "sha256": "e95c32fb4a68da1eed54e96bffe8d1b5df15c369c6bd18be5687069d823f096e",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/leaf_diffuse.jpg",
+      "bytes": 56340,
+      "sha256": "211263e9d8cf4e30c6e2291819cc19c2e491c60d09f631a4a4b9a76c51d68eae",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/leather_diffuse.jpg",
+      "bytes": 2247169,
+      "sha256": "4b9085c4a31302d534a950da27f407339ded7857a2243ec7e3c3ba146e8e644f",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/leather_normal.jpg",
+      "bytes": 386312,
+      "sha256": "67ac5b71137421c63aded97f8691ab38886540f27d08a959383775ec5494fb50",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/leather_rough.jpg",
+      "bytes": 251850,
+      "sha256": "dff9eaca28b26b20e57d8ecc74a19b6a68b92800a9a939ae6b03c6979d203d90",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/linen_diffuse.jpg",
+      "bytes": 1326904,
+      "sha256": "66761f67ba02eee3979caa02eb4ea83fedb374fe4cea1171c0282a32a5a32059",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/linen_normal.jpg",
+      "bytes": 502549,
+      "sha256": "294326859f60506085e51cdc1caeb0caebdf45b6f90a4f1b39a28b5ee8ce6308",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/linen_olive_diffuse.jpg",
+      "bytes": 1002926,
+      "sha256": "2736a9e5088257eb45ef85faa53d2315e155c0885f9377e9a2808430cab3c0de",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/linen_rough.jpg",
+      "bytes": 165992,
+      "sha256": "250d1b0e0f95d06f286a886934998ffc9076ed72f97dbc6a91e0442843cba0e7",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/linen_rust_diffuse.jpg",
+      "bytes": 1183887,
+      "sha256": "e8a0655c6d6d416d0526e58d735aece0a246eaf2b16271541f07e2364eb77197",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/rug_diffuse.jpg",
+      "bytes": 1565634,
+      "sha256": "6b1cf5c20537b34f7e5b8b83f0a72bc0a9b8ac31c3108914502047b43771ac6d",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/rug_normal.jpg",
+      "bytes": 720704,
+      "sha256": "e8ecbbd33b741f4081ca3e4b205d0769aa76f03461aaaa0e0c838d53c7caf674",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/rug_rough.jpg",
+      "bytes": 91966,
+      "sha256": "24b70fd03028b82faf7348340c8876972d31113a801b9d0c49819d1fa657e77a",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/travertine_diffuse.jpg",
+      "bytes": 390687,
+      "sha256": "77c5e6c43cf815f7398565fc703ddfe735d3509c0ccdf8cad845a642bd1ba295",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/travertine_normal.jpg",
+      "bytes": 948692,
+      "sha256": "30043fb3aa1df6b80b9f8ce93919db2a33824e1d181ef62a974b80de56bac4b1",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/travertine_rough.jpg",
+      "bytes": 60457,
+      "sha256": "a2ca33926ed8a4cfb0f46017588013155ddabd31975ed670c098123333ef012c",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/waffle_diffuse.jpg",
+      "bytes": 200321,
+      "sha256": "780334644ad605ecec7e3008610bf65ccc3bf702780f02fbb82a21907747c510",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/waffle_normal.jpg",
+      "bytes": 427932,
+      "sha256": "67d5b00fdcb88d65192a343004d1d5e87f8091cbdb38cbcc9ccc9eb1127112e7",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/waffle_rough.jpg",
+      "bytes": 96988,
+      "sha256": "8c0abdfca6125a48d408302425a9725f18c258b6e41f045487aad8e37bc420e3",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wall_plaster_diffuse.jpg",
+      "bytes": 661553,
+      "sha256": "339dd8b2a23cbd4c07c466854a147a6fa4e57a9701a1b7356f49d6cb83e2b1af",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wall_plaster_normal.jpg",
+      "bytes": 187007,
+      "sha256": "10940171eefc56ae6bc985af1a597374474e1566b20a7b4422542c65d8c3df81",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wall_plaster_rough.jpg",
+      "bytes": 16115,
+      "sha256": "a58cfdc758ee38c4bf771aa180ce65837e10b33ef765a745f96b195c0afc7901",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/walnut_diffuse.jpg",
+      "bytes": 706542,
+      "sha256": "30c18a12b18d30cb0ddbdf18b140758efdde296e4bcf644e9b3766e6dcfedad1",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/walnut_normal.jpg",
+      "bytes": 155404,
+      "sha256": "7583dd8297a7bf05734a72137d4a76badaa4e5af21d012c5cf985890180ab5fd",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/walnut_rough.jpg",
+      "bytes": 110277,
+      "sha256": "c5787785176923f1b63812de10a19c10928105810fe113c1503a1ed4b763c5ad",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wood_floor_diffuse.jpg",
+      "bytes": 1432324,
+      "sha256": "714ae3491e5b23dcfdeee37fb0a96a4b4770ce6e73c6377dbba91b0063053e14",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wood_floor_normal.jpg",
+      "bytes": 493252,
+      "sha256": "17591547e8b38463e4ca9148e487d167a90924c0930ec8819503651be2e2a0b2",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/wood_floor_rough.jpg",
+      "bytes": 133003,
+      "sha256": "6b044f47602fc72ef846e4e0c455a6500879ad131385cae22b18c2bc291be693",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/woven_normal.jpg",
+      "bytes": 600334,
+      "sha256": "a22b90388263b0b503667db4117923e322b771b6e19ba04e63dd9dec62c01345",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/assets/room/textures/woven_rough.jpg",
+      "bytes": 108949,
+      "sha256": "3f2ef2d08b8f64764d46c91b08be0cfc35f5bc1f67d14cfc4d3c176257d0bad0",
+      "type": "3d-asset-or-texture",
+      "license": "Project MIT (original geometry/textures) or CC0-1.0 (Poly Haven-derived textures); see docs/ASSET_SOURCES.md",
+      "source": "Project-original Blender procedural models/textures; Poly Haven CC0 source textures recolored/composited (manifest in raw/polyhaven_manifest.json)",
+      "evidence": [
+        "docs/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSET_SOURCES.md",
+        "docs/release-gate/raw/ASSETS_ROOM.md",
+        "docs/release-gate/raw/ASSETS_PERSON.md",
+        "docs/release-gate/raw/polyhaven_manifest.json"
+      ],
+      "evidenceUrls": [
+        "https://polyhaven.com/license"
+      ],
+      "redistributionConditions": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+    },
+    {
+      "path": "public/favicon.svg",
+      "bytes": 1069,
+      "sha256": "814ac164cfdfc216ee8035f7e23cdf7b33b6dce84932dbfc95f89750eeaf3c50",
+      "type": "favicon",
+      "license": "Project MIT",
+      "source": "project-original SVG",
+      "evidence": [
+        "LICENSE"
+      ]
+    },
+    {
+      "path": "public/models/p1/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "type": "model-weight",
+      "id": "pose_landmarker_lite",
+      "version": "float16/latest (official MediaPipe asset; file generation 1682624738331272)",
+      "license": "Apache-2.0",
+      "sourceUrl": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task",
+      "evidence": [
+        "docs/release-gate/licenses/Model-Card-BlazePose-GHUM-3D.pdf",
+        "docs/release-gate/licenses/BlazePose-model-card-extract.txt",
+        "docs/release-gate/licenses/Apache-2.0.txt",
+        "docs/release-gate/raw/gcs-pose-metadata.json"
+      ],
+      "evidenceUrls": [
+        "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf",
+        "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task"
+      ],
+      "redistributionConditions": "Apache-2.0: retain copyright/license/NOTICE; include official model card + Apache text; state modifications (none; MD5 matches official GCS object). Model card: single-person, entertainment-oriented, not life-critical; do not claim medical/safety use.",
+      "modifications": "none; byte-identical to official GCS object (MD5 check)",
+      "provenanceCheck": {
+        "localMd5Base64": "BKdd33yBGsehpFIyZt19iA==",
+        "officialGcsMd5Base64": "BKdd33yBGsehpFIyZt19iA==",
+        "match": true
+      }
+    },
+    {
+      "path": "public/wasm/p1/vision_wasm_internal.js",
+      "bytes": 203819,
+      "sha256": "33a4125f825b343d2d9773951a73692f40bee368c9b591af8ff652fd501af90b",
+      "type": "wasm-runtime",
+      "id": "vision_wasm_internal.js",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "license": "Apache-2.0",
+      "sourceUrl": "npm @mediapipe/tasks-vision@0.10.17 package (wasm/ directory)",
+      "evidence": [
+        "docs/release-gate/licenses/npm/mediapipe__tasks-vision@0.10.17/SOURCE.json",
+        "docs/release-gate/licenses/Apache-2.0.txt"
+      ],
+      "redistributionConditions": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package.",
+      "modifications": "none; byte-identical to node_modules/@mediapipe/tasks-vision/wasm copy",
+      "provenanceCheck": {
+        "matchesNpmPackage": true
+      }
+    },
+    {
+      "path": "public/wasm/p1/vision_wasm_internal.wasm",
+      "bytes": 9514390,
+      "sha256": "c88cf472dd5cab0a3954b071e5f442102ded3701dcccc987a7a02ee8f54aae85",
+      "type": "wasm-runtime",
+      "id": "vision_wasm_internal.wasm",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "license": "Apache-2.0",
+      "sourceUrl": "npm @mediapipe/tasks-vision@0.10.17 package (wasm/ directory)",
+      "evidence": [
+        "docs/release-gate/licenses/npm/mediapipe__tasks-vision@0.10.17/SOURCE.json",
+        "docs/release-gate/licenses/Apache-2.0.txt"
+      ],
+      "redistributionConditions": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package.",
+      "modifications": "none; byte-identical to node_modules/@mediapipe/tasks-vision/wasm copy",
+      "provenanceCheck": {
+        "matchesNpmPackage": true
+      }
+    },
+    {
+      "path": "public/wasm/p1/vision_wasm_nosimd_internal.js",
+      "bytes": 203672,
+      "sha256": "4e8d07dcf8cbb55b343cd76b7fc30d4303220f049d5529d6412f6f93296726a8",
+      "type": "wasm-runtime",
+      "id": "vision_wasm_nosimd_internal.js",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "license": "Apache-2.0",
+      "sourceUrl": "npm @mediapipe/tasks-vision@0.10.17 package (wasm/ directory)",
+      "evidence": [
+        "docs/release-gate/licenses/npm/mediapipe__tasks-vision@0.10.17/SOURCE.json",
+        "docs/release-gate/licenses/Apache-2.0.txt"
+      ],
+      "redistributionConditions": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package.",
+      "modifications": "none; byte-identical to node_modules/@mediapipe/tasks-vision/wasm copy",
+      "provenanceCheck": {
+        "matchesNpmPackage": true
+      }
+    },
+    {
+      "path": "public/wasm/p1/vision_wasm_nosimd_internal.wasm",
+      "bytes": 9379090,
+      "sha256": "f840f69d7229f89dedaed39c7ac7a52f0964a7cec02d6cb1ac9eff891db86dc2",
+      "type": "wasm-runtime",
+      "id": "vision_wasm_nosimd_internal.wasm",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "license": "Apache-2.0",
+      "sourceUrl": "npm @mediapipe/tasks-vision@0.10.17 package (wasm/ directory)",
+      "evidence": [
+        "docs/release-gate/licenses/npm/mediapipe__tasks-vision@0.10.17/SOURCE.json",
+        "docs/release-gate/licenses/Apache-2.0.txt"
+      ],
+      "redistributionConditions": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package.",
+      "modifications": "none; byte-identical to node_modules/@mediapipe/tasks-vision/wasm copy",
+      "provenanceCheck": {
+        "matchesNpmPackage": true
+      }
+    }
+  ],
+  "excludedAssets": [
+    {
+      "id": "efficientdet_lite0",
+      "bytes": 7254339,
+      "sha256": "4b59100025bea1235a84c1038879a6cccc9f6c49f5e41144e91e74d99e780993",
+      "md5Base64": "jfiUtzK7laWOAnG5PcZYlg==",
+      "officialGcsMd5Base64": "jfiUtzK7laWOAnG5PcZYlg==",
+      "provenanceMatch": true,
+      "sourceUrl": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/latest/efficientdet_lite0.tflite",
+      "evidence": [
+        "docs/release-gate/raw/gcs-efficientdet-metadata.json",
+        "docs/release-gate/raw/gcs-mediapipe-assets-models.json",
+        "docs/release-gate/raw/google-object-detector-doc.txt"
+      ],
+      "finding": "No standalone EfficientDet-Lite model card exists in the official mediapipe-assets bucket (9 cards listed, none for EfficientDet); official Google object-detector docs describe the model but state no weight license; GCS object metadata has no license field; npm package license is not a weight license. Secondary redistributors claim Apache-2.0 but that is not sufficient primary evidence. Therefore the weight was removed from the public release and the app made pose-only.",
+      "action": "Deleted from public/models/p1 (moved to .tools/release-excluded/, excluded from fingerprint/package); manifest.models no longer contains detector; worker no longer imports ObjectDetector; PRD-02/1080p E2E and manifest tests updated; full regression run.",
+      "localIsolatedPath": ".tools/release-excluded/efficientdet_lite0.tflite (not distributed, excluded from release staging)",
+      "redistributionAllowedInPublicPackage": false
+    }
+  ],
+  "localOnlyExcluded": {
+    "reason": "Mixkit Stock Video Free License permits project use/distribution but not standalone/stock redistribution; public-repo inclusion is legally ambiguous without counsel. Conservative release decision: exclude all six clips and all derived clips/screenshots from public package and git; keep only on this local machine for QA.",
+    "licenseEvidence": [
+      "docs/release-gate/licenses/Mixkit-Stock-Video-Free-License.html",
+      "docs/release-gate/licenses/Mixkit-User-Terms.txt",
+      "tests/fixtures/p1/real/SOURCES.md"
+    ],
+    "files": [
+      {
+        "file": "tests/fixtures/p1/real/person-sit-stand-720p.mp4",
+        "bytes": 2693858,
+        "sha256": "7f08e531a637bbbf2f50aa1fc92a3027072bc152dca424bd4efdab693a3ea752",
+        "width": 1280,
+        "height": 720,
+        "durationMs": 8760,
+        "source": "Mixkit 12866",
+        "localOnly": true,
+        "publicRelease": false
+      },
+      {
+        "file": "tests/fixtures/p1/real/person-enter-leave-720p.mp4",
+        "bytes": 7066588,
+        "sha256": "ea60b6c243d05d90c0b316370005f06bb4de3d925b7bd14019f199745a7963b5",
+        "width": 1280,
+        "height": 720,
+        "durationMs": 19080,
+        "source": "Mixkit 27591",
+        "localOnly": true,
+        "publicRelease": false
+      },
+      {
+        "file": "tests/fixtures/p1/real/person-walk-1080p.mp4",
+        "bytes": 33839305,
+        "sha256": "9cd010dbf88c86c9d22412edc8450e7dcd712d3bb0c8c6c365b86d79ad0085d3",
+        "width": 1920,
+        "height": 1080,
+        "durationMs": 11880,
+        "source": "Mixkit 4855",
+        "localOnly": true,
+        "publicRelease": false
+      },
+      {
+        "file": "tests/fixtures/p1/real/person-two-720p.mp4",
+        "bytes": 5787571,
+        "sha256": "6073500c468015e4ac7e97960e6edae6dcc1d3d75d99285dc95e66e1b4228b68",
+        "width": 1280,
+        "height": 720,
+        "durationMs": 20395,
+        "source": "Mixkit 5559 (real two-person clip, unmodified copy)",
+        "localOnly": true,
+        "publicRelease": false
+      },
+      {
+        "file": "tests/fixtures/p1/real/person-lost-reacquire-720p.mp4",
+        "bytes": 2927440,
+        "sha256": "163449b2a8c391624629ffb3d33b48894f849f9bd1d0596081b19a16d3b8d83f",
+        "width": 1280,
+        "height": 720,
+        "durationMs": 9421,
+        "source": "Derived real-footage fixture from Mixkit 27591 (segments 6.6–9.6s + 0.2–2.4s + 8.0–12.0s; real empty-scene gap)",
+        "localOnly": true,
+        "publicRelease": false
+      },
+      {
+        "file": "tests/fixtures/p1/real/person-lost-away-720p.mp4",
+        "bytes": 4542220,
+        "sha256": "858eca9c6a1db45b96ad78bcc1d12464d1f7eedc1c4ef4e13a57e3ebc9b74206",
+        "width": 1280,
+        "height": 720,
+        "durationMs": 13884,
+        "source": "Derived real-footage fixture from Mixkit 27591 (segments 6.6–9.6s + ~7s real empty-scene gap + 8.0–11.5s)",
+        "localOnly": true,
+        "publicRelease": false
+      }
+    ],
+    "screenshotsExcluded": [
+      "docs/p1/screenshots/p1.2-1.4/**",
+      "docs/product-readiness/screenshots/**",
+      "docs/release-gate/screenshots/**",
+      "docs/p1/screenshots/** (any stock-frame view)"
+    ],
+    "note": "Real-clip E2E/perf/soak scripts skip or are documented as local-only in a clean public checkout; synthetic P1.1 fixtures and unit tests remain public."
+  },
+  "trademarkAndBrand": {
+    "status": "factual review only; no trademark search/registration/clearance was performed; no license or endorsement implied",
+    "observations": [
+      "\"AI Super Butler\" is used as the project name; no claim of registered trademark.",
+      "MediaPipe, Google, Chrome, Mixkit, Poly Haven, React, Three.js and other names are third-party marks used only factually.",
+      "No use of logos/endorsements; README does not claim partnership.",
+      "A qualified trademark search/opinion is recommended before commercial launch."
+    ],
+    "action": "Recorded as non-blocking release risk in reports; no branding change requested; no trademark license claimed."
+  },
+  "residualLicenseQuestions": [],
+  "notes": [
+    "No open unconfirmed license item remains in the public release package; EfficientDet removed, Mixkit excluded.",
+    "Canonical license templates for 6 npm packages are provenance-marked; legal teams may request upstream license files for those packages (links/provenance in each SOURCE.json).",
+    "This is an engineering audit, not legal advice; counsel review is recommended before commercial launch."
+  ]
+}

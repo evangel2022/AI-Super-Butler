@@ -1,0 +1,12 @@
+{
+  "name": "picomatch",
+  "version": "4.0.7",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/micromatch/picomatch",
+  "author": "Jon Schlinkert",
+  "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-056",
+  "note": null
+}

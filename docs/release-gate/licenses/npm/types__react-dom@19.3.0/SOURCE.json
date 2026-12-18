@@ -1,0 +1,12 @@
+{
+  "name": "@types/react-dom",
+  "version": "19.3.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-dom",
+  "author": "",
+  "description": "TypeScript definitions for react-dom",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

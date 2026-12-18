@@ -1,0 +1,12 @@
+{
+  "name": "obug",
+  "version": "2.2.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/sxzz/obug#readme",
+  "author": "Kevin Deng",
+  "description": "A lightweight JavaScript debugging utility, forked from debug, featuring TypeScript and ESM support.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-053",
+  "note": null
+}

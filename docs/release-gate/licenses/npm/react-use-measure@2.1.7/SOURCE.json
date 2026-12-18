@@ -1,0 +1,12 @@
+{
+  "name": "react-use-measure",
+  "version": "2.1.7",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/react-use-measure",
+  "author": "Paul Henschel",
+  "description": "Utility to measure view bounds",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-059",
+  "note": null
+}

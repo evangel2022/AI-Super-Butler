@@ -1,0 +1,5386 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:8c73444d-55ba-4b6a-8659-9d2bc8dfe1de",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-18T15:11:42.018Z",
+    "tools": [
+      {
+        "vendor": "ASB-RELEASE-GATE-001",
+        "name": "scripts/generate-release-gate-manifests.mjs",
+        "version": "1.0.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "asb-app",
+      "name": "AI Super Butler",
+      "version": "1.0.0-release-gate",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:task",
+          "value": "ASB-RELEASE-GATE-001"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "asb:scope",
+        "value": "Release component inventory for public package: 160 npm packages (65 production, 95 dev/transitive-non-prod), 1 pose model, 4 WASM files, fonts via @fontsource, original/CC0 assets. EfficientDet-Lite0 and Mixkit clips excluded (see LICENSE_MANIFEST.json)."
+      },
+      {
+        "name": "asb:note",
+        "value": "Component inventory SBOM (CycloneDX 1.5). Dependency edges are direct production dependencies only; full npm package lock is pnpm-lock.yaml. Dev/transitive-non-prod components are marked scope=optional. No excluded asset is listed."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/code-frame@7.29.20",
+      "name": "@babel/code-frame",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fcode-frame@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__code-frame@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/compat-data@7.29.17",
+      "name": "@babel/compat-data",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fcompat-data@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__compat-data@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/core@7.29.20",
+      "name": "@babel/core",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fcore@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__core@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/generator@7.29.20",
+      "name": "@babel/generator",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fgenerator@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__generator@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-compilation-targets@7.29.17",
+      "name": "@babel/helper-compilation-targets",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-compilation-targets@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-compilation-targets@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-globals@7.29.17",
+      "name": "@babel/helper-globals",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-globals@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-globals@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-module-imports@7.29.17",
+      "name": "@babel/helper-module-imports",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-module-imports@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-module-imports@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-module-transforms@7.29.20",
+      "name": "@babel/helper-module-transforms",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-module-transforms@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-module-transforms@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-plugin-utils@7.29.17",
+      "name": "@babel/helper-plugin-utils",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-plugin-utils@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-plugin-utils@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-string-parser@7.29.20",
+      "name": "@babel/helper-string-parser",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-string-parser@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-string-parser@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-validator-identifier@7.29.20",
+      "name": "@babel/helper-validator-identifier",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-validator-identifier@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-validator-identifier@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helper-validator-option@7.29.17",
+      "name": "@babel/helper-validator-option",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelper-validator-option@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helper-validator-option@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/helpers@7.29.20",
+      "name": "@babel/helpers",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fhelpers@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__helpers@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/parser@7.29.20",
+      "name": "@babel/parser",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fparser@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__parser@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/plugin-transform-react-jsx-self@7.29.7",
+      "name": "@babel/plugin-transform-react-jsx-self",
+      "version": "7.29.7",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fplugin-transform-react-jsx-self@7.29.7",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__plugin-transform-react-jsx-self@7.29.7/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/plugin-transform-react-jsx-source@7.29.7",
+      "name": "@babel/plugin-transform-react-jsx-source",
+      "version": "7.29.7",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fplugin-transform-react-jsx-source@7.29.7",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__plugin-transform-react-jsx-source@7.29.7/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/runtime@7.29.20",
+      "name": "@babel/runtime",
+      "version": "7.29.20",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Fruntime@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__runtime@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/template@7.29.17",
+      "name": "@babel/template",
+      "version": "7.29.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Ftemplate@7.29.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__template@7.29.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/traverse@7.29.20",
+      "name": "@babel/traverse",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Ftraverse@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__traverse@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@babel/types@7.29.20",
+      "name": "@babel/types",
+      "version": "7.29.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40babel%2Ftypes@7.29.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/babel__types@7.29.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@esbuild/win32-x64@0.28.2",
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40esbuild%2Fwin32-x64@0.28.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/esbuild__win32-x64@0.28.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@jridgewell/gen-mapping@0.3.13",
+      "name": "@jridgewell/gen-mapping",
+      "version": "0.3.13",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell%2Fgen-mapping@0.3.13",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jridgewell__gen-mapping@0.3.13/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@jridgewell/remapping@2.3.5",
+      "name": "@jridgewell/remapping",
+      "version": "2.3.5",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell%2Fremapping@2.3.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jridgewell__remapping@2.3.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@jridgewell/resolve-uri@3.1.3",
+      "name": "@jridgewell/resolve-uri",
+      "version": "3.1.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell%2Fresolve-uri@3.1.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jridgewell__resolve-uri@3.1.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@jridgewell/sourcemap-codec@1.6.0",
+      "name": "@jridgewell/sourcemap-codec",
+      "version": "1.6.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell%2Fsourcemap-codec@1.6.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jridgewell__sourcemap-codec@1.6.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@jridgewell/trace-mapping@0.3.31",
+      "name": "@jridgewell/trace-mapping",
+      "version": "0.3.31",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell%2Ftrace-mapping@0.3.31",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jridgewell__trace-mapping@0.3.31/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@monogrid/gainmap-js@3.7.5",
+      "name": "@monogrid/gainmap-js",
+      "version": "3.7.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40monogrid%2Fgainmap-js@3.7.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/monogrid__gainmap-js@3.7.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@react-three/drei@10.7.9",
+      "name": "@react-three/drei",
+      "version": "10.7.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40react-three%2Fdrei@10.7.9",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react-three__drei@10.7.9/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@react-three/fiber@9.8.2",
+      "name": "@react-three/fiber",
+      "version": "9.8.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40react-three%2Ffiber@9.8.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react-three__fiber@9.8.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rolldown/pluginutils@1.0.0-rc.3",
+      "name": "@rolldown/pluginutils",
+      "version": "1.0.0-rc.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40rolldown%2Fpluginutils@1.0.0-rc.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/rolldown__pluginutils@1.0.0-rc.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-x64-gnu@4.71.1",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.71.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup%2Frollup-win32-x64-gnu@4.71.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/rollup__rollup-win32-x64-gnu@4.71.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@rollup/rollup-win32-x64-msvc@4.71.1",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.71.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40rollup%2Frollup-win32-x64-msvc@4.71.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/rollup__rollup-win32-x64-msvc@4.71.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@standard-schema/spec@1.1.0",
+      "name": "@standard-schema/spec",
+      "version": "1.1.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40standard-schema%2Fspec@1.1.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/standard-schema__spec@1.1.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@tweenjs/tween.js@23.1.3",
+      "name": "@tweenjs/tween.js",
+      "version": "23.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40tweenjs%2Ftween.js@23.1.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tweenjs__tween.js@23.1.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/babel__core@7.20.5",
+      "name": "@types/babel__core",
+      "version": "7.20.5",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fbabel__core@7.20.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__babel__core@7.20.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/babel__generator@7.27.1",
+      "name": "@types/babel__generator",
+      "version": "7.27.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fbabel__generator@7.27.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__babel__generator@7.27.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/babel__template@7.4.4",
+      "name": "@types/babel__template",
+      "version": "7.4.4",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fbabel__template@7.4.4",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__babel__template@7.4.4/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/babel__traverse@7.28.0",
+      "name": "@types/babel__traverse",
+      "version": "7.28.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fbabel__traverse@7.28.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__babel__traverse@7.28.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/chai@5.2.3",
+      "name": "@types/chai",
+      "version": "5.2.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fchai@5.2.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__chai@5.2.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/deep-eql@4.0.2",
+      "name": "@types/deep-eql",
+      "version": "4.0.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fdeep-eql@4.0.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__deep-eql@4.0.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/draco3d@1.4.10",
+      "name": "@types/draco3d",
+      "version": "1.4.10",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fdraco3d@1.4.10",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__draco3d@1.4.10/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/estree@1.0.11",
+      "name": "@types/estree",
+      "version": "1.0.11",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Festree@1.0.11",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__estree@1.0.11/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/node@24.19.5",
+      "name": "@types/node",
+      "version": "24.19.5",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fnode@24.19.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__node@24.19.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/offscreencanvas@2019.7.3",
+      "name": "@types/offscreencanvas",
+      "version": "2019.7.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Foffscreencanvas@2019.7.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__offscreencanvas@2019.7.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/react@19.3.4",
+      "name": "@types/react",
+      "version": "19.3.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Freact@19.3.4",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__react@19.3.4/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/react-dom@19.3.0",
+      "name": "@types/react-dom",
+      "version": "19.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Freact-dom@19.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__react-dom@19.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/react-reconciler@0.28.9",
+      "name": "@types/react-reconciler",
+      "version": "0.28.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Freact-reconciler@0.28.9",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__react-reconciler@0.28.9/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/stats.js@0.17.4",
+      "name": "@types/stats.js",
+      "version": "0.17.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fstats.js@0.17.4",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__stats.js@0.17.4/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/three@0.187.0",
+      "name": "@types/three",
+      "version": "0.187.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fthree@0.187.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__three@0.187.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@types/webxr@0.5.24",
+      "name": "@types/webxr",
+      "version": "0.5.24",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40types%2Fwebxr@0.5.24",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/types__webxr@0.5.24/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@use-gesture/core@10.3.1",
+      "name": "@use-gesture/core",
+      "version": "10.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40use-gesture%2Fcore@10.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/use-gesture__core@10.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@use-gesture/react@10.3.1",
+      "name": "@use-gesture/react",
+      "version": "10.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40use-gesture%2Freact@10.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/use-gesture__react@10.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitejs/plugin-react@5.2.0",
+      "name": "@vitejs/plugin-react",
+      "version": "5.2.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitejs%2Fplugin-react@5.2.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitejs__plugin-react@5.2.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/expect@4.1.12",
+      "name": "@vitest/expect",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Fexpect@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__expect@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/mocker@4.1.12",
+      "name": "@vitest/mocker",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Fmocker@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__mocker@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/pretty-format@4.1.12",
+      "name": "@vitest/pretty-format",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Fpretty-format@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__pretty-format@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/runner@4.1.12",
+      "name": "@vitest/runner",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Frunner@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__runner@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/snapshot@4.1.12",
+      "name": "@vitest/snapshot",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Fsnapshot@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__snapshot@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/spy@4.1.12",
+      "name": "@vitest/spy",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Fspy@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__spy@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@vitest/utils@4.1.12",
+      "name": "@vitest/utils",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/%40vitest%2Futils@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest__utils@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:assertion-error@2.0.1",
+      "name": "assertion-error",
+      "version": "2.0.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/assertion-error@2.0.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/assertion-error@2.0.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:base64-js@1.5.1",
+      "name": "base64-js",
+      "version": "1.5.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/base64-js@1.5.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/base64-js@1.5.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:bidi-js@1.1.0",
+      "name": "bidi-js",
+      "version": "1.1.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/bidi-js@1.1.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/bidi-js@1.1.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:browserslist@4.29.6",
+      "name": "browserslist",
+      "version": "4.29.6",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/browserslist@4.29.6",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/browserslist@4.29.6/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:buffer@6.0.3",
+      "name": "buffer",
+      "version": "6.0.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/buffer@6.0.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/buffer@6.0.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:camera-controls@3.1.2",
+      "name": "camera-controls",
+      "version": "3.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/camera-controls@3.1.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/camera-controls@3.1.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:chai@6.3.0",
+      "name": "chai",
+      "version": "6.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/chai@6.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/chai@6.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:convert-source-map@2.0.0",
+      "name": "convert-source-map",
+      "version": "2.0.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/convert-source-map@2.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/convert-source-map@2.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:cross-env@7.0.3",
+      "name": "cross-env",
+      "version": "7.0.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/cross-env@7.0.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/cross-env@7.0.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:cross-spawn@7.1.2",
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/cross-spawn@7.1.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/cross-spawn@7.1.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:csstype@3.2.4",
+      "name": "csstype",
+      "version": "3.2.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/csstype@3.2.4",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/csstype@3.2.4/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:debug@4.4.3",
+      "name": "debug",
+      "version": "4.4.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/debug@4.4.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/debug@4.4.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:detect-gpu@5.0.70",
+      "name": "detect-gpu",
+      "version": "5.0.70",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/detect-gpu@5.0.70",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/detect-gpu@5.0.70/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:es-module-lexer@2.3.2",
+      "name": "es-module-lexer",
+      "version": "2.3.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/es-module-lexer@2.3.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/es-module-lexer@2.3.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:esbuild@0.28.2",
+      "name": "esbuild",
+      "version": "0.28.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/esbuild@0.28.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/esbuild@0.28.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:escalade@3.2.0",
+      "name": "escalade",
+      "version": "3.2.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/escalade@3.2.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/escalade@3.2.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:estree-walker@3.0.3",
+      "name": "estree-walker",
+      "version": "3.0.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/estree-walker@3.0.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/estree-walker@3.0.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:fdir@6.5.0",
+      "name": "fdir",
+      "version": "6.5.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/fdir@6.5.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/fdir@6.5.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:fflate@0.6.11",
+      "name": "fflate",
+      "version": "0.6.11",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/fflate@0.6.11",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/fflate@0.6.11/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:gensync@1.0.0-beta.2",
+      "name": "gensync",
+      "version": "1.0.0-beta.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/gensync@1.0.0-beta.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/gensync@1.0.0-beta.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:glsl-noise@0.0.0",
+      "name": "glsl-noise",
+      "version": "0.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/glsl-noise@0.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/glsl-noise@0.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:immediate@3.0.6",
+      "name": "immediate",
+      "version": "3.0.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/immediate@3.0.6",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/immediate@3.0.6/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:is-promise@2.2.2",
+      "name": "is-promise",
+      "version": "2.2.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/is-promise@2.2.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/is-promise@2.2.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:its-fine@2.1.1",
+      "name": "its-fine",
+      "version": "2.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/its-fine@2.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/its-fine@2.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:js-tokens@4.0.0",
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/js-tokens@4.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/js-tokens@4.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:jsesc@3.1.0",
+      "name": "jsesc",
+      "version": "3.1.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/jsesc@3.1.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/jsesc@3.1.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:json5@2.2.3",
+      "name": "json5",
+      "version": "2.2.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/json5@2.2.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/json5@2.2.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:lie@3.3.0",
+      "name": "lie",
+      "version": "3.3.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/lie@3.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/lie@3.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:maath@0.10.8",
+      "name": "maath",
+      "version": "0.10.8",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/maath@0.10.8",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/maath@0.10.8/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:magic-string@0.30.21",
+      "name": "magic-string",
+      "version": "0.30.21",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/magic-string@0.30.21",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/magic-string@0.30.21/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:meshline@3.3.1",
+      "name": "meshline",
+      "version": "3.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/meshline@3.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/meshline@3.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:meshoptimizer@1.1.1",
+      "name": "meshoptimizer",
+      "version": "1.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/meshoptimizer@1.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/meshoptimizer@1.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:ms@2.1.3",
+      "name": "ms",
+      "version": "2.1.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/ms@2.1.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/ms@2.1.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:nanoid@3.3.20",
+      "name": "nanoid",
+      "version": "3.3.20",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/nanoid@3.3.20",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/nanoid@3.3.20/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node-releases@2.0.69",
+      "name": "node-releases",
+      "version": "2.0.69",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/node-releases@2.0.69",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/node-releases@2.0.69/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:obug@2.2.1",
+      "name": "obug",
+      "version": "2.2.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/obug@2.2.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/obug@2.2.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:path-key@3.1.1",
+      "name": "path-key",
+      "version": "3.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/path-key@3.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/path-key@3.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:pathe@2.0.3",
+      "name": "pathe",
+      "version": "2.0.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/pathe@2.0.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/pathe@2.0.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:picomatch@4.0.7",
+      "name": "picomatch",
+      "version": "4.0.7",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/picomatch@4.0.7",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/picomatch@4.0.7/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:postcss@8.5.35",
+      "name": "postcss",
+      "version": "8.5.35",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/postcss@8.5.35",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/postcss@8.5.35/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react@19.3.1",
+      "name": "react",
+      "version": "19.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/react@19.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react@19.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react-dom@19.3.1",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/react-dom@19.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react-dom@19.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react-refresh@0.18.0",
+      "name": "react-refresh",
+      "version": "0.18.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/react-refresh@0.18.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react-refresh@0.18.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:react-use-measure@2.1.7",
+      "name": "react-use-measure",
+      "version": "2.1.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/react-use-measure@2.1.7",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/react-use-measure@2.1.7/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:require-from-string@2.0.2",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/require-from-string@2.0.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/require-from-string@2.0.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:rollup@4.71.1",
+      "name": "rollup",
+      "version": "4.71.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/rollup@4.71.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/rollup@4.71.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:scheduler@0.28.0",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/scheduler@0.28.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/scheduler@0.28.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:shebang-command@2.0.0",
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/shebang-command@2.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:shebang-regex@3.0.0",
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/shebang-regex@3.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:stackback@0.0.2",
+      "name": "stackback",
+      "version": "0.0.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/stackback@0.0.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/stackback@0.0.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:stats-gl@2.4.2",
+      "name": "stats-gl",
+      "version": "2.4.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/stats-gl@2.4.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/stats-gl@2.4.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:stats.js@0.17.0",
+      "name": "stats.js",
+      "version": "0.17.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/stats.js@0.17.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/stats.js@0.17.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:std-env@4.3.0",
+      "name": "std-env",
+      "version": "4.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/std-env@4.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/std-env@4.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:suspend-react@0.1.3",
+      "name": "suspend-react",
+      "version": "0.1.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/suspend-react@0.1.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/suspend-react@0.1.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:three@0.187.0",
+      "name": "three",
+      "version": "0.187.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/three@0.187.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/three@0.187.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:three-mesh-bvh@0.8.3",
+      "name": "three-mesh-bvh",
+      "version": "0.8.3",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/three-mesh-bvh@0.8.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/three-mesh-bvh@0.8.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:three-stdlib@2.36.1",
+      "name": "three-stdlib",
+      "version": "2.36.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/three-stdlib@2.36.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/three-stdlib@2.36.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tinybench@2.9.0",
+      "name": "tinybench",
+      "version": "2.9.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/tinybench@2.9.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tinybench@2.9.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tinyexec@1.5.1",
+      "name": "tinyexec",
+      "version": "1.5.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/tinyexec@1.5.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tinyexec@1.5.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tinyglobby@0.2.17",
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/tinyglobby@0.2.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tinyglobby@0.2.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tinyrainbow@3.2.1",
+      "name": "tinyrainbow",
+      "version": "3.2.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/tinyrainbow@3.2.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tinyrainbow@3.2.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:troika-three-text@0.52.5",
+      "name": "troika-three-text",
+      "version": "0.52.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/troika-three-text@0.52.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/troika-three-text@0.52.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:troika-three-utils@0.52.5",
+      "name": "troika-three-utils",
+      "version": "0.52.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/troika-three-utils@0.52.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/troika-three-utils@0.52.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:troika-worker-utils@0.52.0",
+      "name": "troika-worker-utils",
+      "version": "0.52.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/troika-worker-utils@0.52.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/troika-worker-utils@0.52.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:tunnel-rat@0.1.2",
+      "name": "tunnel-rat",
+      "version": "0.1.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/tunnel-rat@0.1.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/tunnel-rat@0.1.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:undici-types@7.24.6",
+      "name": "undici-types",
+      "version": "7.24.6",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/undici-types@7.24.6",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/undici-types@7.24.6/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:update-browserslist-db@1.4.0",
+      "name": "update-browserslist-db",
+      "version": "1.4.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/update-browserslist-db@1.4.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/update-browserslist-db@1.4.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:use-sync-external-store@1.7.0",
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/use-sync-external-store@1.7.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/use-sync-external-store@1.7.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:utility-types@3.11.0",
+      "name": "utility-types",
+      "version": "3.11.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/utility-types@3.11.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/utility-types@3.11.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:vite@7.3.8",
+      "name": "vite",
+      "version": "7.3.8",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/vite@7.3.8",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vite@7.3.8/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:vitest@4.1.12",
+      "name": "vitest",
+      "version": "4.1.12",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/vitest@4.1.12",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/vitest@4.1.12/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:webgl-constants@1.1.1",
+      "name": "webgl-constants",
+      "version": "1.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/webgl-constants@1.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/webgl-constants@1.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:webgl-sdf-generator@1.1.1",
+      "name": "webgl-sdf-generator",
+      "version": "1.1.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/webgl-sdf-generator@1.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/webgl-sdf-generator@1.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:why-is-node-running@2.3.0",
+      "name": "why-is-node-running",
+      "version": "2.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/why-is-node-running@2.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/why-is-node-running@2.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:zustand@4.5.7",
+      "name": "zustand",
+      "version": "4.5.7",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "purl": "pkg:npm/zustand@4.5.7",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/zustand@4.5.7/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@dimforge/rapier3d-compat@0.12.0",
+      "name": "@dimforge/rapier3d-compat",
+      "version": "0.12.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/%40dimforge%2Frapier3d-compat@0.12.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/dimforge__rapier3d-compat@0.12.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@mediapipe/tasks-vision@0.10.17",
+      "name": "@mediapipe/tasks-vision",
+      "version": "0.10.17",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/%40mediapipe%2Ftasks-vision@0.10.17",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/mediapipe__tasks-vision@0.10.17/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@playwright/test@1.65.2",
+      "name": "@playwright/test",
+      "version": "1.65.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/%40playwright%2Ftest@1.65.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/playwright__test@1.65.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:baseline-browser-mapping@2.11.44",
+      "name": "baseline-browser-mapping",
+      "version": "2.11.44",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/baseline-browser-mapping@2.11.44",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/baseline-browser-mapping@2.11.44/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:draco3d@1.5.9",
+      "name": "draco3d",
+      "version": "1.5.9",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/draco3d@1.5.9",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/draco3d@1.5.9/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:expect-type@1.4.0",
+      "name": "expect-type",
+      "version": "1.4.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/expect-type@1.4.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/expect-type@1.4.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:hls.js@1.7.5",
+      "name": "hls.js",
+      "version": "1.7.5",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/hls.js@1.7.5",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/hls.js@1.7.5/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:playwright@1.65.2",
+      "name": "playwright",
+      "version": "1.65.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/playwright@1.65.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/playwright@1.65.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:playwright-core@1.65.2",
+      "name": "playwright-core",
+      "version": "1.65.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/playwright-core@1.65.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/playwright-core@1.65.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:promise-worker-transferable@1.0.4",
+      "name": "promise-worker-transferable",
+      "version": "1.0.4",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/promise-worker-transferable@1.0.4",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/promise-worker-transferable@1.0.4/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:typescript@5.9.3",
+      "name": "typescript",
+      "version": "5.9.3",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:npm/typescript@5.9.3",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/typescript@5.9.3/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@fontsource-variable/manrope@5.3.2",
+      "name": "@fontsource-variable/manrope",
+      "version": "5.3.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "purl": "pkg:npm/%40fontsource-variable%2Fmanrope@5.3.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/fontsource-variable__manrope@5.3.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:@fontsource/instrument-serif@5.3.1",
+      "name": "@fontsource/instrument-serif",
+      "version": "5.3.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "purl": "pkg:npm/%40fontsource%2Finstrument-serif@5.3.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/fontsource__instrument-serif@5.3.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:caniuse-lite@1.0.30001834",
+      "name": "caniuse-lite",
+      "version": "1.0.30001834",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "CC-BY-4.0"
+        }
+      ],
+      "purl": "pkg:npm/caniuse-lite@1.0.30001834",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/caniuse-lite@1.0.30001834/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:electron-to-chromium@1.5.511",
+      "name": "electron-to-chromium",
+      "version": "1.5.511",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/electron-to-chromium@1.5.511",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/electron-to-chromium@1.5.511/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:isexe@2.0.0",
+      "name": "isexe",
+      "version": "2.0.0",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/isexe@2.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/isexe@2.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:lru-cache@5.1.1",
+      "name": "lru-cache",
+      "version": "5.1.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/lru-cache@5.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/lru-cache@5.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/picocolors@1.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:potpack@1.0.2",
+      "name": "potpack",
+      "version": "1.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/potpack@1.0.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/potpack@1.0.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:semver@6.3.2",
+      "name": "semver",
+      "version": "6.3.2",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/semver@6.3.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/semver@6.3.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:siginfo@2.0.0",
+      "name": "siginfo",
+      "version": "2.0.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/siginfo@2.0.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/siginfo@2.0.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:which@2.0.2",
+      "name": "which",
+      "version": "2.0.2",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/which@2.0.2",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/which@2.0.2/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:yallist@3.1.1",
+      "name": "yallist",
+      "version": "3.1.1",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "purl": "pkg:npm/yallist@3.1.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/yallist@3.1.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:ieee754@1.2.1",
+      "name": "ieee754",
+      "version": "1.2.1",
+      "scope": "required",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "purl": "pkg:npm/ieee754@1.2.1",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "production"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/ieee754@1.2.1/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:source-map-js@1.3.0",
+      "name": "source-map-js",
+      "version": "1.3.0",
+      "scope": "optional",
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "purl": "pkg:npm/source-map-js@1.3.0",
+      "properties": [
+        {
+          "name": "asb:dependencyScope",
+          "value": "development/transitive-non-prod"
+        },
+        {
+          "name": "asb:licenseEvidence",
+          "value": "docs/release-gate/licenses/npm/source-map-js@1.3.0/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/character/person.glb",
+      "name": "person.glb",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9dd8ae136b0538cd70dd4f2468b4a2574546e46bfffc60a40215589590bb7c73"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/character/person.glb"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/hdri/day.hdr",
+      "name": "day.hdr",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fe1cbe0b62d5a4696626afc7b66d172a8de670b9092af1fdee9302d86748fde1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/hdri/day.hdr"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "CC0 1.0: no attribution required; provenance recorded; original HDRI file."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/hdri/night.hdr",
+      "name": "night.hdr",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6f4f09d4385c5774a0d093882b053d97eb63fa331b3878c8e66707426eb031b9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/hdri/night.hdr"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "CC0 1.0: no attribution required; provenance recorded; original HDRI file."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/living-room.glb",
+      "name": "living-room.glb",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "359274100b2cedf9022f62cb0e7c681dfb30eacf9d8e643d5bf8ca4137eedc7f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/living-room.glb"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/ac_display.jpg",
+      "name": "ac_display.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b9e0eb6fac85cfdc2ca5c44ecd8a30e418bd2504e179c95845e67995eed6bbb9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/ac_display.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/art_entry_diffuse.jpg",
+      "name": "art_entry_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "431b64c4656d04cff1328ea48c5684c145566f020a1df892d887f00d5744f38d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/art_entry_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/art_entry_normal.jpg",
+      "name": "art_entry_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b49260a075ed940856b34fdd560bf8e94efd781657b6ba99083bab27bf8376e9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/art_entry_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/art_main_diffuse.jpg",
+      "name": "art_main_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "636198584147c580ead1d6458af20b3a54cf4f6aa804a89fad4e519cec2aa2b8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/art_main_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/art_main_normal.jpg",
+      "name": "art_main_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "883fb030a0f7721cb619e34e0fd2fb29ce1bdec84660dc32363111b69f86a392"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/art_main_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/bark_diffuse.jpg",
+      "name": "bark_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d59658547f182d8cb7a5a8381f73a1632063d242092ce0c2955d2c76add2c826"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/bark_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/bark_normal.jpg",
+      "name": "bark_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7bd627f4c3b72666c0810786ef7ef65855307446e3f3ed34ef9728639edea58f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/bark_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/bark_rough.jpg",
+      "name": "bark_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e29b7ea3cd63b48eda371c6d3fcd5b5b2eda1742e13c3ea977d216e52fbba67f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/bark_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/book_materia.jpg",
+      "name": "book_materia.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b236132085b959c76a9973f1270a7d20b968937b0718fd56124426f5605663f4"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/book_materia.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/book_quietform.jpg",
+      "name": "book_quietform.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "88ac9b3b74128903052a90dac3d1a9c7ba1bd4e5b81340b73428b1461ed59687"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/book_quietform.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/book_terra.jpg",
+      "name": "book_terra.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b7864ed84a32bfe39a44ec3f4a6a6138f20e0be2e26ebbfc87e0638a63e9ba8c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/book_terra.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/boucle_diffuse.jpg",
+      "name": "boucle_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d58e12e4b3f2992f94fb7d159f49662e1147edad5d02a52903ba4c38bc84b674"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/boucle_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/boucle_normal.jpg",
+      "name": "boucle_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d2455e8d66a544cee2086ba4c0818f4e1405cb09d4b75df055c2e4eda3e82c62"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/boucle_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/boucle_rough.jpg",
+      "name": "boucle_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bcfaa621dc3d8bd23aaf70eb7d307b82cabb09ac5780c5a67aa0f7da49f1ab1a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/boucle_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/ceramic_cream_diffuse.jpg",
+      "name": "ceramic_cream_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4c2fec12e2b4cbbe675ac132e1c0f00978b8a0f870addcd3ca56364624c68a0e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/ceramic_cream_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/ceramic_olive_diffuse.jpg",
+      "name": "ceramic_olive_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "93f8f093b338cdb5265919f19f77bcdfec5e60083c5d8f9364891e4e783ac44c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/ceramic_olive_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/ceramic_rust_diffuse.jpg",
+      "name": "ceramic_rust_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8f702bccfbf820120cac955e065f8bf5fa31f507436f46331f09a288977c66eb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/ceramic_rust_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/fringe_diffuse.jpg",
+      "name": "fringe_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "028220280bdd7b74793fd6a11649c6b150861a0303e1994606406c175af3f915"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/fringe_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/kilim_diffuse.jpg",
+      "name": "kilim_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e95c32fb4a68da1eed54e96bffe8d1b5df15c369c6bd18be5687069d823f096e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/kilim_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/leaf_diffuse.jpg",
+      "name": "leaf_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "211263e9d8cf4e30c6e2291819cc19c2e491c60d09f631a4a4b9a76c51d68eae"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/leaf_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/leather_diffuse.jpg",
+      "name": "leather_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4b9085c4a31302d534a950da27f407339ded7857a2243ec7e3c3ba146e8e644f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/leather_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/leather_normal.jpg",
+      "name": "leather_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67ac5b71137421c63aded97f8691ab38886540f27d08a959383775ec5494fb50"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/leather_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/leather_rough.jpg",
+      "name": "leather_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dff9eaca28b26b20e57d8ecc74a19b6a68b92800a9a939ae6b03c6979d203d90"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/leather_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/linen_diffuse.jpg",
+      "name": "linen_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66761f67ba02eee3979caa02eb4ea83fedb374fe4cea1171c0282a32a5a32059"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/linen_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/linen_normal.jpg",
+      "name": "linen_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "294326859f60506085e51cdc1caeb0caebdf45b6f90a4f1b39a28b5ee8ce6308"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/linen_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/linen_olive_diffuse.jpg",
+      "name": "linen_olive_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2736a9e5088257eb45ef85faa53d2315e155c0885f9377e9a2808430cab3c0de"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/linen_olive_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/linen_rough.jpg",
+      "name": "linen_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "250d1b0e0f95d06f286a886934998ffc9076ed72f97dbc6a91e0442843cba0e7"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/linen_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/linen_rust_diffuse.jpg",
+      "name": "linen_rust_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e8a0655c6d6d416d0526e58d735aece0a246eaf2b16271541f07e2364eb77197"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/linen_rust_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/rug_diffuse.jpg",
+      "name": "rug_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6b1cf5c20537b34f7e5b8b83f0a72bc0a9b8ac31c3108914502047b43771ac6d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/rug_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/rug_normal.jpg",
+      "name": "rug_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e8ecbbd33b741f4081ca3e4b205d0769aa76f03461aaaa0e0c838d53c7caf674"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/rug_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/rug_rough.jpg",
+      "name": "rug_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24b70fd03028b82faf7348340c8876972d31113a801b9d0c49819d1fa657e77a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/rug_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/travertine_diffuse.jpg",
+      "name": "travertine_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77c5e6c43cf815f7398565fc703ddfe735d3509c0ccdf8cad845a642bd1ba295"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/travertine_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/travertine_normal.jpg",
+      "name": "travertine_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "30043fb3aa1df6b80b9f8ce93919db2a33824e1d181ef62a974b80de56bac4b1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/travertine_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/travertine_rough.jpg",
+      "name": "travertine_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a2ca33926ed8a4cfb0f46017588013155ddabd31975ed670c098123333ef012c"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/travertine_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/waffle_diffuse.jpg",
+      "name": "waffle_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "780334644ad605ecec7e3008610bf65ccc3bf702780f02fbb82a21907747c510"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/waffle_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/waffle_normal.jpg",
+      "name": "waffle_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67d5b00fdcb88d65192a343004d1d5e87f8091cbdb38cbcc9ccc9eb1127112e7"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/waffle_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/waffle_rough.jpg",
+      "name": "waffle_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8c0abdfca6125a48d408302425a9725f18c258b6e41f045487aad8e37bc420e3"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/waffle_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wall_plaster_diffuse.jpg",
+      "name": "wall_plaster_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "339dd8b2a23cbd4c07c466854a147a6fa4e57a9701a1b7356f49d6cb83e2b1af"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wall_plaster_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wall_plaster_normal.jpg",
+      "name": "wall_plaster_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "10940171eefc56ae6bc985af1a597374474e1566b20a7b4422542c65d8c3df81"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wall_plaster_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wall_plaster_rough.jpg",
+      "name": "wall_plaster_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a58cfdc758ee38c4bf771aa180ce65837e10b33ef765a745f96b195c0afc7901"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wall_plaster_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/walnut_diffuse.jpg",
+      "name": "walnut_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "30c18a12b18d30cb0ddbdf18b140758efdde296e4bcf644e9b3766e6dcfedad1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/walnut_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/walnut_normal.jpg",
+      "name": "walnut_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7583dd8297a7bf05734a72137d4a76badaa4e5af21d012c5cf985890180ab5fd"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/walnut_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/walnut_rough.jpg",
+      "name": "walnut_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c5787785176923f1b63812de10a19c10928105810fe113c1503a1ed4b763c5ad"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/walnut_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wood_floor_diffuse.jpg",
+      "name": "wood_floor_diffuse.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "714ae3491e5b23dcfdeee37fb0a96a4b4770ce6e73c6377dbba91b0063053e14"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wood_floor_diffuse.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wood_floor_normal.jpg",
+      "name": "wood_floor_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17591547e8b38463e4ca9148e487d167a90924c0930ec8819503651be2e2a0b2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wood_floor_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/wood_floor_rough.jpg",
+      "name": "wood_floor_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6b044f47602fc72ef846e4e0c455a6500879ad131385cae22b18c2bc291be693"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/wood_floor_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/woven_normal.jpg",
+      "name": "woven_normal.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a22b90388263b0b503667db4117923e322b771b6e19ba04e63dd9dec62c01345"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/woven_normal.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/assets/room/textures/woven_rough.jpg",
+      "name": "woven_rough.jpg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3f2ef2d08b8f64764d46c91b08be0cfc35f5bc1f67d14cfc4d3c176257d0bad0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/assets/room/textures/woven_rough.jpg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Project MIT for original parts; CC0 1.0 for Poly Haven-derived parts (no attribution required; sources recorded). No external paid/stock 3D models."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/favicon.svg",
+      "name": "favicon.svg",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "814ac164cfdfc216ee8035f7e23cdf7b33b6dce84932dbfc95f89750eeaf3c50"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/favicon.svg"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "asset:public/models/p1/pose_landmarker_lite.task",
+      "name": "pose_landmarker_lite.task",
+      "version": "float16/latest (official MediaPipe asset; file generation 1682624738331272)",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/models/p1/pose_landmarker_lite.task"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Apache-2.0: retain copyright/license/NOTICE; include official model card + Apache text; state modifications (none; MD5 matches official GCS object). Model card: single-person, entertainment-oriented, not life-critical; do not claim medical/safety use."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "asset:public/wasm/p1/vision_wasm_internal.js",
+      "name": "vision_wasm_internal.js",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "33a4125f825b343d2d9773951a73692f40bee368c9b591af8ff652fd501af90b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/wasm/p1/vision_wasm_internal.js"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "asset:public/wasm/p1/vision_wasm_internal.wasm",
+      "name": "vision_wasm_internal.wasm",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c88cf472dd5cab0a3954b071e5f442102ded3701dcccc987a7a02ee8f54aae85"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/wasm/p1/vision_wasm_internal.wasm"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "asset:public/wasm/p1/vision_wasm_nosimd_internal.js",
+      "name": "vision_wasm_nosimd_internal.js",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e8d07dcf8cbb55b343cd76b7fc30d4303220f049d5529d6412f6f93296726a8"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/wasm/p1/vision_wasm_nosimd_internal.js"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package."
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "asset:public/wasm/p1/vision_wasm_nosimd_internal.wasm",
+      "name": "vision_wasm_nosimd_internal.wasm",
+      "version": "@mediapipe/tasks-vision@0.10.17",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f840f69d7229f89dedaed39c7ac7a52f0964a7cec02d6cb1ac9eff891db86dc2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/wasm/p1/vision_wasm_nosimd_internal.wasm"
+        },
+        {
+          "name": "asb:redistribution",
+          "value": "Apache-2.0; include Apache-2.0 text + NOTICE; unmodified copy from official npm package."
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "asset:public/models/p1/manifest.json",
+      "name": "manifest.json",
+      "version": "n/a",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "688daa0459ea8e88d63836b45f9b130137b519eaffa846d0e6151df4e4db942a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "asb:path",
+          "value": "public/models/p1/manifest.json"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "asb-app",
+      "dependsOn": [
+        "npm:@babel/runtime@7.29.20",
+        "npm:@monogrid/gainmap-js@3.7.5",
+        "npm:@react-three/drei@10.7.9",
+        "npm:@react-three/fiber@9.8.2",
+        "npm:@tweenjs/tween.js@23.1.3",
+        "npm:@types/draco3d@1.4.10",
+        "npm:@types/offscreencanvas@2019.7.3",
+        "npm:@types/react@19.3.4",
+        "npm:@types/react-reconciler@0.28.9",
+        "npm:@types/stats.js@0.17.4",
+        "npm:@types/three@0.187.0",
+        "npm:@types/webxr@0.5.24",
+        "npm:@use-gesture/core@10.3.1",
+        "npm:@use-gesture/react@10.3.1",
+        "npm:base64-js@1.5.1",
+        "npm:bidi-js@1.1.0",
+        "npm:buffer@6.0.3",
+        "npm:camera-controls@3.1.2",
+        "npm:cross-env@7.0.3",
+        "npm:cross-spawn@7.1.2",
+        "npm:csstype@3.2.4",
+        "npm:detect-gpu@5.0.70",
+        "npm:fflate@0.6.11",
+        "npm:glsl-noise@0.0.0",
+        "npm:immediate@3.0.6",
+        "npm:is-promise@2.2.2",
+        "npm:its-fine@2.1.1",
+        "npm:lie@3.3.0",
+        "npm:maath@0.10.8",
+        "npm:meshline@3.3.1",
+        "npm:meshoptimizer@1.1.1",
+        "npm:path-key@3.1.1",
+        "npm:react@19.3.1",
+        "npm:react-dom@19.3.1",
+        "npm:react-use-measure@2.1.7",
+        "npm:require-from-string@2.0.2",
+        "npm:scheduler@0.28.0",
+        "npm:shebang-command@2.0.0",
+        "npm:shebang-regex@3.0.0",
+        "npm:stats-gl@2.4.2",
+        "npm:stats.js@0.17.0",
+        "npm:suspend-react@0.1.3",
+        "npm:three@0.187.0",
+        "npm:three-mesh-bvh@0.8.3",
+        "npm:three-stdlib@2.36.1",
+        "npm:troika-three-text@0.52.5",
+        "npm:troika-three-utils@0.52.5",
+        "npm:troika-worker-utils@0.52.0",
+        "npm:tunnel-rat@0.1.2",
+        "npm:use-sync-external-store@1.7.0",
+        "npm:utility-types@3.11.0",
+        "npm:webgl-constants@1.1.1",
+        "npm:webgl-sdf-generator@1.1.1",
+        "npm:zustand@4.5.7",
+        "npm:@dimforge/rapier3d-compat@0.12.0",
+        "npm:@mediapipe/tasks-vision@0.10.17",
+        "npm:draco3d@1.5.9",
+        "npm:hls.js@1.7.5",
+        "npm:promise-worker-transferable@1.0.4",
+        "npm:@fontsource-variable/manrope@5.3.2",
+        "npm:@fontsource/instrument-serif@5.3.1",
+        "npm:isexe@2.0.0",
+        "npm:potpack@1.0.2",
+        "npm:which@2.0.2",
+        "npm:ieee754@1.2.1"
+      ]
+    }
+  ]
+}

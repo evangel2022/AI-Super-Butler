@@ -1,0 +1,480 @@
+{
+  "generated": {
+    "wall_plaster_diffuse.jpg": {
+      "file": "public/assets/room/textures/wall_plaster_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 661553,
+      "sha256_16": "339dd8b2a23cbd4c",
+      "note": "Original warm ivory limewash built procedurally; micro-relief derived from Poly Haven beige_wall_001 (CC0)"
+    },
+    "rug_diffuse.jpg": {
+      "file": "public/assets/room/textures/rug_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1565634,
+      "sha256_16": "6b1cf5c20537b34f",
+      "note": "Original design: oatmeal hand-knotted wool rug, 'Dune' tonal contours + tailored taupe double border; woven base derived from Poly Haven hessian_380 (CC0)"
+    },
+    "fringe_diffuse.jpg": {
+      "file": "public/assets/room/textures/fringe_diffuse.jpg",
+      "size": [
+        512,
+        256
+      ],
+      "bytes": 36238,
+      "sha256_16": "028220280bdd7b74",
+      "note": "Original tassel yarn streaks; used on the geometric rug fringe"
+    },
+    "kilim_diffuse.jpg": {
+      "file": "public/assets/room/textures/kilim_diffuse.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 258264,
+      "sha256_16": "e95c32fb4a68da1e",
+      "note": "Original kilim cushion design (stepped lozenges, terracotta/olive/ivory/camel) blended with Poly Haven hessian_380 weave (CC0)"
+    },
+    "travertine_diffuse.jpg": {
+      "file": "public/assets/room/textures/travertine_diffuse.jpg",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 390687,
+      "sha256_16": "77c5e6c43cf815f7",
+      "note": "Original procedural honed travertine (cream/umber strata, seams, pores); generated in prepare_textures.py"
+    },
+    "travertine_normal.jpg": {
+      "file": "public/assets/room/textures/travertine_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 948692,
+      "sha256_16": "30043fb3aa1df6b8",
+      "note": "Original travertine normal map derived from generated height field"
+    },
+    "travertine_rough.jpg": {
+      "file": "public/assets/room/textures/travertine_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 60457,
+      "sha256_16": "a2ca33926ed8a4cf",
+      "note": "Original travertine roughness map (honed 0.32-0.86 with rougher pores)"
+    },
+    "art_main_diffuse.jpg": {
+      "file": "public/assets/room/textures/art_main_diffuse.jpg",
+      "size": [
+        1200,
+        1488
+      ],
+      "bytes": 391829,
+      "sha256_16": "636198584147c580",
+      "note": "Original abstract painting 'Solstice' (terracotta / olive / ochre / umber on chalk ground); procedural brushwork, sgraffito and impasto generated in prepare_textures.py"
+    },
+    "art_main_normal.jpg": {
+      "file": "public/assets/room/textures/art_main_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 112218,
+      "sha256_16": "883fb030a0f7721c",
+      "note": "Original painting impasto normal map generated from accumulated stroke height"
+    },
+    "art_entry_diffuse.jpg": {
+      "file": "public/assets/room/textures/art_entry_diffuse.jpg",
+      "size": [
+        800,
+        1000
+      ],
+      "bytes": 193909,
+      "sha256_16": "431b64c4656d04cf",
+      "note": "Original entry artwork 'Quiet Arch' (olive arch, terracotta sun, ink horizon); procedural paint generated in prepare_textures.py"
+    },
+    "art_entry_normal.jpg": {
+      "file": "public/assets/room/textures/art_entry_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 77716,
+      "sha256_16": "b49260a075ed9408",
+      "note": "Original painting impasto normal map generated from accumulated stroke height"
+    },
+    "room-tv-art.jpg": {
+      "file": "docs/previews/room-tv-art.jpg",
+      "size": [
+        1600,
+        900
+      ],
+      "bytes": 127142,
+      "note": "Original preview-only TV artwork 'Afterglow' (not embedded in GLB; GLB TV screen ships off)"
+    },
+    "leaf_diffuse.jpg": {
+      "file": "public/assets/room/textures/leaf_diffuse.jpg",
+      "size": [
+        512,
+        1024
+      ],
+      "bytes": 56340,
+      "sha256_16": "211263e9d8cf4e30",
+      "note": "Original fiddle-leaf fig texture: deep green blade, yellow-green midrib, paired veins, mottling; generated in prepare_textures.py"
+    },
+    "ceramic_cream_diffuse.jpg": {
+      "file": "public/assets/room/textures/ceramic_cream_diffuse.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 183604,
+      "sha256_16": "4c2fec12e2b4cbbe",
+      "note": "Original procedural stoneware/glaze texture with iron speckles; generated in prepare_textures.py"
+    },
+    "ceramic_rust_diffuse.jpg": {
+      "file": "public/assets/room/textures/ceramic_rust_diffuse.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 128340,
+      "sha256_16": "8f702bccfbf82012",
+      "note": "Original procedural stoneware/glaze texture with iron speckles; generated in prepare_textures.py"
+    },
+    "ceramic_olive_diffuse.jpg": {
+      "file": "public/assets/room/textures/ceramic_olive_diffuse.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 103449,
+      "sha256_16": "93f8f093b338cdb5",
+      "note": "Original procedural stoneware/glaze texture with iron speckles; generated in prepare_textures.py"
+    },
+    "book_materia.jpg": {
+      "file": "public/assets/room/textures/book_materia.jpg",
+      "size": [
+        720,
+        960
+      ],
+      "note": "Original book cover design 'MATERIA'"
+    },
+    "book_quietform.jpg": {
+      "file": "public/assets/room/textures/book_quietform.jpg",
+      "size": [
+        720,
+        960
+      ],
+      "note": "Original book cover design 'QUIET FORM'"
+    },
+    "book_terra.jpg": {
+      "file": "public/assets/room/textures/book_terra.jpg",
+      "size": [
+        720,
+        960
+      ],
+      "note": "Original book cover design 'TERRA'"
+    }
+  },
+  "processed": {
+    "wood_floor_diffuse.jpg": {
+      "file": "public/assets/room/textures/wood_floor_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1432324,
+      "sha256_16": "714ae3491e5b23dc",
+      "note": "Poly Haven herringbone_parquet (CC0) - re-tinted to oiled mid-dark oak, broad oil sheen variation added"
+    },
+    "wood_floor_normal.jpg": {
+      "file": "public/assets/room/textures/wood_floor_normal.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 493252,
+      "sha256_16": "17591547e8b38463",
+      "note": "Poly Haven herringbone_parquet nor_gl (CC0) - resized"
+    },
+    "wood_floor_rough.jpg": {
+      "file": "public/assets/room/textures/wood_floor_rough.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 133003,
+      "sha256_16": "6b044f47602fc72e",
+      "note": "Poly Haven herringbone_parquet Rough (CC0) - remapped 0.36-0.56 for satin oiled oak"
+    },
+    "walnut_diffuse.jpg": {
+      "file": "public/assets/room/textures/walnut_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 706542,
+      "sha256_16": "30c18a12b18d30cb",
+      "note": "Poly Haven walnut_veneer (CC0) - re-tinted to deep warm walnut for slats/cabinetry"
+    },
+    "walnut_normal.jpg": {
+      "file": "public/assets/room/textures/walnut_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 155404,
+      "sha256_16": "7583dd8297a7bf05",
+      "note": "Poly Haven walnut_veneer nor_gl (CC0) - resized 1K"
+    },
+    "walnut_rough.jpg": {
+      "file": "public/assets/room/textures/walnut_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 110277,
+      "sha256_16": "c5787785176923f1",
+      "note": "Poly Haven walnut_veneer Rough (CC0) - remapped to satin lacquered walnut"
+    },
+    "wall_plaster_normal.jpg": {
+      "file": "public/assets/room/textures/wall_plaster_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 187007,
+      "sha256_16": "10940171eefc56ae",
+      "note": "Poly Haven beige_wall_001 nor_gl (CC0) - resized, softened for limewash"
+    },
+    "wall_plaster_rough.jpg": {
+      "file": "public/assets/room/textures/wall_plaster_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 16115,
+      "sha256_16": "a58cfdc758ee38c4",
+      "note": "Poly Haven beige_wall_001 Rough (CC0) - remapped to matte mineral paint 0.82-0.93"
+    },
+    "boucle_diffuse.jpg": {
+      "file": "public/assets/room/textures/boucle_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 669544,
+      "sha256_16": "d58e12e4b3f2992f",
+      "note": "Poly Haven curly_teddy_natural (CC0) - re-tinted to warm ivory boucle"
+    },
+    "boucle_normal.jpg": {
+      "file": "public/assets/room/textures/boucle_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 277078,
+      "sha256_16": "d2455e8d66a544ce",
+      "note": "Poly Haven curly_teddy_natural nor_gl (CC0) - resized 1K"
+    },
+    "boucle_rough.jpg": {
+      "file": "public/assets/room/textures/boucle_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 135787,
+      "sha256_16": "bcfaa621dc3d8bd2",
+      "note": "Poly Haven curly_teddy_natural Rough (CC0) - remapped to matte wool"
+    },
+    "linen_diffuse.jpg": {
+      "file": "public/assets/room/textures/linen_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1326904,
+      "sha256_16": "66761f67ba02eee3",
+      "note": "Poly Haven rough_linen (CC0) - re-tinted to warm oatmeal linen"
+    },
+    "linen_normal.jpg": {
+      "file": "public/assets/room/textures/linen_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 502549,
+      "sha256_16": "294326859f605060",
+      "note": "Poly Haven rough_linen nor_gl (CC0) - resized 1K"
+    },
+    "linen_rough.jpg": {
+      "file": "public/assets/room/textures/linen_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 165992,
+      "sha256_16": "250d1b0e0f95d06f",
+      "note": "Poly Haven rough_linen Rough (CC0) - remapped to matte linen"
+    },
+    "linen_olive_diffuse.jpg": {
+      "file": "public/assets/room/textures/linen_olive_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1002926,
+      "sha256_16": "2736a9e5088257eb",
+      "note": "Poly Haven rough_linen (CC0) - re-tinted to muted olive for cushions"
+    },
+    "linen_rust_diffuse.jpg": {
+      "file": "public/assets/room/textures/linen_rust_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1183887,
+      "sha256_16": "e8a0655c6d6d416d",
+      "note": "Poly Haven rough_linen (CC0) - re-tinted to terracotta for cushions"
+    },
+    "leather_diffuse.jpg": {
+      "file": "public/assets/room/textures/leather_diffuse.jpg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 2247169,
+      "sha256_16": "4b9085c4a31302d5",
+      "note": "Poly Haven fabric_leather_01 (CC0) - lifted to caramel cognac leather"
+    },
+    "leather_normal.jpg": {
+      "file": "public/assets/room/textures/leather_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 386312,
+      "sha256_16": "67ac5b71137421c6",
+      "note": "Poly Haven fabric_leather_01 nor_gl (CC0) - resized 1K"
+    },
+    "leather_rough.jpg": {
+      "file": "public/assets/room/textures/leather_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 251850,
+      "sha256_16": "dff9eaca28b26b20",
+      "note": "Poly Haven fabric_leather_01 Rough (CC0) - remapped to satin leather"
+    },
+    "waffle_diffuse.jpg": {
+      "file": "public/assets/room/textures/waffle_diffuse.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 200321,
+      "sha256_16": "780334644ad605ec",
+      "note": "Poly Haven waffle_pique_cotton (CC0) - re-tinted to burnt terracotta for the throw"
+    },
+    "waffle_normal.jpg": {
+      "file": "public/assets/room/textures/waffle_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 427932,
+      "sha256_16": "67d5b00fdcb88d65",
+      "note": "Poly Haven waffle_pique_cotton nor_gl (CC0) - 1K"
+    },
+    "waffle_rough.jpg": {
+      "file": "public/assets/room/textures/waffle_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 96988,
+      "sha256_16": "8c0abdfca6125a48",
+      "note": "Poly Haven waffle_pique_cotton Rough (CC0) - remapped matte cotton"
+    },
+    "woven_normal.jpg": {
+      "file": "public/assets/room/textures/woven_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 600334,
+      "sha256_16": "a22b90388263b0b5",
+      "note": "Poly Haven hessian_380 nor_gl (CC0) - resized 1K, used for rug and kilim"
+    },
+    "woven_rough.jpg": {
+      "file": "public/assets/room/textures/woven_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 108949,
+      "sha256_16": "3f2ef2d08b8f6476",
+      "note": "Poly Haven hessian_380 Rough (CC0) - remapped to dry wool pile"
+    },
+    "rug_normal.jpg": {
+      "file": "public/assets/room/textures/rug_normal.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 720704,
+      "sha256_16": "e8ecbbd33b741f40",
+      "note": "Poly Haven hessian_380 nor_gl (CC0) - 1K, strength 1.35 for wool pile"
+    },
+    "rug_rough.jpg": {
+      "file": "public/assets/room/textures/rug_rough.jpg",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 91966,
+      "sha256_16": "24b70fd03028b82f",
+      "note": "Poly Haven hessian_380 Rough (CC0) - remapped to dry wool 0.88-0.985"
+    },
+    "bark_diffuse.jpg": {
+      "file": "public/assets/room/textures/bark_diffuse.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 41898,
+      "sha256_16": "d59658547f182d8c",
+      "note": "Poly Haven walnut_veneer (CC0) - darkened and grain-emphasised as fiddle-leaf fig bark"
+    },
+    "bark_normal.jpg": {
+      "file": "public/assets/room/textures/bark_normal.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 40550,
+      "sha256_16": "7bd627f4c3b72666",
+      "note": "Poly Haven walnut_veneer nor_gl (CC0) - 512px, strengthened for bark"
+    },
+    "bark_rough.jpg": {
+      "file": "public/assets/room/textures/bark_rough.jpg",
+      "size": [
+        256,
+        256
+      ],
+      "bytes": 540,
+      "sha256_16": "e29b7ea3cd63b48e",
+      "note": "Neutral 0.82 roughness for bark"
+    }
+  },
+  "script": "tools/blender/room/prepare_textures.py"
+}

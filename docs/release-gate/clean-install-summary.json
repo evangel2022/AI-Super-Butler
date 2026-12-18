@@ -1,0 +1,73 @@
+{
+  "schema": "asb.release-gate.clean-install.v1",
+  "task": "ASB-RELEASE-GATE-001",
+  "generatedAt": "2026-12-18T14:39:01.501Z",
+  "ok": true,
+  "stagingDir": ".tools/release-package",
+  "stagingFrom": "RELEASE_FILE_MANIFEST.json (built before final docs; source/tests identical to final)",
+  "stagingFiles": 570,
+  "stagingBytes": 125400894,
+  "nodeVersion": "v26.13.0",
+  "pnpmVersion": "12.9.1",
+  "platform": "Windows 11 (local host)",
+  "install": {
+    "exit": 0,
+    "command": "pnpm install --frozen-lockfile",
+    "note": "Done in 1s using local pnpm store; not a cold/empty-cache or offline install"
+  },
+  "checks": {
+    "typecheck": 0,
+    "unit": 0,
+    "unitTests": "105/105",
+    "validateModels": 0,
+    "validateAssets": 0,
+    "build": 0
+  },
+  "modelValidation": {
+    "checked": 5,
+    "localOnlyFixturesPresent": 0,
+    "publicModelCount": 1,
+    "ok": true
+  },
+  "assetValidation": {
+    "checks": 29,
+    "ok": true
+  },
+  "publicE2E": {
+    "exit": 0,
+    "passed": 21,
+    "skipped": 11,
+    "failed": 0,
+    "seconds": 192,
+    "skippedExpected": [
+      "P1.2-1.4-01..04 real clips (4)",
+      "PRD-02/03/04/06/07 real clips/model (5)",
+      "RG-02 diagnostics real clip (1)",
+      "RG-04 error-restart section needs real clip (1)"
+    ],
+    "note": "No Mixkit local fixtures in staging; skip with LOCAL_ONLY_NOTE; first clean attempt had 1 failed RG-01 assertion (synthetic file request), fixed test-only and rerun full suite clean."
+  },
+  "hygieneStaging": {
+    "ok": true,
+    "findings": 0,
+    "scannedFiles": 343
+  },
+  "logs": [
+    "logs/clean-install.log",
+    "logs/clean-typecheck.log",
+    "logs/clean-unit-tests.log",
+    "logs/clean-model-validation.log",
+    "logs/clean-asset-validation.log",
+    "logs/clean-build.log",
+    "logs/clean-install-e2e.log",
+    "logs/clean-install-e2e-exit.txt",
+    "logs/staging-build.log",
+    "raw/hygiene-scan-staging.json"
+  ],
+  "limitations": [
+    "Used local pnpm store cache (not cold/offline)",
+    "Windows host only; CI Ubuntu/Node24 not run remotely",
+    "Real-model/real-clip tests skipped without local-only fixtures; covered locally in main workspace",
+    "Staging docs refreshed after clean run; source/tests/build unchanged"
+  ]
+}

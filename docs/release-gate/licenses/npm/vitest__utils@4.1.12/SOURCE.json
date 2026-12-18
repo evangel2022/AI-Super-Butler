@@ -1,0 +1,12 @@
+{
+  "name": "@vitest/utils",
+  "version": "4.1.12",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/vitest-dev/vitest/tree/main/packages/utils",
+  "author": "",
+  "description": "Shared Vitest utility functions",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-017",
+  "note": null
+}

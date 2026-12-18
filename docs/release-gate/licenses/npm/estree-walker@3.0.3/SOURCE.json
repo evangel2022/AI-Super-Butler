@@ -1,0 +1,12 @@
+{
+  "name": "estree-walker",
+  "version": "3.0.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/Rich-Harris/estree-walker#readme",
+  "author": "Rich Harris",
+  "description": "Traverse an ESTree-compliant AST",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-034",
+  "note": null
+}

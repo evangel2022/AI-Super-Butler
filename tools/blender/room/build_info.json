@@ -1,0 +1,1312 @@
+{
+  "objects_total": 126,
+  "meshes": 123,
+  "empties": 3,
+  "triangles": 212684,
+  "vertices": 116651,
+  "materials": [
+    "M_AC_Body",
+    "M_AC_LED",
+    "M_AC_Vent",
+    "M_Art_QuietArch",
+    "M_Art_Solstice",
+    "M_Bark_FiddleFig",
+    "M_BookCloth_Charcoal",
+    "M_BookCloth_Olive",
+    "M_BookCloth_Rust",
+    "M_BookPages",
+    "M_Book_Materia",
+    "M_Book_QuietForm",
+    "M_Book_Terra",
+    "M_CandleWax",
+    "M_CandleWick",
+    "M_Ceramic_Cream",
+    "M_Ceramic_Olive",
+    "M_Ceramic_Rust",
+    "M_CoveGlow_Warm",
+    "M_DiffuserGlass",
+    "M_DriedStem",
+    "M_EntryGlow_Warm",
+    "M_EucalyptusLeaf",
+    "M_Fabric_BoucleCream",
+    "M_Fabric_Kilim",
+    "M_Fabric_LinenOatmeal",
+    "M_Fabric_LinenOlive",
+    "M_Fabric_LinenRust",
+    "M_Fabric_WaffleTerracotta",
+    "M_FloorLampGlow",
+    "M_Leaf_FiddleFig",
+    "M_Leather_Cognac",
+    "M_MainLightGlow",
+    "M_Metal_Black",
+    "M_Metal_Brass",
+    "M_Metal_BrassBrushed",
+    "M_Metal_DarkBronze",
+    "M_OliveFruit",
+    "M_OliveLeaf",
+    "M_Pebble",
+    "M_ReedStick",
+    "M_Rug_FringeYarn",
+    "M_Rug_WoolOatmeal",
+    "M_Sheer_Linen",
+    "M_Skirting_WarmWhite",
+    "M_SlatBacking_Felt",
+    "M_Soil",
+    "M_SpeakerFabric",
+    "M_Stone_Travertine",
+    "M_TV_Body",
+    "M_TV_Frame_Graphite",
+    "M_TV_Screen",
+    "M_Wall_Plaster_Ivory",
+    "M_WindowGlass",
+    "M_WoodFloor_OakHerringbone",
+    "M_Wood_Walnut"
+  ],
+  "material_count": 56,
+  "bounds_blender": {
+    "min": [
+      -4.99,
+      -4.0,
+      -0.06
+    ],
+    "max": [
+      4.06,
+      3.58,
+      3.34
+    ]
+  },
+  "objects": [
+    {
+      "name": "Architecture_Ceiling",
+      "type": "MESH",
+      "tris": 12,
+      "verts": 8,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Ceiling_CoveGlow",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_CoveGlow_Warm"
+      ]
+    },
+    {
+      "name": "Architecture_Ceiling_CoveSlot",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_Metal_Black"
+      ]
+    },
+    {
+      "name": "Architecture_Door_Casing",
+      "type": "MESH",
+      "tris": 648,
+      "verts": 336,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Architecture_Door_Threshold",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_Metal_DarkBronze"
+      ]
+    },
+    {
+      "name": "Architecture_EntryFloor",
+      "type": "MESH",
+      "tris": 12,
+      "verts": 8,
+      "materials": [
+        "M_WoodFloor_OakHerringbone"
+      ]
+    },
+    {
+      "name": "Architecture_Entry_Ceiling",
+      "type": "MESH",
+      "tris": 12,
+      "verts": 8,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Entry_Skirting",
+      "type": "MESH",
+      "tris": 324,
+      "verts": 168,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Architecture_Entry_Walls",
+      "type": "MESH",
+      "tris": 36,
+      "verts": 24,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Floor",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_WoodFloor_OakHerringbone"
+      ]
+    },
+    {
+      "name": "Architecture_Skirting",
+      "type": "MESH",
+      "tris": 432,
+      "verts": 224,
+      "materials": [
+        "M_Skirting_WarmWhite"
+      ]
+    },
+    {
+      "name": "Architecture_TV_BrassTrim",
+      "type": "MESH",
+      "tris": 432,
+      "verts": 224,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Architecture_TV_PanelReturn",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Architecture_TV_SlatBacking",
+      "type": "MESH",
+      "tris": 12,
+      "verts": 8,
+      "materials": [
+        "M_SlatBacking_Felt"
+      ]
+    },
+    {
+      "name": "Architecture_TV_SlatWall",
+      "type": "MESH",
+      "tris": 4644,
+      "verts": 2408,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Architecture_Wall_Right",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Wall_TV",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Wall_Window",
+      "type": "MESH",
+      "tris": 72,
+      "verts": 48,
+      "materials": [
+        "M_Wall_Plaster_Ivory"
+      ]
+    },
+    {
+      "name": "Architecture_Window_Frame",
+      "type": "MESH",
+      "tris": 756,
+      "verts": 392,
+      "materials": [
+        "M_Metal_Black"
+      ]
+    },
+    {
+      "name": "Architecture_Window_Sill",
+      "type": "MESH",
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "M_Stone_Travertine"
+      ]
+    },
+    {
+      "name": "Curtain_Left",
+      "type": "MESH",
+      "tris": 16816,
+      "verts": 8410,
+      "materials": [
+        "M_Fabric_LinenOatmeal"
+      ]
+    },
+    {
+      "name": "Curtain_Right",
+      "type": "MESH",
+      "tris": 16816,
+      "verts": 8410,
+      "materials": [
+        "M_Fabric_LinenOatmeal"
+      ]
+    },
+    {
+      "name": "Decor_Art_Entry",
+      "type": "MESH",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "M_Art_QuietArch"
+      ]
+    },
+    {
+      "name": "Decor_Art_Entry_Frame",
+      "type": "MESH",
+      "tris": 432,
+      "verts": 224,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Decor_Art_Main",
+      "type": "MESH",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "M_Art_Solstice"
+      ]
+    },
+    {
+      "name": "Decor_Art_Main_BrassSlip",
+      "type": "MESH",
+      "tris": 176,
+      "verts": 96,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Decor_Art_Main_Frame",
+      "type": "MESH",
+      "tris": 752,
+      "verts": 384,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Decor_Book_Coffee_1",
+      "type": "MESH",
+      "tris": 434,
+      "verts": 228,
+      "materials": [
+        "M_BookPages",
+        "M_BookCloth_Charcoal",
+        "M_Book_QuietForm"
+      ]
+    },
+    {
+      "name": "Decor_Book_Coffee_2",
+      "type": "MESH",
+      "tris": 434,
+      "verts": 228,
+      "materials": [
+        "M_BookPages",
+        "M_BookCloth_Rust",
+        "M_Book_Terra"
+      ]
+    },
+    {
+      "name": "Decor_Book_Console_1",
+      "type": "MESH",
+      "tris": 434,
+      "verts": 228,
+      "materials": [
+        "M_BookPages",
+        "M_BookCloth_Olive",
+        "M_Book_Materia"
+      ]
+    },
+    {
+      "name": "Decor_Book_Console_2",
+      "type": "MESH",
+      "tris": 434,
+      "verts": 228,
+      "materials": [
+        "M_BookPages",
+        "M_BookCloth_Charcoal",
+        "M_Book_QuietForm"
+      ]
+    },
+    {
+      "name": "Decor_Book_SideTable",
+      "type": "MESH",
+      "tris": 434,
+      "verts": 228,
+      "materials": [
+        "M_BookPages",
+        "M_BookCloth_Rust",
+        "M_Book_Terra"
+      ]
+    },
+    {
+      "name": "Decor_Bowl_Coffee",
+      "type": "MESH",
+      "tris": 1150,
+      "verts": 586,
+      "materials": [
+        "M_Ceramic_Cream"
+      ]
+    },
+    {
+      "name": "Decor_Bowl_Console",
+      "type": "MESH",
+      "tris": 1150,
+      "verts": 586,
+      "materials": [
+        "M_Ceramic_Olive"
+      ]
+    },
+    {
+      "name": "Decor_Bowl_Orbs",
+      "type": "MESH",
+      "tris": 1584,
+      "verts": 798,
+      "materials": [
+        "M_Metal_Brass",
+        "M_Stone_Travertine",
+        "M_Metal_BrassBrushed"
+      ]
+    },
+    {
+      "name": "Decor_Candles",
+      "type": "MESH",
+      "tris": 1952,
+      "verts": 1036,
+      "materials": [
+        "M_Metal_Brass",
+        "M_CandleWax",
+        "M_CandleWick"
+      ]
+    },
+    {
+      "name": "Decor_Cup_Saucer",
+      "type": "MESH",
+      "tris": 1340,
+      "verts": 688,
+      "materials": [
+        "M_Ceramic_Olive",
+        "M_Ceramic_Cream"
+      ]
+    },
+    {
+      "name": "Decor_Diffuser",
+      "type": "MESH",
+      "tris": 1466,
+      "verts": 835,
+      "materials": [
+        "M_DiffuserGlass",
+        "M_Metal_Brass",
+        "M_ReedStick"
+      ]
+    },
+    {
+      "name": "Decor_Eucalyptus_Coffee",
+      "type": "MESH",
+      "tris": 2904,
+      "verts": 1800,
+      "materials": [
+        "M_DriedStem",
+        "M_EucalyptusLeaf"
+      ]
+    },
+    {
+      "name": "Decor_Eucalyptus_Console",
+      "type": "MESH",
+      "tris": 2928,
+      "verts": 1836,
+      "materials": [
+        "M_DriedStem",
+        "M_EucalyptusLeaf"
+      ]
+    },
+    {
+      "name": "Decor_OliveBranches_Console",
+      "type": "MESH",
+      "tris": 7504,
+      "verts": 4270,
+      "materials": [
+        "M_DriedStem",
+        "M_OliveLeaf",
+        "M_OliveFruit"
+      ]
+    },
+    {
+      "name": "Decor_Pillow_1_Kilim",
+      "type": "MESH",
+      "tris": 972,
+      "verts": 488,
+      "materials": [
+        "M_Fabric_Kilim"
+      ]
+    },
+    {
+      "name": "Decor_Pillow_2_Olive",
+      "type": "MESH",
+      "tris": 972,
+      "verts": 488,
+      "materials": [
+        "M_Fabric_LinenOlive"
+      ]
+    },
+    {
+      "name": "Decor_Pillow_3_Rust",
+      "type": "MESH",
+      "tris": 972,
+      "verts": 488,
+      "materials": [
+        "M_Fabric_LinenRust"
+      ]
+    },
+    {
+      "name": "Decor_Pillow_4_Cognac",
+      "type": "MESH",
+      "tris": 972,
+      "verts": 488,
+      "materials": [
+        "M_Leather_Cognac"
+      ]
+    },
+    {
+      "name": "Decor_Pillow_5_Waffle",
+      "type": "MESH",
+      "tris": 972,
+      "verts": 488,
+      "materials": [
+        "M_Fabric_WaffleTerracotta"
+      ]
+    },
+    {
+      "name": "Decor_Rug",
+      "type": "MESH",
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "M_Rug_WoolOatmeal"
+      ]
+    },
+    {
+      "name": "Decor_Rug_Fringe",
+      "type": "MESH",
+      "tris": 11264,
+      "verts": 10560,
+      "materials": [
+        "M_Rug_FringeYarn"
+      ]
+    },
+    {
+      "name": "Decor_Sculpture_Stack",
+      "type": "MESH",
+      "tris": 2878,
+      "verts": 1499,
+      "materials": [
+        "M_Stone_Travertine",
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Decor_Speaker",
+      "type": "MESH",
+      "tris": 1020,
+      "verts": 523,
+      "materials": [
+        "M_SpeakerFabric",
+        "M_Metal_BrassBrushed"
+      ]
+    },
+    {
+      "name": "Decor_Throw",
+      "type": "MESH",
+      "tris": 19616,
+      "verts": 9810,
+      "materials": [
+        "M_Fabric_WaffleTerracotta"
+      ]
+    },
+    {
+      "name": "Decor_Tray",
+      "type": "MESH",
+      "tris": 1844,
+      "verts": 968,
+      "materials": [
+        "M_Wood_Walnut",
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Decor_Vase_CoffeeBud",
+      "type": "MESH",
+      "tris": 1532,
+      "verts": 780,
+      "materials": [
+        "M_Ceramic_Cream"
+      ]
+    },
+    {
+      "name": "Decor_Vase_ConsoleCream",
+      "type": "MESH",
+      "tris": 1532,
+      "verts": 780,
+      "materials": [
+        "M_Ceramic_Cream"
+      ]
+    },
+    {
+      "name": "Decor_Vase_ConsoleTall",
+      "type": "MESH",
+      "tris": 2236,
+      "verts": 1134,
+      "materials": [
+        "M_Ceramic_Rust"
+      ]
+    },
+    {
+      "name": "Device_AC",
+      "type": "EMPTY",
+      "children": [
+        "Fixture_AC_Body",
+        "Fixture_AC_FrontPanel",
+        "Fixture_AC_LED",
+        "Fixture_AC_LEDBezel",
+        "Fixture_AC_Louver_0",
+        "Fixture_AC_Louver_1",
+        "Fixture_AC_Louver_2",
+        "Fixture_AC_Louver_3",
+        "Fixture_AC_Mark",
+        "Fixture_AC_Vent"
+      ]
+    },
+    {
+      "name": "Device_CeilingLight",
+      "type": "EMPTY",
+      "children": [
+        "Fixture_Chandelier_ArmA",
+        "Fixture_Chandelier_ArmB",
+        "Fixture_Chandelier_ArmC",
+        "Fixture_Chandelier_Canopy",
+        "Fixture_Chandelier_CollarA",
+        "Fixture_Chandelier_CollarB",
+        "Fixture_Chandelier_CollarC",
+        "Fixture_Chandelier_DropA",
+        "Fixture_Chandelier_DropB",
+        "Fixture_Chandelier_DropC",
+        "Fixture_Chandelier_FinialA",
+        "Fixture_Chandelier_FinialB",
+        "Fixture_Chandelier_FinialC",
+        "Fixture_Chandelier_GlobeA",
+        "Fixture_Chandelier_GlobeB",
+        "Fixture_Chandelier_GlobeC",
+        "Fixture_Chandelier_Hub",
+        "Fixture_Chandelier_HubCap",
+        "Fixture_Chandelier_KnuckleA",
+        "Fixture_Chandelier_Stem"
+      ]
+    },
+    {
+      "name": "Device_FloorLamp",
+      "type": "EMPTY",
+      "children": [
+        "Fixture_FloorLamp_Base",
+        "Fixture_FloorLamp_BaseRing",
+        "Fixture_FloorLamp_Bulb",
+        "Fixture_FloorLamp_Collar_120",
+        "Fixture_FloorLamp_Collar_55",
+        "Fixture_FloorLamp_Dimmer",
+        "Fixture_FloorLamp_Finial",
+        "Fixture_FloorLamp_Rim_1427",
+        "Fixture_FloorLamp_Rim_1738",
+        "Fixture_FloorLamp_Shade",
+        "Fixture_FloorLamp_Stem",
+        "Fixture_FloorLamp_TopStem"
+      ]
+    },
+    {
+      "name": "Device_TV_Screen",
+      "type": "MESH",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "M_TV_Screen"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Body",
+      "type": "MESH",
+      "tris": 764,
+      "verts": 384,
+      "materials": [
+        "M_AC_Body"
+      ]
+    },
+    {
+      "name": "Fixture_AC_FrontPanel",
+      "type": "MESH",
+      "tris": 300,
+      "verts": 152,
+      "materials": [
+        "M_AC_Body"
+      ]
+    },
+    {
+      "name": "Fixture_AC_LED",
+      "type": "MESH",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "M_AC_LED"
+      ]
+    },
+    {
+      "name": "Fixture_AC_LEDBezel",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Louver_0",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Louver_1",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Louver_2",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Louver_3",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Mark",
+      "type": "MESH",
+      "tris": 224,
+      "verts": 114,
+      "materials": [
+        "M_Metal_BrassBrushed"
+      ]
+    },
+    {
+      "name": "Fixture_AC_Vent",
+      "type": "MESH",
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "M_AC_Vent"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_ArmA",
+      "type": "MESH",
+      "tris": 1216,
+      "verts": 630,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_ArmB",
+      "type": "MESH",
+      "tris": 1016,
+      "verts": 530,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_ArmC",
+      "type": "MESH",
+      "tris": 1016,
+      "verts": 530,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_Canopy",
+      "type": "MESH",
+      "tris": 572,
+      "verts": 294,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_CollarA",
+      "type": "MESH",
+      "tris": 556,
+      "verts": 287,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_CollarB",
+      "type": "MESH",
+      "tris": 556,
+      "verts": 287,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_CollarC",
+      "type": "MESH",
+      "tris": 556,
+      "verts": 287,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_DropA",
+      "type": "MESH",
+      "tris": 28,
+      "verts": 32,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_DropB",
+      "type": "MESH",
+      "tris": 28,
+      "verts": 32,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_DropC",
+      "type": "MESH",
+      "tris": 28,
+      "verts": 32,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_FinialA",
+      "type": "MESH",
+      "tris": 360,
+      "verts": 182,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_FinialB",
+      "type": "MESH",
+      "tris": 360,
+      "verts": 182,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_FinialC",
+      "type": "MESH",
+      "tris": 360,
+      "verts": 182,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_GlobeA",
+      "type": "MESH",
+      "tris": 3472,
+      "verts": 1738,
+      "materials": [
+        "M_MainLightGlow"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_GlobeB",
+      "type": "MESH",
+      "tris": 3472,
+      "verts": 1738,
+      "materials": [
+        "M_MainLightGlow"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_GlobeC",
+      "type": "MESH",
+      "tris": 3472,
+      "verts": 1738,
+      "materials": [
+        "M_MainLightGlow"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_Hub",
+      "type": "MESH",
+      "tris": 960,
+      "verts": 482,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_HubCap",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_KnuckleA",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Chandelier_Stem",
+      "type": "MESH",
+      "tris": 76,
+      "verts": 60,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_Curtain_Track",
+      "type": "MESH",
+      "tris": 540,
+      "verts": 280,
+      "materials": [
+        "M_Metal_DarkBronze"
+      ]
+    },
+    {
+      "name": "Fixture_EntrySconce",
+      "type": "MESH",
+      "tris": 1840,
+      "verts": 942,
+      "materials": [
+        "M_Metal_Brass",
+        "M_EntryGlow_Warm"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Base",
+      "type": "MESH",
+      "tris": 892,
+      "verts": 455,
+      "materials": [
+        "M_Metal_DarkBronze"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_BaseRing",
+      "type": "MESH",
+      "tris": 384,
+      "verts": 260,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Bulb",
+      "type": "MESH",
+      "tris": 840,
+      "verts": 422,
+      "materials": [
+        "M_MainLightGlow"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Collar_120",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Collar_55",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Dimmer",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Finial",
+      "type": "MESH",
+      "tris": 528,
+      "verts": 266,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Rim_1427",
+      "type": "MESH",
+      "tris": 384,
+      "verts": 260,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Rim_1738",
+      "type": "MESH",
+      "tris": 384,
+      "verts": 260,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Shade",
+      "type": "MESH",
+      "tris": 2040,
+      "verts": 1022,
+      "materials": [
+        "M_FloorLampGlow"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_Stem",
+      "type": "MESH",
+      "tris": 96,
+      "verts": 70,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_FloorLamp_TopStem",
+      "type": "MESH",
+      "tris": 28,
+      "verts": 32,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Fixture_TVConsole_LED",
+      "type": "MESH",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "M_CoveGlow_Warm"
+      ]
+    },
+    {
+      "name": "Fixture_TV_Bezel",
+      "type": "MESH",
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "M_TV_Frame_Graphite"
+      ]
+    },
+    {
+      "name": "Fixture_TV_Body",
+      "type": "MESH",
+      "tris": 296,
+      "verts": 152,
+      "materials": [
+        "M_TV_Body",
+        "M_TV_Frame_Graphite"
+      ]
+    },
+    {
+      "name": "Fixture_TV_Standby",
+      "type": "MESH",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "M_AC_LED"
+      ]
+    },
+    {
+      "name": "Furniture_Armchair_Leather",
+      "type": "MESH",
+      "tris": 4404,
+      "verts": 2208,
+      "materials": [
+        "M_Leather_Cognac"
+      ]
+    },
+    {
+      "name": "Furniture_Armchair_Legs",
+      "type": "MESH",
+      "tris": 1568,
+      "verts": 960,
+      "materials": [
+        "M_Wood_Walnut",
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Furniture_CoffeeTable_Base",
+      "type": "MESH",
+      "tris": 3064,
+      "verts": 1552,
+      "materials": [
+        "M_Stone_Travertine"
+      ]
+    },
+    {
+      "name": "Furniture_CoffeeTable_Top",
+      "type": "MESH",
+      "tris": 428,
+      "verts": 216,
+      "materials": [
+        "M_Stone_Travertine"
+      ]
+    },
+    {
+      "name": "Furniture_SideTable_Base",
+      "type": "MESH",
+      "tris": 1432,
+      "verts": 733,
+      "materials": [
+        "M_Metal_DarkBronze",
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Furniture_SideTable_Top",
+      "type": "MESH",
+      "tris": 958,
+      "verts": 487,
+      "materials": [
+        "M_Stone_Travertine"
+      ]
+    },
+    {
+      "name": "Furniture_Sofa",
+      "type": "MESH",
+      "tris": 9176,
+      "verts": 4608,
+      "materials": [
+        "M_Fabric_BoucleCream"
+      ]
+    },
+    {
+      "name": "Furniture_Sofa_Legs_Brass",
+      "type": "MESH",
+      "tris": 1128,
+      "verts": 600,
+      "materials": [
+        "M_Metal_Brass"
+      ]
+    },
+    {
+      "name": "Furniture_Sofa_Legs_Walnut",
+      "type": "MESH",
+      "tris": 840,
+      "verts": 450,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Furniture_TVConsole_Body",
+      "type": "MESH",
+      "tris": 296,
+      "verts": 152,
+      "materials": [
+        "M_Wood_Walnut",
+        "M_SlatBacking_Felt"
+      ]
+    },
+    {
+      "name": "Furniture_TVConsole_Pulls",
+      "type": "MESH",
+      "tris": 324,
+      "verts": 168,
+      "materials": [
+        "M_Metal_DarkBronze"
+      ]
+    },
+    {
+      "name": "Furniture_TVConsole_Reeded",
+      "type": "MESH",
+      "tris": 19232,
+      "verts": 9824,
+      "materials": [
+        "M_Wood_Walnut"
+      ]
+    },
+    {
+      "name": "Furniture_TVConsole_Top",
+      "type": "MESH",
+      "tris": 300,
+      "verts": 152,
+      "materials": [
+        "M_Stone_Travertine"
+      ]
+    },
+    {
+      "name": "Plant_FiddleLeafFig_Leaves",
+      "type": "MESH",
+      "tris": 9702,
+      "verts": 5880,
+      "materials": [
+        "M_Leaf_FiddleFig"
+      ]
+    },
+    {
+      "name": "Plant_FiddleLeafFig_Pot",
+      "type": "MESH",
+      "tris": 2460,
+      "verts": 1246,
+      "materials": [
+        "M_Ceramic_Cream"
+      ]
+    },
+    {
+      "name": "Plant_FiddleLeafFig_Soil",
+      "type": "MESH",
+      "tris": 3614,
+      "verts": 1835,
+      "materials": [
+        "M_Soil",
+        "M_Pebble"
+      ]
+    },
+    {
+      "name": "Plant_FiddleLeafFig_Trunk",
+      "type": "MESH",
+      "tris": 5956,
+      "verts": 4210,
+      "materials": [
+        "M_Bark_FiddleFig"
+      ]
+    },
+    {
+      "name": "Sheer_Curtain",
+      "type": "MESH",
+      "tris": 2304,
+      "verts": 1261,
+      "materials": [
+        "M_Sheer_Linen"
+      ]
+    },
+    {
+      "name": "Window_Glass",
+      "type": "MESH",
+      "tris": 12,
+      "verts": 24,
+      "materials": [
+        "M_WindowGlass"
+      ]
+    }
+  ],
+  "glb_bytes": 34567188,
+  "anchors_three": {
+    "main": [
+      -0.65,
+      2.42,
+      -0.85
+    ],
+    "floor": [
+      -2.78,
+      1.58,
+      0.42
+    ],
+    "ac": [
+      0.95,
+      2.64,
+      -3.34
+    ],
+    "tv": [
+      -0.55,
+      1.66,
+      -3.225
+    ],
+    "curtain_left": [
+      -3.6,
+      3.06,
+      -3.16
+    ],
+    "curtain_right": [
+      -3.6,
+      3.06,
+      0.88
+    ]
+  },
+  "built_utc": "2026-12-18T04:39:14Z",
+  "build_seconds": 4.4
+}

@@ -1,0 +1,12 @@
+{
+  "name": "glsl-noise",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/hughsk/glsl-noise#readme",
+  "author": "Ian McEwan, Ashima Arts, Stefan Gustavson",
+  "description": "webgl-noise shaders ported to work with glslify",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-038",
+  "note": null
+}

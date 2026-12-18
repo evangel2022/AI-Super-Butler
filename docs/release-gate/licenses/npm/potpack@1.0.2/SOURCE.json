@@ -1,0 +1,12 @@
+{
+  "name": "potpack",
+  "version": "1.0.2",
+  "license": "ISC",
+  "scope": "production",
+  "homepage": "https://mapbox.github.io/potpack/",
+  "author": "Vladimir Agafonkin",
+  "description": "A tiny library for packing 2D rectangles (for sprite layouts)",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-097",
+  "note": null
+}

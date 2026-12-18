@@ -1,0 +1,12 @@
+{
+  "name": "@monogrid/gainmap-js",
+  "version": "3.7.5",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/MONOGRID/gainmap-js#readme",
+  "author": "MONOGRID",
+  "description": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-007",
+  "note": null
+}

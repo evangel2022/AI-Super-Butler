@@ -1,0 +1,12 @@
+{
+  "name": "rollup",
+  "version": "4.71.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://rollupjs.org/",
+  "author": "Rich Harris",
+  "description": "Next-generation ES module bundler",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-011",
+  "note": null
+}

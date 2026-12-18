@@ -1,0 +1,12 @@
+{
+  "name": "cross-spawn",
+  "version": "7.1.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/moxystudio/node-cross-spawn",
+  "author": "André Cruz",
+  "description": "Cross platform child_process#spawn and child_process#spawnSync",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-027",
+  "note": null
+}

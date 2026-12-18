@@ -1,0 +1,12 @@
+{
+  "name": "fdir",
+  "version": "6.5.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/thecodrr/fdir#readme",
+  "author": "thecodrr",
+  "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-035",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "react-refresh",
+  "version": "0.18.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://react.dev/",
+  "author": "",
+  "description": "React is a JavaScript library for building user interfaces.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-058",
+  "note": null
+}

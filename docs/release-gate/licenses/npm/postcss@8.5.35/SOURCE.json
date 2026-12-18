@@ -1,0 +1,12 @@
+{
+  "name": "postcss",
+  "version": "8.5.35",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://postcss.org/",
+  "author": "Andrey Sitnik",
+  "description": "Tool for transforming styles with JS plugins",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-057",
+  "note": null
+}

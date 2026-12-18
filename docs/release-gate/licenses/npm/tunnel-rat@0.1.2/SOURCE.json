@@ -1,0 +1,12 @@
+{
+  "name": "tunnel-rat",
+  "version": "0.1.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/tunnel-rat#readme",
+  "author": "Paul Henschel",
+  "description": "non gratum anus rodentum",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-074",
+  "note": null
+}

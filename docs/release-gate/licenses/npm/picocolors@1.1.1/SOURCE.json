@@ -1,0 +1,12 @@
+{
+  "name": "picocolors",
+  "version": "1.1.1",
+  "license": "ISC",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/alexeyraspopov/picocolors#readme",
+  "author": "Alexey Raspopov",
+  "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-096",
+  "note": null
+}

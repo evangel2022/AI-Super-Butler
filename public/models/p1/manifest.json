@@ -1,0 +1,120 @@
+{
+  "schema": "asb.p1.model-manifest.v1",
+  "generatedAt": "2026-12-18",
+  "runtime": {
+    "package": "@mediapipe/tasks-vision",
+    "version": "0.10.17",
+    "license": "Apache-2.0",
+    "localRuntime": true
+  },
+  "models": {
+    "pose": {
+      "id": "pose_landmarker_lite",
+      "file": "public/models/p1/pose_landmarker_lite.task",
+      "bytes": 5777746,
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "license": "Apache-2.0",
+      "sourceUrl": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/latest/pose_landmarker_lite.task",
+      "card": "docs/p1/licenses/Model-Card-BlazePose-GHUM-3D.pdf",
+      "cardSource": "https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf",
+      "notes": "BlazePose GHUM 3D Lite, MediaPipe Tasks Vision. Outputs 33 normalized landmarks + world landmarks for at most one person (numPoses=1)."
+    }
+  },
+  "wasm": {
+    "source": "node_modules/@mediapipe/tasks-vision/wasm",
+    "targetDir": "public/wasm/p1",
+    "files": [
+      {
+        "file": "public/wasm/p1/vision_wasm_internal.js",
+        "bytes": 203819,
+        "sha256": "33a4125f825b343d2d9773951a73692f40bee368c9b591af8ff652fd501af90b"
+      },
+      {
+        "file": "public/wasm/p1/vision_wasm_internal.wasm",
+        "bytes": 9514390,
+        "sha256": "c88cf472dd5cab0a3954b071e5f442102ded3701dcccc987a7a02ee8f54aae85"
+      },
+      {
+        "file": "public/wasm/p1/vision_wasm_nosimd_internal.js",
+        "bytes": 203672,
+        "sha256": "4e8d07dcf8cbb55b343cd76b7fc30d4303220f049d5529d6412f6f93296726a8"
+      },
+      {
+        "file": "public/wasm/p1/vision_wasm_nosimd_internal.wasm",
+        "bytes": 9379090,
+        "sha256": "f840f69d7229f89dedaed39c7ac7a52f0964a7cec02d6cb1ac9eff891db86dc2"
+      }
+    ]
+  },
+  "fixtures": {
+    "license": "Mixkit Free License (see tests/fixtures/p1/real/SOURCES.md)",
+    "publicRelease": "excluded",
+    "note": "All Mixkit real-footage fixtures are LOCAL-ONLY test assets; not part of the public release or public manifest validation. See tests/fixtures/p1/real/SOURCES.md."
+  },
+  "excludedAssets": [
+    {
+      "id": "efficientdet_lite0",
+      "file": "efficientdet_lite0.tflite",
+      "bytes": 7254339,
+      "sha256": "4b59100025bea1235a84c1038879a6cccc9f6c49f5e41144e91e74d99e780993",
+      "sourceUrl": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/latest/efficientdet_lite0.tflite",
+      "reason": "Removed from the public release in ASB-RELEASE-GATE-001: no sufficient per-weight official license evidence found (no standalone model card in mediapipe-assets; official docs do not state weight license). Local copy isolated under .tools/release-excluded/ (not distributed)."
+    }
+  ],
+  "localOnlyExcludedFixtures": [
+    {
+      "file": "tests/fixtures/p1/real/person-sit-stand-720p.mp4",
+      "bytes": 2693858,
+      "sha256": "7f08e531a637bbbf2f50aa1fc92a3027072bc152dca424bd4efdab693a3ea752",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 8760,
+      "source": "Mixkit 12866"
+    },
+    {
+      "file": "tests/fixtures/p1/real/person-enter-leave-720p.mp4",
+      "bytes": 7066588,
+      "sha256": "ea60b6c243d05d90c0b316370005f06bb4de3d925b7bd14019f199745a7963b5",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 19080,
+      "source": "Mixkit 27591"
+    },
+    {
+      "file": "tests/fixtures/p1/real/person-walk-1080p.mp4",
+      "bytes": 33839305,
+      "sha256": "9cd010dbf88c86c9d22412edc8450e7dcd712d3bb0c8c6c365b86d79ad0085d3",
+      "width": 1920,
+      "height": 1080,
+      "durationMs": 11880,
+      "source": "Mixkit 4855"
+    },
+    {
+      "file": "tests/fixtures/p1/real/person-two-720p.mp4",
+      "bytes": 5787571,
+      "sha256": "6073500c468015e4ac7e97960e6edae6dcc1d3d75d99285dc95e66e1b4228b68",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 20395,
+      "source": "Mixkit 5559 (real two-person clip, unmodified copy)"
+    },
+    {
+      "file": "tests/fixtures/p1/real/person-lost-reacquire-720p.mp4",
+      "bytes": 2927440,
+      "sha256": "163449b2a8c391624629ffb3d33b48894f849f9bd1d0596081b19a16d3b8d83f",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 9421,
+      "source": "Derived real-footage fixture from Mixkit 27591 (segments 6.6–9.6s + 0.2–2.4s + 8.0–12.0s; real empty-scene gap)"
+    },
+    {
+      "file": "tests/fixtures/p1/real/person-lost-away-720p.mp4",
+      "bytes": 4542220,
+      "sha256": "858eca9c6a1db45b96ad78bcc1d12464d1f7eedc1c4ef4e13a57e3ebc9b74206",
+      "width": 1280,
+      "height": 720,
+      "durationMs": 13884,
+      "source": "Derived real-footage fixture from Mixkit 27591 (segments 6.6–9.6s + ~7s real empty-scene gap + 8.0–11.5s)"
+    }
+  ]
+}

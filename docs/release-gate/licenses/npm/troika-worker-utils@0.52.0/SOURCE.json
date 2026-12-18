@@ -1,0 +1,12 @@
+{
+  "name": "troika-worker-utils",
+  "version": "0.52.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/protectwise/troika#readme",
+  "author": "Jason Johnston",
+  "description": "Utilities for executing code in Web Workers",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-073",
+  "note": null
+}

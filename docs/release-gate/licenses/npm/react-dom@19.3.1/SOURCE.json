@@ -1,0 +1,12 @@
+{
+  "name": "react-dom",
+  "version": "19.3.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://react.dev/",
+  "author": "",
+  "description": "React package for working with the DOM.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-058",
+  "note": null
+}

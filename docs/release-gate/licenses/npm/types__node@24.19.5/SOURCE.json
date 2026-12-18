@@ -1,0 +1,12 @@
+{
+  "name": "@types/node",
+  "version": "24.19.5",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node",
+  "author": "",
+  "description": "TypeScript definitions for node",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

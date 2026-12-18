@@ -1,0 +1,12 @@
+{
+  "name": "@mediapipe/tasks-vision",
+  "version": "0.10.17",
+  "license": "Apache-2.0",
+  "scope": "production",
+  "homepage": "http://mediapipe.dev",
+  "author": "mediapipe@google.com",
+  "description": "MediaPipe Vision Tasks",
+  "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+  "licenseTextId": "L-084",
+  "note": "npm metadata license Apache-2.0, author mediapipe@google.com; package tarball/README contain no LICENSE file. Apache-2.0 canonical text used (same license as MediaPipe repo)."
+}

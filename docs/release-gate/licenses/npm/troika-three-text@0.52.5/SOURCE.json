@@ -1,0 +1,12 @@
+{
+  "name": "troika-three-text",
+  "version": "0.52.5",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/protectwise/troika#readme",
+  "author": "Jason Johnston",
+  "description": "SDF-based text rendering for Three.js",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-073",
+  "note": null
+}

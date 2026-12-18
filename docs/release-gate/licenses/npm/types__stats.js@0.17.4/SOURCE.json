@@ -1,0 +1,12 @@
+{
+  "name": "@types/stats.js",
+  "version": "0.17.4",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/stats.js",
+  "author": "",
+  "description": "TypeScript definitions for stats.js",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

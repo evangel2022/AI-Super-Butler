@@ -1,0 +1,12 @@
+{
+  "name": "@babel/traverse",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-traverse",
+  "author": "The Babel Team",
+  "description": "The Babel Traverse module maintains the overall tree state, and is responsible for replacing, removing, and adding nodes",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

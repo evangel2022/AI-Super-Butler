@@ -1,0 +1,12 @@
+{
+  "name": "vite",
+  "version": "7.3.8",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://vite.dev",
+  "author": "Evan You",
+  "description": "Native-ESM powered web dev build tool",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-078",
+  "note": null
+}

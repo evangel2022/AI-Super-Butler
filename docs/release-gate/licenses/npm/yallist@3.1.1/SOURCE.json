@@ -1,0 +1,12 @@
+{
+  "name": "yallist",
+  "version": "3.1.1",
+  "license": "ISC",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/isaacs/yallist#readme",
+  "author": "Isaac Z. Schlueter",
+  "description": "Yet Another Linked List",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-095",
+  "note": null
+}

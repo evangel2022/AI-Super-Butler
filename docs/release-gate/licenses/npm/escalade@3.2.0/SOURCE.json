@@ -1,0 +1,12 @@
+{
+  "name": "escalade",
+  "version": "3.2.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/lukeed/escalade#readme",
+  "author": "Luke Edwards",
+  "description": "A tiny (183B to 210B) and fast utility to ascend parent directories",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-033",
+  "note": null
+}

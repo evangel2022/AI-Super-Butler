@@ -1,0 +1,12 @@
+{
+  "name": "@types/deep-eql",
+  "version": "4.0.2",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/deep-eql",
+  "author": "",
+  "description": "TypeScript definitions for deep-eql",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

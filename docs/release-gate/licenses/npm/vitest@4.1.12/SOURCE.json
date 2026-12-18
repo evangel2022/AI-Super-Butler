@@ -1,0 +1,12 @@
+{
+  "name": "vitest",
+  "version": "4.1.12",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://vitest.dev",
+  "author": "Anthony Fu",
+  "description": "Next generation testing framework powered by Vite",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-079",
+  "note": null
+}

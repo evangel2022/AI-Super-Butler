@@ -1,0 +1,12 @@
+{
+  "name": "@babel/helper-validator-option",
+  "version": "7.29.17",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/babel/babel#readme",
+  "author": "The Babel Team",
+  "description": "Validate plugin/preset options",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

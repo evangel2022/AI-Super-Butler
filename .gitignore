@@ -1,0 +1,43 @@
+node_modules/
+dist/
+.tools/
+.playwright/
+test-results/
+playwright-report/
+*.log
+!docs/p1/logs/**/*.log
+!docs/product-readiness/logs/*.log
+.env
+.env.*
+*.pem
+.idea/
+.vscode/
+# ASB-RELEASE-GATE-001: Mixkit real footage + derived clips are local QA fixtures only
+tests/fixtures/p1/real/*.mp4
+# Removed EfficientDet-Lite0 weight must never be committed/published
+public/models/p1/efficientdet_lite0.tflite
+# ASB-PUBLIC-RELEASE-001: local-only audit evidence / QA assets are never part of the public repository
+docs/p1/
+docs/p1-audit/
+docs/product-readiness/
+docs/previews/
+docs/screenshots/
+docs/README-POLISH-001/
+docs/PUBLIC-RELEASE-001/
+docs/release-gate/raw/
+docs/release-gate/logs/
+docs/release-gate/screenshots/
+docs/release-gate/BASELINE_FINGERPRINT.json
+docs/release-gate/FINAL_FINGERPRINT.json
+docs/release-gate/CHANGED_FILES.json
+docs/release-gate/CHANGED_FILES.md
+docs/release-gate/EVIDENCE.json
+docs/release-gate/EVIDENCE_INDEX.md
+docs/release-gate/FINAL_RELEASE_GATE.json
+docs/release-gate/LONG_DURATION_TEST.json
+docs/release-gate/LONG_DURATION_POSTFIX.json
+# Downloaded Poly Haven source-texture cache dirs are local build inputs (CC0);
+# only their manifest JSON and generation scripts are part of the public package.
+tools/blender/room/sources/*/
+.DS_Store
+Thumbs.db

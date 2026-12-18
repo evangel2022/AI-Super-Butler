@@ -1,0 +1,12 @@
+{
+  "name": "@babel/helper-plugin-utils",
+  "version": "7.29.17",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-helper-plugin-utils",
+  "author": "The Babel Team",
+  "description": "General utilities for plugins to use",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

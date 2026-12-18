@@ -1,0 +1,12 @@
+{
+  "name": "three-mesh-bvh",
+  "version": "0.8.3",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/gkjohnson/three-mesh-bvh#readme",
+  "author": "Garrett Johnson",
+  "description": "A BVH implementation to speed up raycasting against three.js meshes.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-068",
+  "note": null
+}

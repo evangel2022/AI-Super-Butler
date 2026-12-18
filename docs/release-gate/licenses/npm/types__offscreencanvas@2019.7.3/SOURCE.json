@@ -1,0 +1,12 @@
+{
+  "name": "@types/offscreencanvas",
+  "version": "2019.7.3",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/offscreencanvas",
+  "author": "",
+  "description": "TypeScript definitions for offscreencanvas",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

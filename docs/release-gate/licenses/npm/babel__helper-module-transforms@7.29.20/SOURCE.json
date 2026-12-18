@@ -1,0 +1,12 @@
+{
+  "name": "@babel/helper-module-transforms",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-helper-module-transforms",
+  "author": "The Babel Team",
+  "description": "Babel helper functions for implementing ES6 module transformations",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

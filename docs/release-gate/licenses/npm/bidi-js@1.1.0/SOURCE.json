@@ -1,0 +1,12 @@
+{
+  "name": "bidi-js",
+  "version": "1.1.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/lojjic/bidi-js#readme",
+  "author": "Jason Johnston",
+  "description": "A JavaScript implementation of the Unicode Bidirectional Algorithm",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-020",
+  "note": null
+}

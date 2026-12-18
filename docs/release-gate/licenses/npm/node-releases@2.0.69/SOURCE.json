@@ -1,0 +1,12 @@
+{
+  "name": "node-releases",
+  "version": "2.0.69",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/chicoxyzzy/node-releases#readme",
+  "author": "Sergey Rubanov",
+  "description": "Node.js releases data",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-052",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tinybench",
+  "version": "2.9.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/tinylibs/tinybench#readme",
+  "author": "",
+  "description": null,
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-070",
+  "note": null
+}

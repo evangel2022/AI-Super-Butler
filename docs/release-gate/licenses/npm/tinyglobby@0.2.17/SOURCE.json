@@ -1,0 +1,12 @@
+{
+  "name": "tinyglobby",
+  "version": "0.2.17",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://superchupu.dev/tinyglobby",
+  "author": "Superchupu",
+  "description": "A fast and minimal alternative to globby and fast-glob",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-072",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@types/babel__traverse",
+  "version": "7.28.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/babel__traverse",
+  "author": "",
+  "description": "TypeScript definitions for @babel/traverse",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

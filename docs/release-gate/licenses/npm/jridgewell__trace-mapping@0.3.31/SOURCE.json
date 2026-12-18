@@ -1,0 +1,12 @@
+{
+  "name": "@jridgewell/trace-mapping",
+  "version": "0.3.31",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+  "author": "Justin Ridgewell",
+  "description": "Trace the original position through a source map",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-005",
+  "note": null
+}

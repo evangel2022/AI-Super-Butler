@@ -1,0 +1,408 @@
+{
+  "file": "public/assets/character/person.glb",
+  "bytes": 3930028,
+  "mib": 3.748,
+  "glbVersion": 2,
+  "generator": "Khronos glTF Blender I/O v4.5.51",
+  "sceneRoots": [
+    "Person_Main"
+  ],
+  "nodes": 24,
+  "meshes": 1,
+  "primitives": 19,
+  "materials": [
+    "M_Person_Skin",
+    "M_Person_EyeWhite",
+    "M_Person_Iris",
+    "M_Person_Pupil",
+    "M_Person_Lash",
+    "M_Person_Brow",
+    "M_Person_Lips",
+    "M_Person_MouthLine",
+    "M_Person_SkinShade",
+    "M_Person_Gold",
+    "M_Person_Hair",
+    "M_Person_HairTie",
+    "M_Person_Sweater",
+    "M_Person_Pants",
+    "M_Person_ShoeGum",
+    "M_Person_ShoeSole",
+    "M_Person_ShoeUpper",
+    "M_Person_ShoeSuede",
+    "M_Person_Laces"
+  ],
+  "materialsUsedByMesh": [
+    "M_Person_Brow",
+    "M_Person_EyeWhite",
+    "M_Person_Gold",
+    "M_Person_Hair",
+    "M_Person_HairTie",
+    "M_Person_Iris",
+    "M_Person_Laces",
+    "M_Person_Lash",
+    "M_Person_Lips",
+    "M_Person_MouthLine",
+    "M_Person_Pants",
+    "M_Person_Pupil",
+    "M_Person_ShoeGum",
+    "M_Person_ShoeSole",
+    "M_Person_ShoeSuede",
+    "M_Person_ShoeUpper",
+    "M_Person_Skin",
+    "M_Person_SkinShade",
+    "M_Person_Sweater"
+  ],
+  "materialCount": 19,
+  "images": 5,
+  "textures": 6,
+  "extensionsUsed": [
+    "KHR_materials_specular",
+    "KHR_materials_sheen"
+  ],
+  "extensionsRequired": [],
+  "skins": 1,
+  "skinJoints": 22,
+  "joints": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Clavicle.L",
+    "UpperArm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Clavicle.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Toe.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Toe.R"
+  ],
+  "skinnedMeshNodes": [
+    "Person_Body"
+  ],
+  "vertexCount": 27112,
+  "triangleCount": 53956,
+  "bindPoseBBoxThree": {
+    "min": [
+      -0.2759,
+      0,
+      -0.1273
+    ],
+    "max": [
+      0.2759,
+      1.7511,
+      0.184
+    ],
+    "height": 1.7511
+  },
+  "animations": [
+    {
+      "name": "Idle",
+      "duration": 3,
+      "start": 0,
+      "channels": 66,
+      "target_bones": 22,
+      "targets": [
+        "Chest",
+        "Clavicle.L",
+        "Clavicle.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Hand.L",
+        "Hand.R",
+        "Head",
+        "Hips",
+        "Neck",
+        "Root",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R",
+        "Toe.L",
+        "Toe.R",
+        "UpperArm.L",
+        "UpperArm.R"
+      ]
+    },
+    {
+      "name": "Walk",
+      "duration": 1,
+      "start": 0,
+      "channels": 66,
+      "target_bones": 22,
+      "targets": [
+        "Chest",
+        "Clavicle.L",
+        "Clavicle.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Hand.L",
+        "Hand.R",
+        "Head",
+        "Hips",
+        "Neck",
+        "Root",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R",
+        "Toe.L",
+        "Toe.R",
+        "UpperArm.L",
+        "UpperArm.R"
+      ]
+    },
+    {
+      "name": "Sit",
+      "duration": 1.2,
+      "start": 0,
+      "channels": 66,
+      "target_bones": 22,
+      "targets": [
+        "Chest",
+        "Clavicle.L",
+        "Clavicle.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Hand.L",
+        "Hand.R",
+        "Head",
+        "Hips",
+        "Neck",
+        "Root",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R",
+        "Toe.L",
+        "Toe.R",
+        "UpperArm.L",
+        "UpperArm.R"
+      ]
+    },
+    {
+      "name": "StandUp",
+      "duration": 0.9,
+      "start": 0,
+      "channels": 66,
+      "target_bones": 22,
+      "targets": [
+        "Chest",
+        "Clavicle.L",
+        "Clavicle.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Hand.L",
+        "Hand.R",
+        "Head",
+        "Hips",
+        "Neck",
+        "Root",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R",
+        "Toe.L",
+        "Toe.R",
+        "UpperArm.L",
+        "UpperArm.R"
+      ]
+    },
+    {
+      "name": "SitIdle",
+      "duration": 3.2,
+      "start": 0,
+      "channels": 66,
+      "target_bones": 22,
+      "targets": [
+        "Chest",
+        "Clavicle.L",
+        "Clavicle.R",
+        "Foot.L",
+        "Foot.R",
+        "Forearm.L",
+        "Forearm.R",
+        "Hand.L",
+        "Hand.R",
+        "Head",
+        "Hips",
+        "Neck",
+        "Root",
+        "Shin.L",
+        "Shin.R",
+        "Spine",
+        "Thigh.L",
+        "Thigh.R",
+        "Toe.L",
+        "Toe.R",
+        "UpperArm.L",
+        "UpperArm.R"
+      ]
+    }
+  ],
+  "rootMotionMaxDeviation": {
+    "Idle": 0.0,
+    "Walk": 0.0,
+    "Sit": 0.0,
+    "StandUp": 0.0,
+    "SitIdle": 0.0
+  },
+  "checks": {
+    "root_node_is_Person_Main": {
+      "pass": true,
+      "detail": "scene roots = ['Person_Main']"
+    },
+    "single_root": {
+      "pass": true,
+      "detail": "1 roots"
+    },
+    "Person_Main_at_origin": {
+      "pass": true,
+      "detail": "translation=None"
+    },
+    "skins_nonempty": {
+      "pass": true,
+      "detail": "1 skin(s)"
+    },
+    "joints_count_22": {
+      "pass": true,
+      "detail": "22 joints: ['Root', 'Hips', 'Spine', 'Chest', 'Neck', 'Head', 'Clavicle.L', 'UpperArm.L', 'Forearm.L', 'Hand.L', 'Clavicle.R', 'UpperArm.R', 'Forearm.R', 'Hand.R', 'Thigh.L', 'Shin.L', 'Foot.L', 'Toe.L', 'Thigh.R', 'Shin.R', 'Foot.R', 'Toe.R']"
+    },
+    "all_required_bones_present": {
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    "skinned_mesh_present": {
+      "pass": true,
+      "detail": "skinned mesh nodes = ['Person_Body']"
+    },
+    "mesh_triangles_20k_60k": {
+      "pass": true,
+      "detail": "53956 tris"
+    },
+    "size_le_12MB": {
+      "pass": true,
+      "detail": "3930028 bytes (3.75 MiB)"
+    },
+    "no_draco": {
+      "pass": true,
+      "detail": "extensionsUsed=['KHR_materials_specular', 'KHR_materials_sheen']"
+    },
+    "no_required_extensions": {
+      "pass": true,
+      "detail": "extensionsRequired=[]"
+    },
+    "animations_exact_set": {
+      "pass": true,
+      "detail": "animations = ['Idle', 'Walk', 'Sit', 'StandUp', 'SitIdle']"
+    },
+    "clip_Idle_duration": {
+      "pass": true,
+      "detail": "3s (expected 3.0s)"
+    },
+    "clip_Idle_starts_at_zero": {
+      "pass": true,
+      "detail": "start=0"
+    },
+    "clip_Idle_targets_Hips": {
+      "pass": true,
+      "detail": "22 bones"
+    },
+    "clip_Walk_duration": {
+      "pass": true,
+      "detail": "1s (expected 1.0s)"
+    },
+    "clip_Walk_starts_at_zero": {
+      "pass": true,
+      "detail": "start=0"
+    },
+    "clip_Walk_targets_Hips": {
+      "pass": true,
+      "detail": "22 bones"
+    },
+    "clip_Sit_duration": {
+      "pass": true,
+      "detail": "1.2s (expected 1.2s)"
+    },
+    "clip_Sit_starts_at_zero": {
+      "pass": true,
+      "detail": "start=0"
+    },
+    "clip_Sit_targets_Hips": {
+      "pass": true,
+      "detail": "22 bones"
+    },
+    "clip_StandUp_duration": {
+      "pass": true,
+      "detail": "0.9s (expected 0.9s)"
+    },
+    "clip_StandUp_starts_at_zero": {
+      "pass": true,
+      "detail": "start=0"
+    },
+    "clip_StandUp_targets_Hips": {
+      "pass": true,
+      "detail": "22 bones"
+    },
+    "clip_SitIdle_duration": {
+      "pass": true,
+      "detail": "3.2s (expected 3.2s)"
+    },
+    "clip_SitIdle_starts_at_zero": {
+      "pass": true,
+      "detail": "start=0"
+    },
+    "clip_SitIdle_targets_Hips": {
+      "pass": true,
+      "detail": "22 bones"
+    },
+    "clip_Idle_no_root_motion": {
+      "pass": true,
+      "detail": "Root channel max deviation=0.0, Person_Main targeted=False"
+    },
+    "clip_Walk_no_root_motion": {
+      "pass": true,
+      "detail": "Root channel max deviation=0.0, Person_Main targeted=False"
+    },
+    "clip_Sit_no_root_motion": {
+      "pass": true,
+      "detail": "Root channel max deviation=0.0, Person_Main targeted=False"
+    },
+    "clip_StandUp_no_root_motion": {
+      "pass": true,
+      "detail": "Root channel max deviation=0.0, Person_Main targeted=False"
+    },
+    "clip_SitIdle_no_root_motion": {
+      "pass": true,
+      "detail": "Root channel max deviation=0.0, Person_Main targeted=False"
+    },
+    "weights_normalised": {
+      "pass": true,
+      "detail": "all JOINTS_0/WEIGHTS_0 primitives checked"
+    }
+  },
+  "passed": 33,
+  "failed": 0,
+  "allPassed": true
+}

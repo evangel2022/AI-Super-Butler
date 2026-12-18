@@ -1,0 +1,12 @@
+{
+  "name": "electron-to-chromium",
+  "version": "1.5.511",
+  "license": "ISC",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/Kilian/electron-to-chromium#readme",
+  "author": "Kilian Valkhof",
+  "description": "Provides a list of electron-to-chromium version mappings",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-094",
+  "note": null
+}

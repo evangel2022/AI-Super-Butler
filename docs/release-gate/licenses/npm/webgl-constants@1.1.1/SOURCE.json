@@ -1,0 +1,12 @@
+{
+  "name": "webgl-constants",
+  "version": "1.1.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": null,
+  "author": "Tim van Scherpenzeel",
+  "description": "Complete set of constants as specified in the WebGL, WebGL2 and extension spec.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-080",
+  "note": null
+}

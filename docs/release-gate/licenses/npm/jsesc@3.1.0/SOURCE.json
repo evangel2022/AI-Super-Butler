@@ -1,0 +1,12 @@
+{
+  "name": "jsesc",
+  "version": "3.1.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://mths.be/jsesc",
+  "author": "Mathias Bynens",
+  "description": "Given some data, jsesc returns the shortest possible stringified & ASCII-safe representation of that data.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-043",
+  "note": null
+}

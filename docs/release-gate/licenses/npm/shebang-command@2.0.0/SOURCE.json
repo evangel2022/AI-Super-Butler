@@ -1,0 +1,12 @@
+{
+  "name": "shebang-command",
+  "version": "2.0.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/kevva/shebang-command#readme",
+  "author": "Kevin Mårtensson",
+  "description": "Get the command from a shebang",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-061",
+  "note": null
+}

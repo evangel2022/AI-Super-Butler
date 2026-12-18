@@ -1,0 +1,12 @@
+{
+  "name": "chai",
+  "version": "6.3.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "http://chaijs.com",
+  "author": "Jake Luer",
+  "description": "BDD/TDD assertion library for node.js and the browser. Test framework agnostic.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-024",
+  "note": null
+}

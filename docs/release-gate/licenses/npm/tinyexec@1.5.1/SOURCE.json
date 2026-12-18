@@ -1,0 +1,12 @@
+{
+  "name": "tinyexec",
+  "version": "1.5.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/tinylibs/tinyexec#readme",
+  "author": "James Garbutt",
+  "description": "A minimal library for executing processes in Node",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-071",
+  "note": null
+}

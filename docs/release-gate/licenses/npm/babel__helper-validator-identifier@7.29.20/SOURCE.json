@@ -1,0 +1,12 @@
+{
+  "name": "@babel/helper-validator-identifier",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/babel/babel#readme",
+  "author": "The Babel Team",
+  "description": "Validate identifier/keywords name",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

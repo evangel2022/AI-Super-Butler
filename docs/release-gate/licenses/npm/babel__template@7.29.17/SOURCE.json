@@ -1,0 +1,12 @@
+{
+  "name": "@babel/template",
+  "version": "7.29.17",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-template",
+  "author": "The Babel Team",
+  "description": "Generate an AST from a string template.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

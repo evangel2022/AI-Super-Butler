@@ -1,0 +1,12 @@
+{
+  "name": "@types/draco3d",
+  "version": "1.4.10",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/draco3d",
+  "author": "",
+  "description": "TypeScript definitions for draco3d",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

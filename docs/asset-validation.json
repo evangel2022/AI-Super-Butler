@@ -1,0 +1,305 @@
+{
+  "validatedAt": "2026-12-18T14:39:33.582Z",
+  "passed": true,
+  "failedCount": 0,
+  "totalChecks": 29,
+  "checks": [
+    {
+      "scope": "room",
+      "name": "valid glTF 2.0 GLB header",
+      "passed": true,
+      "detail": "version=2, length=34567188, file=34567188"
+    },
+    {
+      "scope": "room",
+      "name": "binary chunk present",
+      "passed": true,
+      "detail": "32.82 MB"
+    },
+    {
+      "scope": "room",
+      "name": "no external texture URIs",
+      "passed": true,
+      "detail": "47 images embedded"
+    },
+    {
+      "scope": "room",
+      "name": "no Draco compression",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "no cameras or lights exported",
+      "passed": true,
+      "detail": "cameras=0"
+    },
+    {
+      "scope": "room",
+      "name": "node Device_CeilingLight",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "node Device_FloorLamp",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "node Device_AC",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "node Device_TV_Screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "node Curtain_Left",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "node Curtain_Right",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "material M_MainLightGlow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "material M_FloorLampGlow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "material M_TV_Screen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "room",
+      "name": "reasonable material count",
+      "passed": true,
+      "detail": "56 materials"
+    },
+    {
+      "scope": "room",
+      "name": "triangle budget within 150k–900k",
+      "passed": true,
+      "detail": "212,684"
+    },
+    {
+      "scope": "room",
+      "name": "scene size within 60 MB budget",
+      "passed": true,
+      "detail": "32.97 MB"
+    },
+    {
+      "scope": "person",
+      "name": "root Person_Main",
+      "passed": true,
+      "detail": "roots=Person_Main"
+    },
+    {
+      "scope": "person",
+      "name": "skin with joints present",
+      "passed": true,
+      "detail": "1 skin(s), 22 joints"
+    },
+    {
+      "scope": "person",
+      "name": "animation Idle",
+      "passed": true,
+      "detail": "3s"
+    },
+    {
+      "scope": "person",
+      "name": "animation Walk",
+      "passed": true,
+      "detail": "1s"
+    },
+    {
+      "scope": "person",
+      "name": "animation Sit",
+      "passed": true,
+      "detail": "1.2s"
+    },
+    {
+      "scope": "person",
+      "name": "animation StandUp",
+      "passed": true,
+      "detail": "0.9s"
+    },
+    {
+      "scope": "person",
+      "name": "optional SitIdle animation",
+      "passed": true,
+      "detail": "3.2s"
+    },
+    {
+      "scope": "person",
+      "name": "no external texture URIs",
+      "passed": true,
+      "detail": "5 images embedded"
+    },
+    {
+      "scope": "person",
+      "name": "no Draco compression",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "scope": "person",
+      "name": "triangle budget within 10k–80k",
+      "passed": true,
+      "detail": "53,956"
+    },
+    {
+      "scope": "person",
+      "name": "size within 12 MB budget",
+      "passed": true,
+      "detail": "3.75 MB"
+    },
+    {
+      "scope": "person",
+      "name": "multiple material regions",
+      "passed": true,
+      "detail": "19 materials"
+    }
+  ],
+  "room": {
+    "file": "public/assets/room/living-room.glb",
+    "bytes": 34567188,
+    "mb": 32.97,
+    "meshes": 123,
+    "nodes": 126,
+    "materials": [
+      "M_WoodFloor_OakHerringbone",
+      "M_Wall_Plaster_Ivory",
+      "M_Metal_Black",
+      "M_CoveGlow_Warm",
+      "M_Skirting_WarmWhite",
+      "M_WindowGlass",
+      "M_Stone_Travertine",
+      "M_Metal_DarkBronze",
+      "M_Wood_Walnut",
+      "M_SlatBacking_Felt",
+      "M_Metal_Brass",
+      "M_Fabric_LinenOatmeal",
+      "M_Sheer_Linen",
+      "M_TV_Screen",
+      "M_TV_Frame_Graphite",
+      "M_TV_Body",
+      "M_AC_LED",
+      "M_AC_Body",
+      "M_AC_Vent",
+      "M_Metal_BrassBrushed",
+      "M_MainLightGlow",
+      "M_FloorLampGlow",
+      "M_EntryGlow_Warm",
+      "M_Art_QuietArch",
+      "M_Fabric_BoucleCream",
+      "M_Leather_Cognac",
+      "M_Art_Solstice",
+      "M_Rug_WoolOatmeal",
+      "M_Rug_FringeYarn",
+      "M_Fabric_Kilim",
+      "M_Fabric_LinenOlive",
+      "M_Fabric_LinenRust",
+      "M_Fabric_WaffleTerracotta",
+      "M_BookPages",
+      "M_BookCloth_Charcoal",
+      "M_Book_QuietForm",
+      "M_BookCloth_Rust",
+      "M_Book_Terra",
+      "M_BookCloth_Olive",
+      "M_Book_Materia",
+      "M_Ceramic_Cream",
+      "M_CandleWax",
+      "M_CandleWick",
+      "M_Ceramic_Rust",
+      "M_Ceramic_Olive",
+      "M_DiffuserGlass",
+      "M_ReedStick",
+      "M_SpeakerFabric",
+      "M_DriedStem",
+      "M_EucalyptusLeaf",
+      "M_OliveLeaf",
+      "M_OliveFruit",
+      "M_Soil",
+      "M_Pebble",
+      "M_Leaf_FiddleFig",
+      "M_Bark_FiddleFig"
+    ],
+    "images": 47,
+    "animations": 0,
+    "triangles": 212684,
+    "vertices": 162093,
+    "requiredNodes": {
+      "Device_CeilingLight": true,
+      "Device_FloorLamp": true,
+      "Device_AC": true,
+      "Device_TV_Screen": true,
+      "Curtain_Left": true,
+      "Curtain_Right": true
+    },
+    "materialChecks": {
+      "M_MainLightGlow": true,
+      "M_FloorLampGlow": true,
+      "M_TV_Screen": true
+    }
+  },
+  "person": {
+    "file": "public/assets/character/person.glb",
+    "bytes": 3930028,
+    "mb": 3.75,
+    "root": [
+      "Person_Main"
+    ],
+    "joints": 22,
+    "meshes": 1,
+    "materials": [
+      "M_Person_Skin",
+      "M_Person_EyeWhite",
+      "M_Person_Iris",
+      "M_Person_Pupil",
+      "M_Person_Lash",
+      "M_Person_Brow",
+      "M_Person_Lips",
+      "M_Person_MouthLine",
+      "M_Person_SkinShade",
+      "M_Person_Gold",
+      "M_Person_Hair",
+      "M_Person_HairTie",
+      "M_Person_Sweater",
+      "M_Person_Pants",
+      "M_Person_ShoeGum",
+      "M_Person_ShoeSole",
+      "M_Person_ShoeUpper",
+      "M_Person_ShoeSuede",
+      "M_Person_Laces"
+    ],
+    "images": 5,
+    "triangles": 53956,
+    "vertices": 27112,
+    "animations": {
+      "Idle": 3,
+      "Walk": 1,
+      "Sit": 1.2,
+      "StandUp": 0.9,
+      "SitIdle": 3.2
+    }
+  }
+}

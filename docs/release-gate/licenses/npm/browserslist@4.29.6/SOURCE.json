@@ -1,0 +1,12 @@
+{
+  "name": "browserslist",
+  "version": "4.29.6",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/browserslist/browserslist#readme",
+  "author": "Andrey Sitnik",
+  "description": "Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-env-preset",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-021",
+  "note": null
+}

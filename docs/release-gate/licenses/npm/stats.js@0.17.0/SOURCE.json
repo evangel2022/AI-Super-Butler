@@ -1,0 +1,12 @@
+{
+  "name": "stats.js",
+  "version": "0.17.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/mrdoob/stats.js",
+  "author": "mrdoob",
+  "description": "JavaScript Performance Monitor",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-064",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ieee754",
+  "version": "1.2.1",
+  "license": "BSD-3-Clause",
+  "scope": "production",
+  "homepage": "https://github.com/feross/ieee754#readme",
+  "author": "Feross Aboukhadijeh",
+  "description": "Read/write IEEE754 floating point numbers from/to a Buffer or array-like object",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-099",
+  "note": null
+}

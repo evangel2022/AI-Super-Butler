@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283" height="28" viewBox="0 0 283 28" role="img" aria-label="Local verification: 105 unit tests and 32 end-to-end tests">
+  <title>Local verification: 105 unit tests and 32 end-to-end tests</title>
+  <clipPath id="r"><rect width="283" height="28" rx="6" ry="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="144" height="28" fill="#23231d"/>
+    <rect x="144" width="139" height="28" fill="#4f6b4a"/>
+  </g>
+  <g fill="#ffffff" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" text-anchor="middle">
+    <text x="72" y="18.5">LOCAL VERIFICATION</text>
+    <text x="213.5" y="18.5">105 UNIT · 32 E2E</text>
+  </g>
+</svg>

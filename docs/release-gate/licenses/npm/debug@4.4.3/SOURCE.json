@@ -1,0 +1,12 @@
+{
+  "name": "debug",
+  "version": "4.4.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/debug-js/debug#readme",
+  "author": "Josh Junon",
+  "description": "Lightweight debugging utility for Node.js and the browser",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-029",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@babel/parser",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-parser",
+  "author": "The Babel Team",
+  "description": "A JavaScript parser",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-003",
+  "note": null
+}

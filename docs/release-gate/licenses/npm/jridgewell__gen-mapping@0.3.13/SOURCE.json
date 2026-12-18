@@ -1,0 +1,12 @@
+{
+  "name": "@jridgewell/gen-mapping",
+  "version": "0.3.13",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping",
+  "author": "Justin Ridgewell",
+  "description": "Generate source maps",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-005",
+  "note": null
+}

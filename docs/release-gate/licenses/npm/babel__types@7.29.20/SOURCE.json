@@ -1,0 +1,12 @@
+{
+  "name": "@babel/types",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-types",
+  "author": "The Babel Team",
+  "description": "Babel Types is a Lodash-esque utility library for AST nodes",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

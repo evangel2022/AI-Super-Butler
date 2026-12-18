@@ -1,0 +1,12 @@
+{
+  "name": "maath",
+  "version": "0.10.8",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": null,
+  "author": "pmndrs",
+  "description": null,
+  "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+  "licenseTextId": "L-046",
+  "note": "pmndrs ecosystem; package metadata license MIT; npm tarball has no README/LICENSE. Upstream fetch blocked; canonical text used."
+}

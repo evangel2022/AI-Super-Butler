@@ -1,0 +1,12 @@
+{
+  "name": "base64-js",
+  "version": "1.5.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/beatgammit/base64-js",
+  "author": "T. Jameson Little",
+  "description": "Base64 encoding/decoding in pure JS",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-019",
+  "note": null
+}

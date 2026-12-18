@@ -1,0 +1,12 @@
+{
+  "name": "@react-three/fiber",
+  "version": "9.8.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/react-three-fiber#readme",
+  "author": "Paul Henschel",
+  "description": "A React renderer for Threejs",
+  "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+  "licenseTextId": "L-009",
+  "note": "author from package.json (Paul Henschel / pmndrs); npm tarball/README has no LICENSE text."
+}

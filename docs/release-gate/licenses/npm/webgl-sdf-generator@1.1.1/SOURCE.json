@@ -1,0 +1,12 @@
+{
+  "name": "webgl-sdf-generator",
+  "version": "1.1.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/lojjic/webgl-sdf-generator#readme",
+  "author": "Jason Johnston",
+  "description": "WebGL-accelerated signed distance field generation for 2D paths",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-020",
+  "note": null
+}

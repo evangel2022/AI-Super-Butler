@@ -1,0 +1,12 @@
+{
+  "name": "nanoid",
+  "version": "3.3.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/ai/nanoid#readme",
+  "author": "Andrey Sitnik",
+  "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-051",
+  "note": null
+}

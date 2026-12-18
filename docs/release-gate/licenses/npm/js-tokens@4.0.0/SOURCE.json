@@ -1,0 +1,12 @@
+{
+  "name": "js-tokens",
+  "version": "4.0.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/lydell/js-tokens#readme",
+  "author": "Simon Lydell",
+  "description": "A regex that tokenizes JavaScript.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-042",
+  "note": null
+}

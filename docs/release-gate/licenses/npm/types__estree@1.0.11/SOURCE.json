@@ -1,0 +1,12 @@
+{
+  "name": "@types/estree",
+  "version": "1.0.11",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree",
+  "author": "",
+  "description": "TypeScript definitions for estree",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

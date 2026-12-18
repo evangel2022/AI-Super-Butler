@@ -1,0 +1,12 @@
+{
+  "name": "path-key",
+  "version": "3.1.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/sindresorhus/path-key#readme",
+  "author": "Sindre Sorhus",
+  "description": "Get the PATH environment variable key cross-platform",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-054",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ms",
+  "version": "2.1.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/vercel/ms#readme",
+  "author": "",
+  "description": "Tiny millisecond conversion utility",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-050",
+  "note": null
+}

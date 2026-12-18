@@ -1,0 +1,12 @@
+{
+  "name": "tinyrainbow",
+  "version": "3.2.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/tinylibs/tinyrainbow#readme",
+  "author": "",
+  "description": "A small library to print colourful messages.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-070",
+  "note": null
+}

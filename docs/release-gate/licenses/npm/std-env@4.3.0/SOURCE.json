@@ -1,0 +1,12 @@
+{
+  "name": "std-env",
+  "version": "4.3.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/unjs/std-env#readme",
+  "author": "",
+  "description": "Runtime agnostic JS utils",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-065",
+  "note": null
+}

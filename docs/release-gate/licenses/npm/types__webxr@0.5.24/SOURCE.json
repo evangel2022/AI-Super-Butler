@@ -1,0 +1,12 @@
+{
+  "name": "@types/webxr",
+  "version": "0.5.24",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/webxr",
+  "author": "",
+  "description": "TypeScript definitions for webxr",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

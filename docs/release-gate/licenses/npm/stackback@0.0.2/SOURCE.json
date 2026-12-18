@@ -1,0 +1,12 @@
+{
+  "name": "stackback",
+  "version": "0.0.2",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/shtylman/node-stackback#readme",
+  "author": "Roman Shtylman",
+  "description": "return list of CallSite objects from a captured stacktrace",
+  "licenseFileSource": "canonical-template (upstream LICENSE absent)",
+  "licenseTextId": "L-062",
+  "note": "author from package.json; npm tarball has no LICENSE file. Canonical MIT text used."
+}

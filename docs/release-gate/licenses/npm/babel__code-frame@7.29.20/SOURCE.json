@@ -1,0 +1,12 @@
+{
+  "name": "@babel/code-frame",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-code-frame",
+  "author": "The Babel Team",
+  "description": "Generate errors that contain a code frame that point to source locations.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

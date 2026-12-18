@@ -1,0 +1,12 @@
+{
+  "name": "csstype",
+  "version": "3.2.4",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/frenic/csstype#readme",
+  "author": "Fredrik Nicol",
+  "description": "Strict TypeScript and Flow types for style based on MDN data",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-028",
+  "note": null
+}

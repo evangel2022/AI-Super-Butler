@@ -1,0 +1,12 @@
+{
+  "name": "meshline",
+  "version": "3.3.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/meshline#readme",
+  "author": "Jaume Sanchez",
+  "description": null,
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-048",
+  "note": null
+}

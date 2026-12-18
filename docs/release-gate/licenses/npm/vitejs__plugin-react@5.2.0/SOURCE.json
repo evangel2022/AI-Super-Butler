@@ -1,0 +1,12 @@
+{
+  "name": "@vitejs/plugin-react",
+  "version": "5.2.0",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#readme",
+  "author": "Evan You",
+  "description": "The default Vite plugin for React projects",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-016",
+  "note": null
+}

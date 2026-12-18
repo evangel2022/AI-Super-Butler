@@ -1,0 +1,12 @@
+{
+  "name": "@types/babel__template",
+  "version": "7.4.4",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/babel__template",
+  "author": "",
+  "description": "TypeScript definitions for @babel/template",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

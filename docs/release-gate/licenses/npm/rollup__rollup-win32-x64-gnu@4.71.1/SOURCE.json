@@ -1,0 +1,12 @@
+{
+  "name": "@rollup/rollup-win32-x64-gnu",
+  "version": "4.71.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://rollupjs.org/",
+  "author": "Lukas Taegert-Atkinson",
+  "description": "Native bindings for Rollup",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-011",
+  "note": null
+}

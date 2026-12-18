@@ -1,0 +1,12 @@
+{
+  "name": "shebang-regex",
+  "version": "3.0.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/sindresorhus/shebang-regex#readme",
+  "author": "Sindre Sorhus",
+  "description": "Regular expression for matching a shebang line",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-054",
+  "note": null
+}

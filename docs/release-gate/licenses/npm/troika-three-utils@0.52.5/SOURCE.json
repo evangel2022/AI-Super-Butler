@@ -1,0 +1,12 @@
+{
+  "name": "troika-three-utils",
+  "version": "0.52.5",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/protectwise/troika#readme",
+  "author": "Jason Johnston",
+  "description": "Various utilities related to Three.js",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-073",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@types/chai",
+  "version": "5.2.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/chai",
+  "author": "",
+  "description": "TypeScript definitions for chai",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

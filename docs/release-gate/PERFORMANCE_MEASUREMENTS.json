@@ -1,0 +1,551 @@
+{
+  "schema": "asb.p1.2-1.4.performance.v1",
+  "generatedAt": "2026-12-18T14:21:14.863Z",
+  "environment": {
+    "baseUrl": "http://127.0.0.1:4173",
+    "headless": true,
+    "launchArgs": [
+      "--enable-gpu",
+      "--ignore-gpu-blocklist",
+      "--use-angle=d3d11",
+      "--autoplay-policy=no-user-gesture-required",
+      "--disable-dev-shm-usage"
+    ],
+    "node": "v26.13.0",
+    "platform": "win32",
+    "note": "FPS via requestAnimationFrame over 3D canvas in headless Chrome; real MediaPipe GPU inference runs in a classic Worker; --use-angle=d3d11 on Windows.",
+    "browser": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+      "hardwareConcurrency": 20,
+      "deviceMemoryGB": 32,
+      "dpr": 1,
+      "renderer": {
+        "calls": 342,
+        "triangles": 530446,
+        "geometries": 181,
+        "textures": 61,
+        "programs": 31,
+        "size": [
+          1920,
+          1080
+        ],
+        "dpr": 1
+      }
+    }
+  },
+  "scenarios": {
+    "baseline3D": {
+      "fps": 60.11,
+      "frames": 241,
+      "p50FrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "maxFrameMs": 17,
+      "resolution": "1920×1080",
+      "dpr": 1,
+      "memoryBefore": {
+        "jsHeapUsedBytes": 19962132,
+        "jsHeapTotalBytes": 31789056,
+        "nodes": 404,
+        "documents": 3
+      },
+      "memoryAfter": {
+        "jsHeapUsedBytes": 14770292,
+        "jsHeapTotalBytes": 32575488,
+        "nodes": 371,
+        "documents": 3
+      },
+      "consoleErrors": []
+    },
+    "sitStand720pAuto": {
+      "clip": "person-sit-stand-720p.mp4",
+      "resolution": "1280×720",
+      "durationMs": 8760,
+      "samplerMode": "rvfc",
+      "autoEnabled": true,
+      "fps": 59.79,
+      "frames": 359,
+      "p50FrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "maxFrameMs": 50,
+      "perception": {
+        "status": "stopped",
+        "model": {
+          "poseModel": "/models/p1/pose_landmarker_lite.task",
+          "detectorModel": null,
+          "delegate": "GPU",
+          "detectorEnabled": false,
+          "warmupMs": 4251.7,
+          "initMs": 4573,
+          "poseMs": 321.3,
+          "detectorMs": 0
+        },
+        "inference": {
+          "poseMs": {
+            "count": 44,
+            "p50": 30.5,
+            "p95": 37.4,
+            "max": 101.7
+          },
+          "detectorMs": {
+            "count": 44,
+            "p50": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "totalMs": {
+            "count": 44,
+            "p50": 30.5,
+            "p95": 37.4,
+            "max": 102
+          }
+        },
+        "framesProcessed": 44,
+        "framesDropped": 0,
+        "eventCount": 4,
+        "trackerResets": 0,
+        "rawDetectionCountAtEnd": 0
+      },
+      "sampler": {
+        "mode": "rvfc",
+        "epoch": 0,
+        "frameSeq": 44,
+        "samples": 44,
+        "lastPtsMs": 8640,
+        "lastFrameSeq": 44,
+        "lastIntervalMs": 200,
+        "lastSource": "mediaTime",
+        "invalidPts": 0,
+        "droppedOutOfOrder": 0,
+        "callbackCount": 218
+      },
+      "pipeline": {
+        "state": "disposed",
+        "sampled": 44,
+        "acked": 44,
+        "queueDepth": 0,
+        "inFlight": 0,
+        "model": null
+      },
+      "events": [
+        {
+          "type": "person.sitting",
+          "ptsMs": 640,
+          "wallAt": 1797603693388,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "confidence": 0.8,
+          "latencyFromPlayMs": 78,
+          "latencyUpperBoundMs": 78,
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 坐下 · 执行休息模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.stand_up",
+          "ptsMs": 2040,
+          "wallAt": 1797603694812,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "confidence": 0.66,
+          "latencyFromPlayMs": 102,
+          "latencyUpperBoundMs": 102,
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 起身 · 保持当前场景",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.walking",
+          "ptsMs": 2240,
+          "wallAt": 1797603695006,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "confidence": 0.63,
+          "latencyFromPlayMs": 96,
+          "latencyUpperBoundMs": 96,
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 行走 · 恢复回家模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.sitting",
+          "ptsMs": 7040,
+          "wallAt": 1797603699797,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "confidence": 0.59,
+          "latencyFromPlayMs": 87,
+          "latencyUpperBoundMs": 87,
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 坐下 · 执行休息模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        }
+      ],
+      "eventLatencyMs": {
+        "note": "Conservative upper bound: event.at − playClickWall − media ptsMs; includes video start latency and queue/model/inference/adapter/G1 dispatch.",
+        "min": 78,
+        "median": 96,
+        "max": 102
+      },
+      "g1Final": {
+        "activeScene": "relax",
+        "person": {
+          "id": "person_01",
+          "name": "Person 01",
+          "presence": "present",
+          "activity": "sitting",
+          "zone": "sofa",
+          "lostGraceRemaining": 0
+        },
+        "decision": "Person 01 坐下 · 执行休息模式",
+        "decisionSource": "auto",
+        "lightMain": 26,
+        "tvOn": true
+      },
+      "runtime3D": {
+        "clip": "SitIdle",
+        "phase": "sitting",
+        "node": "SIT",
+        "position": [
+          -0.65,
+          0,
+          0.88
+        ],
+        "visible": true
+      },
+      "memoryBefore": {
+        "jsHeapUsedBytes": 18253184,
+        "jsHeapTotalBytes": 34742272,
+        "nodes": 863,
+        "documents": 3
+      },
+      "memoryAfter": {
+        "jsHeapUsedBytes": 29041552,
+        "jsHeapTotalBytes": 45490176,
+        "nodes": 792,
+        "documents": 3
+      },
+      "consoleErrors": []
+    },
+    "walk1080pAutoOff": {
+      "clip": "person-walk-1080p.mp4",
+      "resolution": "1920×1080",
+      "durationMs": 11879,
+      "samplerMode": "rvfc",
+      "autoEnabled": false,
+      "fps": 60.11,
+      "frames": 361,
+      "p50FrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "maxFrameMs": 17.1,
+      "perception": {
+        "status": "stopped",
+        "model": {
+          "poseModel": "/models/p1/pose_landmarker_lite.task",
+          "detectorModel": null,
+          "delegate": "GPU",
+          "detectorEnabled": false,
+          "warmupMs": 408.9,
+          "initMs": 746.5,
+          "poseMs": 337.6,
+          "detectorMs": 0
+        },
+        "inference": {
+          "poseMs": {
+            "count": 60,
+            "p50": 33,
+            "p95": 38.4,
+            "max": 52.8
+          },
+          "detectorMs": {
+            "count": 60,
+            "p50": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "totalMs": {
+            "count": 60,
+            "p50": 33,
+            "p95": 38.4,
+            "max": 53
+          }
+        },
+        "framesProcessed": 60,
+        "framesDropped": 0,
+        "eventCount": 1,
+        "trackerResets": 0
+      },
+      "sampler": {
+        "mode": "rvfc",
+        "epoch": 0,
+        "frameSeq": 60,
+        "samples": 60,
+        "lastPtsMs": 11845,
+        "lastFrameSeq": 60,
+        "lastIntervalMs": 200,
+        "lastSource": "mediaTime",
+        "invalidPts": 0,
+        "droppedOutOfOrder": 0,
+        "callbackCount": 355
+      },
+      "pipeline": {
+        "state": "disposed",
+        "sampled": 60,
+        "acked": 60,
+        "queueDepth": 0,
+        "inFlight": 0
+      },
+      "events": [
+        {
+          "type": "person.walking",
+          "ptsMs": 634,
+          "wallAt": 1797603710361,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "confidence": 0.77,
+          "latencyFromPlayMs": 65,
+          "latencyUpperBoundMs": 65,
+          "decision": {
+            "source": "system",
+            "kind": "perception",
+            "title": "本地视频感知 · Person 01 行走",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        }
+      ],
+      "g1Untouched": {
+        "autoEnabled": false,
+        "activeScene": "home",
+        "lightMain": 88,
+        "tvOn": false
+      },
+      "memoryBefore": {
+        "jsHeapUsedBytes": 20856804,
+        "jsHeapTotalBytes": 33431552,
+        "nodes": 839,
+        "documents": 3
+      },
+      "memoryAfter": {
+        "jsHeapUsedBytes": 20712972,
+        "jsHeapTotalBytes": 42344448,
+        "nodes": 718,
+        "documents": 3
+      },
+      "consoleErrors": []
+    },
+    "longRunSeek": {
+      "clip": "person-enter-leave-720p.mp4 (2 seeks, 3 epochs)",
+      "elapsedWallMs": 48300,
+      "autoEnabled": true,
+      "fps": 60.13,
+      "p50FrameMs": 16.7,
+      "p95FrameMs": 16.8,
+      "trackerResets": 2,
+      "framesProcessed": 216,
+      "framesDropped": 0,
+      "eventCount": 5,
+      "inference": {
+        "poseMs": {
+          "count": 216,
+          "p50": 29.4,
+          "p95": 39.9,
+          "max": 2079.7
+        },
+        "detectorMs": {
+          "count": 216,
+          "p50": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "totalMs": {
+          "count": 216,
+          "p50": 29.4,
+          "p95": 39.9,
+          "max": 2079.7
+        }
+      },
+      "sampler": {
+        "mode": "rvfc",
+        "epoch": 2,
+        "frameSeq": 216,
+        "samples": 216,
+        "lastPtsMs": 18958,
+        "lastFrameSeq": 216,
+        "lastIntervalMs": 208,
+        "lastSource": "mediaTime",
+        "invalidPts": 0,
+        "droppedOutOfOrder": 0,
+        "callbackCount": 1020
+      },
+      "pipeline": {
+        "state": "disposed",
+        "sampled": 216,
+        "acked": 216,
+        "queueDepth": 0,
+        "inFlight": 0
+      },
+      "events": [
+        {
+          "type": "person.entered",
+          "ptsMs": 4458,
+          "epoch": 0,
+          "trackId": "trk-1",
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 进入 · 执行回家模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.entered",
+          "ptsMs": 3750,
+          "epoch": 1,
+          "trackId": "trk-2",
+          "decision": {
+            "source": "system",
+            "kind": "ignored",
+            "title": "重复事件已忽略",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.entered",
+          "ptsMs": 3750,
+          "epoch": 2,
+          "trackId": "trk-3",
+          "decision": {
+            "source": "system",
+            "kind": "ignored",
+            "title": "重复事件已忽略",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.walking",
+          "ptsMs": 15958,
+          "epoch": 2,
+          "trackId": "trk-3",
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 行走 · 保持回家模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        },
+        {
+          "type": "person.left",
+          "ptsMs": 18458,
+          "epoch": 2,
+          "trackId": "trk-3",
+          "decision": {
+            "source": "auto",
+            "kind": "auto",
+            "title": "Person 01 离开 · 执行离家模式",
+            "inputMode": "video"
+          },
+          "dispatched": true
+        }
+      ],
+      "noLeftOrLostBeforeLastEpoch": true,
+      "leftEvents": 1,
+      "g1Final": {
+        "activeScene": "away",
+        "person": {
+          "id": "person_01",
+          "name": "Person 01",
+          "presence": "away",
+          "activity": "away",
+          "zone": "away",
+          "lostGraceRemaining": 0
+        },
+        "decision": "Person 01 离开 · 执行离家模式"
+      },
+      "runtime3D": {
+        "clip": "Idle",
+        "phase": "hidden",
+        "node": "DOOR_OUT",
+        "position": [
+          -4.88,
+          0,
+          2.34
+        ],
+        "visible": false
+      },
+      "memoryBefore": {
+        "jsHeapUsedBytes": 18951740,
+        "jsHeapTotalBytes": 34742272,
+        "nodes": 863,
+        "documents": 3
+      },
+      "memoryAfter": {
+        "jsHeapUsedBytes": 27686136,
+        "jsHeapTotalBytes": 55975936,
+        "nodes": 787,
+        "documents": 3
+      },
+      "jsHeapDeltaBytes": 8734396,
+      "consoleErrors": []
+    }
+  },
+  "checks": {
+    "sit720": {
+      "fpsTarget": ">= 30 FPS with real 720p model + 3D",
+      "fpsOk": true,
+      "modelEventLoopOk": true,
+      "noPerceptionError": true,
+      "noConsoleErrors": true
+    },
+    "walk1080": {
+      "fpsTarget": ">= 30 FPS with real 1080p model + 3D",
+      "fpsOk": true,
+      "meta1080p": true,
+      "modelProcessed": true,
+      "autoOffG1Untouched": true,
+      "noPerceptionError": true,
+      "noConsoleErrors": true
+    },
+    "longRun": {
+      "threeEpochs": true,
+      "noSilentLeftOnSeek": true,
+      "finalLeftOnce": true,
+      "autoAway": true,
+      "queueBounded": true,
+      "noPerceptionError": true,
+      "noConsoleErrors": true
+    }
+  },
+  "summary": {
+    "allChecksPassed": true,
+    "notes": [
+      "Synthetic fixtures are not used for performance numbers; all scenarios use the real stock clips and real MediaPipe model inference.",
+      "FPS is measured in headless Chrome via rAF; headless GPU behavior can differ from headed Chrome. Numbers are environment-specific, not universal guarantees.",
+      "JS heap comes from CDP Performance.getMetrics (page JS heap only); it excludes GPU/native/WASM memory and browser process overhead.",
+      "Event delivery latency is a conservative upper bound derived from wall-clock event time vs media PTS; it is not a hardware-accurate sensor-to-device latency.",
+      "The 1080p clip is a different scene from the 720p clip; cross-resolution comparison is indicative only."
+    ]
+  },
+  "task": "ASB-RELEASE-GATE-001",
+  "model": "PoseLandmarker Lite only (EfficientDet-Lite0 removed for license clarity)",
+  "localOnlyFixtures": "Mixkit real/derived clips used locally only; excluded from public release."
+}

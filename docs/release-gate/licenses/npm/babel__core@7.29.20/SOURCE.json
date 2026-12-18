@@ -1,0 +1,12 @@
+{
+  "name": "@babel/core",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-core",
+  "author": "The Babel Team",
+  "description": "Babel compiler core.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

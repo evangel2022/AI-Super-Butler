@@ -1,0 +1,12 @@
+{
+  "name": "@types/react",
+  "version": "19.3.4",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
+  "author": "",
+  "description": "TypeScript definitions for react",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

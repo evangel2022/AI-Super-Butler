@@ -1,0 +1,12 @@
+{
+  "name": "assertion-error",
+  "version": "2.0.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/chaijs/assertion-error#readme",
+  "author": "Jake Luer",
+  "description": "Error constructor for test and validation frameworks that implements standardized AssertionError specification.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-018",
+  "note": null
+}

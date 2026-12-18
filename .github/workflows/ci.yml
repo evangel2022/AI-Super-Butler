@@ -1,0 +1,82 @@
+name: CI
+
+# ASB-RELEASE-GATE-001 CI configuration (local validation; not pushed/triggered by this task).
+# Public CI has no Mixkit real clips (excluded from the public release), so real-clip/real-model
+# tests skip with an explicit reason. Public coverage: typecheck, 105 unit tests, build,
+# model/asset validation, G1 9, P1.1 7, P1.2-1.4 synthetic failure-isolation 1, product fallback/help 2,
+# release-gate local-network/diagnostics/keyboard/a11y 3. Real-model tests require locally licensed
+# fixtures and are run locally (see docs/release-gate/LONG_DURATION_TEST_REPORT.md).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      CI: 'true'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.9.1
+          run_install: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install from lockfile
+        run: pnpm install --frozen-lockfile
+
+      - name: TypeScript
+        run: pnpm typecheck
+
+      - name: Unit tests
+        run: pnpm test
+
+      - name: Validate public model/WASM manifest (pose-only; 5 entries)
+        run: pnpm validate:models
+
+      - name: Validate G1 assets (29 checks)
+        run: pnpm validate:assets
+
+      - name: Build production bundle
+        run: pnpm build
+
+      - name: Install Chrome for Playwright
+        run: pnpm exec playwright install --with-deps chrome
+
+      - name: E2E (public subset; real-clip tests skip without local Mixkit fixtures)
+        run: >-
+          pnpm exec playwright test
+          tests/e2e/butler.spec.ts
+          tests/e2e/p1.1-video.spec.ts
+          tests/e2e/p1.2-1.4-closed-loop.spec.ts
+          tests/e2e/product-readiness.spec.ts
+          tests/e2e/release-gate.spec.ts
+          --reporter=list
+
+      - name: Validate complete license bundle / SBOM / release exclusions
+        run: node scripts/validate-license-bundle.mjs
+
+      - name: Hygiene scan (secrets / private paths)
+        run: node scripts/release-hygiene-scan.mjs . --out ""
+
+      - name: Show generated SBOM summary
+        run: node -e "const s=require('./docs/release-gate/sbom/asb-release-sbom.cdx.json'); console.log('SBOM', s.bomFormat, s.specVersion, 'components', s.components.length)"

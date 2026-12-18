@@ -1,0 +1,12 @@
+{
+  "name": "esbuild",
+  "version": "0.28.2",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/evanw/esbuild#readme",
+  "author": "",
+  "description": "An extremely fast JavaScript and CSS bundler and minifier.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-032",
+  "note": null
+}

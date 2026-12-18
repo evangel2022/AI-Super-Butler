@@ -1,0 +1,12 @@
+{
+  "name": "lie",
+  "version": "3.3.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/calvinmetcalf/lie#readme",
+  "author": "",
+  "description": "A basic but performant promise implementation",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-045",
+  "note": null
+}

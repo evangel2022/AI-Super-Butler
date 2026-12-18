@@ -1,0 +1,12 @@
+{
+  "name": "require-from-string",
+  "version": "2.0.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/floatdrop/require-from-string#readme",
+  "author": "Vsevolod Strukchinsky",
+  "description": "Require module from string",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-060",
+  "note": null
+}

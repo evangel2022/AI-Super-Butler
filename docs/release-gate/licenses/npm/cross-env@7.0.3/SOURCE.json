@@ -1,0 +1,12 @@
+{
+  "name": "cross-env",
+  "version": "7.0.3",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/kentcdodds/cross-env#readme",
+  "author": "Kent C. Dodds",
+  "description": "Run scripts that set and use environment variables across platforms",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-026",
+  "note": null
+}

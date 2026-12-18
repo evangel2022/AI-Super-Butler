@@ -1,0 +1,12 @@
+{
+  "name": "immediate",
+  "version": "3.0.6",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/calvinmetcalf/immediate#readme",
+  "author": "",
+  "description": "A cross browser microtask library",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-039",
+  "note": null
+}

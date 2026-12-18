@@ -1,0 +1,12 @@
+{
+  "name": "@react-three/drei",
+  "version": "10.7.9",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/drei",
+  "author": "",
+  "description": "useful add-ons for react-three-fiber",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-008",
+  "note": null
+}

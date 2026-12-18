@@ -1,0 +1,12 @@
+{
+  "name": "@types/babel__generator",
+  "version": "7.27.1",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/babel__generator",
+  "author": "",
+  "description": "TypeScript definitions for @babel/generator",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

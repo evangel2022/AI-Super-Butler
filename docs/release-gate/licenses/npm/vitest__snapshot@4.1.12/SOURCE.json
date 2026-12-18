@@ -1,0 +1,12 @@
+{
+  "name": "@vitest/snapshot",
+  "version": "4.1.12",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://vitest.dev/guide/snapshot",
+  "author": "",
+  "description": "Vitest snapshot manager",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-017",
+  "note": null
+}

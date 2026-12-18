@@ -1,0 +1,12 @@
+{
+  "name": "@babel/runtime",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://babel.dev/docs/en/next/babel-runtime",
+  "author": "The Babel Team",
+  "description": "babel's modular runtime helpers",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "json5",
+  "version": "2.2.3",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "http://json5.org/",
+  "author": "Aseem Kishore",
+  "description": "JSON for Humans",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-044",
+  "note": null
+}

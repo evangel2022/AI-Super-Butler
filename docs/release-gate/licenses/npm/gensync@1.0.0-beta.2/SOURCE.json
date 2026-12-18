@@ -1,0 +1,12 @@
+{
+  "name": "gensync",
+  "version": "1.0.0-beta.2",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/loganfsmyth/gensync",
+  "author": "Logan Smyth",
+  "description": "Allows users to use generators in order to write common functions that can be both sync or async.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-037",
+  "note": null
+}

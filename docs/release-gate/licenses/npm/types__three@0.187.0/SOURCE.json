@@ -1,0 +1,12 @@
+{
+  "name": "@types/three",
+  "version": "0.187.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/three",
+  "author": "",
+  "description": "TypeScript definitions for three",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-014",
+  "note": null
+}

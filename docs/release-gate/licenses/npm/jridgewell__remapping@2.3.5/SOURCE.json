@@ -1,0 +1,12 @@
+{
+  "name": "@jridgewell/remapping",
+  "version": "2.3.5",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping",
+  "author": "Justin Ridgewell",
+  "description": "Remap sequential sourcemaps through transformations to point at the original source code",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-005",
+  "note": null
+}

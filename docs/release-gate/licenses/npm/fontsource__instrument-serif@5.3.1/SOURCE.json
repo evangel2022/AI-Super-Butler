@@ -1,0 +1,12 @@
+{
+  "name": "@fontsource/instrument-serif",
+  "version": "5.3.1",
+  "license": "OFL-1.1",
+  "scope": "production",
+  "homepage": "https://fontsource.org/fonts/instrument-serif",
+  "author": "Google Inc.",
+  "description": "Self-host the Instrument Serif font in a neatly bundled NPM package.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-092",
+  "note": null
+}

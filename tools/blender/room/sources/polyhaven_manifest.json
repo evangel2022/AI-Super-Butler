@@ -1,0 +1,371 @@
+{
+  "license": "CC0 1.0 Universal (https://polyhaven.com/license)",
+  "license_url": "https://polyhaven.com/license",
+  "source_site": "https://polyhaven.com",
+  "downloaded_utc": "2026-12-18T04:18:01Z",
+  "textures": {
+    "herringbone_parquet": {
+      "name": "Herringbone Parquet",
+      "authors": {
+        "Jenelle van Heerden": "Processing",
+        "Sergej Majboroda": "Photography"
+      },
+      "author_string": "Jenelle van Heerden (Processing); Sergej Majboroda (Photography)",
+      "url": "https://polyhaven.com/a/herringbone_parquet",
+      "dimensions_mm": [
+        3400.0000953674316,
+        3400.0000953674316
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/herringbone_parquet/herringbone_parquet_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_parquet/herringbone_parquet_diff_2k.jpg",
+          "size_bytes": 3482793,
+          "md5": "db8d7a22c17c38b62e536839f52ba037",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/herringbone_parquet/herringbone_parquet_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_parquet/herringbone_parquet_nor_gl_2k.jpg",
+          "size_bytes": 1854683,
+          "md5": "644ab77a483d74d0d1e8db9f9650566d",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/herringbone_parquet/herringbone_parquet_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_parquet/herringbone_parquet_rough_2k.jpg",
+          "size_bytes": 2285252,
+          "md5": "0662da93037a89dc2341dfa66602ce31",
+          "downloaded_now": false
+        },
+        "AO": {
+          "file": "tools/blender/room/sources/herringbone_parquet/herringbone_parquet_ao_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_parquet/herringbone_parquet_ao_2k.jpg",
+          "size_bytes": 1658932,
+          "md5": "2fa7ccfd135cc6b885a41e23c597e37f",
+          "downloaded_now": false
+        }
+      }
+    },
+    "walnut_veneer": {
+      "name": "Walnut Veneer",
+      "authors": {
+        "Jenelle van Heerden": "All"
+      },
+      "author_string": "Jenelle van Heerden (All)",
+      "url": "https://polyhaven.com/a/walnut_veneer",
+      "dimensions_mm": [
+        1799.9999523162842,
+        1799.9999523162842
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/walnut_veneer/walnut_veneer_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/walnut_veneer/walnut_veneer_diff_2k.jpg",
+          "size_bytes": 2060618,
+          "md5": "48000eac719ccbae27319f942ab5bf2c",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/walnut_veneer/walnut_veneer_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/walnut_veneer/walnut_veneer_nor_gl_2k.jpg",
+          "size_bytes": 1891517,
+          "md5": "987a6cf092f9ab65705416dda264b0ff",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/walnut_veneer/walnut_veneer_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/walnut_veneer/walnut_veneer_rough_2k.jpg",
+          "size_bytes": 2426374,
+          "md5": "cff9cdcca482f6c71d7ecf49b3789f9e",
+          "downloaded_now": false
+        }
+      }
+    },
+    "beige_wall_001": {
+      "name": "Beige Wall 001",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "author_string": "Dimitrios Savva (Photography); Rico Cilliers (Processing)",
+      "url": "https://polyhaven.com/a/beige_wall_001",
+      "dimensions_mm": [
+        3000,
+        3000.000238418579
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/beige_wall_001/beige_wall_001_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/beige_wall_001/beige_wall_001_diff_2k.jpg",
+          "size_bytes": 235868,
+          "md5": "c927ac1136767f1df758ae064f50a2d1",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/beige_wall_001/beige_wall_001_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/beige_wall_001/beige_wall_001_nor_gl_2k.jpg",
+          "size_bytes": 815507,
+          "md5": "127b2f5f2f8c2e57b1f08b263c0690bd",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/beige_wall_001/beige_wall_001_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/beige_wall_001/beige_wall_001_rough_2k.jpg",
+          "size_bytes": 656368,
+          "md5": "6c2a7eb786d436459c231e9d230fb3cc",
+          "downloaded_now": false
+        }
+      }
+    },
+    "curly_teddy_natural": {
+      "name": "Curly Teddy Natural",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "author_string": "colormass (Photography); Rico Cilliers (Processing)",
+      "url": "https://polyhaven.com/a/curly_teddy_natural",
+      "dimensions_mm": [
+        335.804452696631,
+        330.90004324913025
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/curly_teddy_natural/curly_teddy_natural_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/curly_teddy_natural/curly_teddy_natural_diff_2k.jpg",
+          "size_bytes": 2266933,
+          "md5": "e773ba1903e343cdd9d95db0de063d4a",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/curly_teddy_natural/curly_teddy_natural_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/curly_teddy_natural/curly_teddy_natural_nor_gl_2k.jpg",
+          "size_bytes": 1952612,
+          "md5": "180a2c7e6b0253474657e735ca66a532",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/curly_teddy_natural/curly_teddy_natural_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/curly_teddy_natural/curly_teddy_natural_rough_2k.jpg",
+          "size_bytes": 2896347,
+          "md5": "2b7ca2ac8c003d66ceb89a66cfd4ec17",
+          "downloaded_now": false
+        }
+      }
+    },
+    "rough_linen": {
+      "name": "Rough Linen",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "author_string": "colormass (Photography); Rico Cilliers (Processing)",
+      "url": "https://polyhaven.com/a/rough_linen",
+      "dimensions_mm": [
+        270.7081392676629,
+        271.29998803138733
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/rough_linen/rough_linen_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
+          "size_bytes": 3607181,
+          "md5": "1287d4d1183c511e4adc55b8d006d763",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/rough_linen/rough_linen_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_nor_gl_2k.jpg",
+          "size_bytes": 3849356,
+          "md5": "facad45539d3011e197bd87562ba1679",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/rough_linen/rough_linen_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_rough_2k.jpg",
+          "size_bytes": 4655974,
+          "md5": "fb70674c782d6bead54c8baaae2b77db",
+          "downloaded_now": false
+        }
+      }
+    },
+    "hessian_380": {
+      "name": "Hessian 380",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "author_string": "colormass (Photography); Rico Cilliers (Processing)",
+      "url": "https://polyhaven.com/a/hessian_380",
+      "dimensions_mm": [
+        273.86577004511844,
+        273.79998564720154
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/hessian_380/hessian_380_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_diff_2k.jpg",
+          "size_bytes": 3680469,
+          "md5": "4d5384ae026bfbe4aafe22c164e79e7a",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/hessian_380/hessian_380_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_nor_gl_2k.jpg",
+          "size_bytes": 3932047,
+          "md5": "e5bfe82c3ce5d2e8b651aba74af7747f",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/hessian_380/hessian_380_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_rough_2k.jpg",
+          "size_bytes": 3956545,
+          "md5": "3dcc6f5124a9771b8a898e53c958ea2c",
+          "downloaded_now": false
+        }
+      }
+    },
+    "fabric_leather_01": {
+      "name": "Fabric Leather 01",
+      "authors": {
+        "Rob Tuytel": "All"
+      },
+      "author_string": "Rob Tuytel (All)",
+      "url": "https://polyhaven.com/a/fabric_leather_01",
+      "dimensions_mm": [
+        400.0000059604645,
+        400.00003576278687
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/fabric_leather_01/fabric_leather_01_diffuse_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_diff_2k.jpg",
+          "size_bytes": 2467670,
+          "md5": "f9c0c71ebadf92071d5779257c12d73a",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/fabric_leather_01/fabric_leather_01_nor_gl_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_nor_gl_2k.jpg",
+          "size_bytes": 2764483,
+          "md5": "cd8a6ea40e5e732e30e8d004ea62ffba",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/fabric_leather_01/fabric_leather_01_rough_2k.jpg",
+          "resolution": "2k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fabric_leather_01/fabric_leather_01_rough_2k.jpg",
+          "size_bytes": 2621259,
+          "md5": "6166d7bbd6a96f99a3bc528cfa518506",
+          "downloaded_now": false
+        }
+      }
+    },
+    "waffle_pique_cotton": {
+      "name": "Waffle Pique Cotton",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "author_string": "colormass (Photography); Rico Cilliers (Processing)",
+      "url": "https://polyhaven.com/a/waffle_pique_cotton",
+      "dimensions_mm": [
+        280.787176718274,
+        276.8000066280365
+      ],
+      "license": "CC0 1.0 Universal",
+      "maps": {
+        "Diffuse": {
+          "file": "tools/blender/room/sources/waffle_pique_cotton/waffle_pique_cotton_diffuse_1k.jpg",
+          "resolution": "1k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_diff_1k.jpg",
+          "size_bytes": 764042,
+          "md5": "35504804fc3859dd00cae542c59b0f72",
+          "downloaded_now": false
+        },
+        "nor_gl": {
+          "file": "tools/blender/room/sources/waffle_pique_cotton/waffle_pique_cotton_nor_gl_1k.jpg",
+          "resolution": "1k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_nor_gl_1k.jpg",
+          "size_bytes": 946129,
+          "md5": "d6a9868cbcdf85a3c45881a88a489934",
+          "downloaded_now": false
+        },
+        "Rough": {
+          "file": "tools/blender/room/sources/waffle_pique_cotton/waffle_pique_cotton_rough_1k.jpg",
+          "resolution": "1k",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_rough_1k.jpg",
+          "size_bytes": 864544,
+          "md5": "a7724b64eb4f63603624463d7a27b980",
+          "downloaded_now": false
+        }
+      }
+    }
+  },
+  "hdris": {
+    "day": {
+      "asset_id": "garden_nook",
+      "name": "Garden Nook",
+      "authors": {
+        "Dimitrios Savva": "Photography",
+        "Jarod Guest": "Processing"
+      },
+      "author_string": "Dimitrios Savva (Photography); Jarod Guest (Processing)",
+      "url": "https://polyhaven.com/a/garden_nook",
+      "license": "CC0 1.0 Universal",
+      "resolution": "2048 x 1024 (2K HDR)",
+      "file": "public/assets/hdri/day.hdr",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/garden_nook_2k.hdr",
+      "size_bytes": 7279910,
+      "md5": "99142053fd20c3fdba96cbde5cdafe11",
+      "downloaded_now": false
+    },
+    "night": {
+      "asset_id": "rogland_clear_night",
+      "name": "Rogland Clear Night",
+      "authors": {
+        "Greg Zaal": "All"
+      },
+      "author_string": "Greg Zaal (All)",
+      "url": "https://polyhaven.com/a/rogland_clear_night",
+      "license": "CC0 1.0 Universal",
+      "resolution": "2048 x 1024 (2K HDR)",
+      "file": "public/assets/hdri/night.hdr",
+      "source_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rogland_clear_night_2k.hdr",
+      "size_bytes": 6838156,
+      "md5": "bd652268098521c5fd23e9fd1a4368b0",
+      "downloaded_now": false,
+      "note": "Runtime lead swapped the night HDRI to rogland_clear_night (2026-12-18) for a darker, starrier window view; fetch_assets.py synchronized to this asset.",
+      "_replaced_by_lead": "qwantani_moonrise_puresky -> rogland_clear_night"
+    }
+  }
+}

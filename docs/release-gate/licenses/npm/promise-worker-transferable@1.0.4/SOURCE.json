@@ -1,0 +1,12 @@
+{
+  "name": "promise-worker-transferable",
+  "version": "1.0.4",
+  "license": "Apache-2.0",
+  "scope": "production",
+  "homepage": "https://github.com/terikon/promise-worker-transferable#readme",
+  "author": "Roman Viskin",
+  "description": "Communicate with a Web Worker using Promises, allowing transferList",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-089",
+  "note": null
+}

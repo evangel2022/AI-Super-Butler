@@ -1,0 +1,12 @@
+{
+  "name": "three",
+  "version": "0.187.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://threejs.org/",
+  "author": "mrdoob",
+  "description": "JavaScript 3D library",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-067",
+  "note": null
+}

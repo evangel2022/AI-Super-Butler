@@ -1,0 +1,12 @@
+{
+  "name": "scheduler",
+  "version": "0.28.0",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://react.dev/",
+  "author": "",
+  "description": "Cooperative scheduler for the browser environment.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-058",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@babel/helper-string-parser",
+  "version": "7.29.20",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://babel.dev/docs/en/next/babel-helper-string-parser",
+  "author": "The Babel Team",
+  "description": "A utility package to parse strings",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-001",
+  "note": null
+}

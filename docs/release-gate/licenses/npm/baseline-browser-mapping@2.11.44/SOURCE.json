@@ -1,0 +1,12 @@
+{
+  "name": "baseline-browser-mapping",
+  "version": "2.11.44",
+  "license": "Apache-2.0",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/web-platform-dx/baseline-browser-mapping#readme",
+  "author": "",
+  "description": "A library for obtaining browser versions with their maximum supported Baseline feature set and Widely Available status.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-086",
+  "note": null
+}

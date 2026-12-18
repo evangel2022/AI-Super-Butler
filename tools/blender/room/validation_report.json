@@ -1,0 +1,878 @@
+{
+  "file": "public/assets/room/living-room.glb",
+  "bytes": 34567188,
+  "megabytes": 34.57,
+  "sha256": "359274100b2cedf9022f62cb0e7c681dfb30eacf9d8e643d5bf8ca4137eedc7f",
+  "checks": [
+    {
+      "name": "GLB magic & version 2",
+      "ok": true,
+      "detail": "b'glTF' v2"
+    },
+    {
+      "name": "GLB length matches file size",
+      "ok": true,
+      "detail": "34567188 == 34567188"
+    },
+    {
+      "name": "no external buffer URIs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no external image URIs (all embedded)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no animations",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "no cameras",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no lights extension",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no Draco compression",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no skins",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "required interaction nodes present",
+      "ok": true,
+      "detail": "all 8 present"
+    },
+    {
+      "name": "no default/temp node names",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "all nodes follow naming categories",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "required materials present",
+      "ok": true,
+      "detail": "all present"
+    },
+    {
+      "name": "M_MainLightGlow has non-zero emissiveFactor",
+      "ok": true,
+      "detail": "[1, 0.6938717365264893, 0.38132601976394653]"
+    },
+    {
+      "name": "M_FloorLampGlow has non-zero emissiveFactor",
+      "ok": true,
+      "detail": "[0.800000011920929, 0.5493482671580949, 0.31325798501458735]"
+    },
+    {
+      "name": "M_TV_Screen ships off (no emission)",
+      "ok": true,
+      "detail": "[0, 0, 0]"
+    },
+    {
+      "name": "M_WindowGlass uses alphaMode BLEND",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "M_Sheer_Linen uses alphaMode BLEND",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "M_Sheer_Linen doubleSided",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Device_CeilingLight node translation ≈ [-0.65, 2.42, -0.85]",
+      "ok": true,
+      "detail": "[-0.65, 2.42, -0.85]"
+    },
+    {
+      "name": "Device_FloorLamp node translation ≈ [-2.78, 1.58, 0.42]",
+      "ok": true,
+      "detail": "[-2.78, 1.58, 0.42]"
+    },
+    {
+      "name": "Device_AC node translation ≈ [0.95, 2.64, -3.34]",
+      "ok": true,
+      "detail": "[0.95, 2.64, -3.34]"
+    },
+    {
+      "name": "Curtain_Left node translation ≈ [-3.6, 3.06, -3.16]",
+      "ok": true,
+      "detail": "[-3.6, 3.06, -3.16]"
+    },
+    {
+      "name": "Curtain_Right node translation ≈ [-3.6, 3.06, 0.88]",
+      "ok": true,
+      "detail": "[-3.6, 3.06, 0.88]"
+    },
+    {
+      "name": "Curtain_Left has identity rotation & scale (pivot-safe)",
+      "ok": true,
+      "detail": "{'rotation': [0, 0, 0, 1], 'scale': [1, 1, 1]}"
+    },
+    {
+      "name": "Curtain_Right has identity rotation & scale (pivot-safe)",
+      "ok": true,
+      "detail": "{'rotation': [0, 0, 0, 1], 'scale': [1, 1, 1]}"
+    },
+    {
+      "name": "Curtain_Left local extents: Z≈2.04 m, Y≈3.02 m, pivot at top",
+      "ok": true,
+      "detail": "{'local_min': [-0.114, -3.02, -0.015], 'local_max': [0.084, 0.0, 2.044], 'local_Z': 2.059, 'local_Y': 3.02}"
+    },
+    {
+      "name": "Curtain_Left closed world span Z≈[-3.16, -1.12], bottom Y≈0.04",
+      "ok": true,
+      "detail": "{'world_min': [-3.714, 0.04, -3.175], 'world_max': [-3.516, 3.06, -1.116]}"
+    },
+    {
+      "name": "Curtain_Right local extents: Z≈2.04 m, Y≈3.02 m, pivot at top",
+      "ok": true,
+      "detail": "{'local_min': [-0.112, -3.02, -2.043], 'local_max': [0.081, 0.0, 0.014], 'local_Z': 2.058, 'local_Y': 3.02}"
+    },
+    {
+      "name": "Curtain_Right closed world span Z≈[-1.16, 0.88], bottom Y≈0.04",
+      "ok": true,
+      "detail": "{'world_min': [-3.712, 0.04, -1.163], 'world_max': [-3.519, 3.06, 0.894]}"
+    },
+    {
+      "name": "Device_TV_Screen uses only M_TV_Screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "TV screen size ≈1.72 × 0.97, centre (-0.55,1.66,-3.225)",
+      "ok": true,
+      "detail": "{'min': [-1.41, 1.175, -3.225], 'max': [0.31, 2.145, -3.225]}"
+    },
+    {
+      "name": "TV screen UV spans exactly 0..1",
+      "ok": true,
+      "detail": "{'u': [0.0, 1.0], 'v': [0.0, 1.0]}"
+    },
+    {
+      "name": "TV screen normals face +Z",
+      "ok": true,
+      "detail": "1.0"
+    },
+    {
+      "name": "Device_AC on TV wall, centre ≈(0.95,2.64,-3.34), size ≈1.05×0.30×0.22",
+      "ok": true,
+      "detail": "{'center': [0.95, 2.64, -3.327], 'size': [1.05, 0.3, 0.245], 'bbox': [[0.425, 2.49, -3.45], [1.475, 2.79, -3.204]]}"
+    },
+    {
+      "name": "Device_AC front faces +Z (front face z≈-3.20, vents proud of body)",
+      "ok": true,
+      "detail": "front z=-3.204"
+    },
+    {
+      "name": "old right-wall AC removed (no mesh at x≈3.7,y≈2.62,z≈-1.55)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all key furniture / decor / plant / art objects present",
+      "ok": true,
+      "detail": "all present"
+    },
+    {
+      "name": "triangle count within 150k–600k",
+      "ok": true,
+      "detail": "212,684"
+    },
+    {
+      "name": "GLB size within 15–60 MB",
+      "ok": true,
+      "detail": "34.57 MB"
+    },
+    {
+      "name": "all materials referenced are valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all images embedded & used",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "overall bounds cover room + vestibule",
+      "ok": true,
+      "detail": "{'min_three': [-4.99, -0.06, -3.58], 'max_three': [4.06, 3.34, 4.0]}"
+    }
+  ],
+  "nodes": 126,
+  "meshes": 123,
+  "mesh_nodes": 123,
+  "materials": 56,
+  "material_names": [
+    "M_WoodFloor_OakHerringbone",
+    "M_Wall_Plaster_Ivory",
+    "M_Metal_Black",
+    "M_CoveGlow_Warm",
+    "M_Skirting_WarmWhite",
+    "M_WindowGlass",
+    "M_Stone_Travertine",
+    "M_Metal_DarkBronze",
+    "M_Wood_Walnut",
+    "M_SlatBacking_Felt",
+    "M_Metal_Brass",
+    "M_Fabric_LinenOatmeal",
+    "M_Sheer_Linen",
+    "M_TV_Screen",
+    "M_TV_Frame_Graphite",
+    "M_TV_Body",
+    "M_AC_LED",
+    "M_AC_Body",
+    "M_AC_Vent",
+    "M_Metal_BrassBrushed",
+    "M_MainLightGlow",
+    "M_FloorLampGlow",
+    "M_EntryGlow_Warm",
+    "M_Art_QuietArch",
+    "M_Fabric_BoucleCream",
+    "M_Leather_Cognac",
+    "M_Art_Solstice",
+    "M_Rug_WoolOatmeal",
+    "M_Rug_FringeYarn",
+    "M_Fabric_Kilim",
+    "M_Fabric_LinenOlive",
+    "M_Fabric_LinenRust",
+    "M_Fabric_WaffleTerracotta",
+    "M_BookPages",
+    "M_BookCloth_Charcoal",
+    "M_Book_QuietForm",
+    "M_BookCloth_Rust",
+    "M_Book_Terra",
+    "M_BookCloth_Olive",
+    "M_Book_Materia",
+    "M_Ceramic_Cream",
+    "M_CandleWax",
+    "M_CandleWick",
+    "M_Ceramic_Rust",
+    "M_Ceramic_Olive",
+    "M_DiffuserGlass",
+    "M_ReedStick",
+    "M_SpeakerFabric",
+    "M_DriedStem",
+    "M_EucalyptusLeaf",
+    "M_OliveLeaf",
+    "M_OliveFruit",
+    "M_Soil",
+    "M_Pebble",
+    "M_Leaf_FiddleFig",
+    "M_Bark_FiddleFig"
+  ],
+  "images": 47,
+  "textures": 57,
+  "triangles": 212684,
+  "vertices": 162093,
+  "primitives": 153,
+  "animations": 0,
+  "cameras": 0,
+  "lights": 0,
+  "skins": 0,
+  "extensions_used": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_emissive_strength"
+  ],
+  "bounds_three": {
+    "min": [
+      -4.99,
+      -0.06,
+      -3.58
+    ],
+    "max": [
+      4.06,
+      3.34,
+      4.0
+    ]
+  },
+  "curtains": {
+    "Curtain_Left": {
+      "pivot_three": [
+        -3.6,
+        3.06,
+        -3.16
+      ],
+      "local_bbox": [
+        [
+          -0.114,
+          -3.02,
+          -0.015
+        ],
+        [
+          0.084,
+          0.0,
+          2.044
+        ]
+      ]
+    },
+    "Curtain_Right": {
+      "pivot_three": [
+        -3.6,
+        3.06,
+        0.88
+      ],
+      "local_bbox": [
+        [
+          -0.112,
+          -3.02,
+          -2.043
+        ],
+        [
+          0.081,
+          0.0,
+          0.014
+        ]
+      ]
+    }
+  },
+  "ac_bbox_three": {
+    "min": [
+      0.425,
+      2.49,
+      -3.45
+    ],
+    "max": [
+      1.475,
+      2.79,
+      -3.204
+    ]
+  },
+  "image_audit": [
+    {
+      "name": "wood_floor_normal",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 493252
+    },
+    {
+      "name": "wood_floor_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1432324
+    },
+    {
+      "name": "wood_floor_rough",
+      "mime": "image/png",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1536052,
+      "orm_channel_means": [
+        255.0,
+        96.8,
+        255.0
+      ]
+    },
+    {
+      "name": "wall_plaster_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 187007
+    },
+    {
+      "name": "wall_plaster_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 661553
+    },
+    {
+      "name": "wall_plaster_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 159782,
+      "orm_channel_means": [
+        255.0,
+        226.7,
+        255.0
+      ]
+    },
+    {
+      "name": "travertine_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 948692
+    },
+    {
+      "name": "travertine_diffuse",
+      "mime": "image/jpeg",
+      "width": 1536,
+      "height": 1536,
+      "bytes": 390687
+    },
+    {
+      "name": "travertine_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 413354,
+      "orm_channel_means": [
+        255.0,
+        129.5,
+        255.0
+      ]
+    },
+    {
+      "name": "walnut_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 155404
+    },
+    {
+      "name": "walnut_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 706542
+    },
+    {
+      "name": "walnut_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 622642,
+      "orm_channel_means": [
+        255.0,
+        129.7,
+        255.0
+      ]
+    },
+    {
+      "name": "linen_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 502549
+    },
+    {
+      "name": "linen_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1326904
+    },
+    {
+      "name": "linen_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 968660,
+      "orm_channel_means": [
+        255.0,
+        231.9,
+        255.0
+      ]
+    },
+    {
+      "name": "ac_display",
+      "mime": "image/jpeg",
+      "width": 512,
+      "height": 128,
+      "bytes": 9528
+    },
+    {
+      "name": "art_entry_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 77716
+    },
+    {
+      "name": "art_entry_diffuse",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 1000,
+      "bytes": 193909
+    },
+    {
+      "name": "boucle_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 277078
+    },
+    {
+      "name": "boucle_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 669544
+    },
+    {
+      "name": "boucle_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 761815,
+      "orm_channel_means": [
+        255.0,
+        231.1,
+        255.0
+      ]
+    },
+    {
+      "name": "leather_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 386312
+    },
+    {
+      "name": "leather_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 2247169
+    },
+    {
+      "name": "leather_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 1153333,
+      "orm_channel_means": [
+        255.0,
+        116.8,
+        255.0
+      ]
+    },
+    {
+      "name": "art_main_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 112218
+    },
+    {
+      "name": "art_main_diffuse",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 1488,
+      "bytes": 391829
+    },
+    {
+      "name": "rug_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 720704
+    },
+    {
+      "name": "rug_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1565634
+    },
+    {
+      "name": "rug_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 708397,
+      "orm_channel_means": [
+        255.0,
+        240.2,
+        255.0
+      ]
+    },
+    {
+      "name": "woven_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 600334
+    },
+    {
+      "name": "kilim_diffuse",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 258264
+    },
+    {
+      "name": "woven_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 762838,
+      "orm_channel_means": [
+        255.0,
+        238.8,
+        255.0
+      ]
+    },
+    {
+      "name": "linen_olive_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1002926
+    },
+    {
+      "name": "linen_rust_diffuse",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 1183887
+    },
+    {
+      "name": "waffle_normal",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 427932
+    },
+    {
+      "name": "waffle_diffuse",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 200321
+    },
+    {
+      "name": "waffle_rough",
+      "mime": "image/png",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 681749,
+      "orm_channel_means": [
+        255.0,
+        230.7,
+        255.0
+      ]
+    },
+    {
+      "name": "book_quietform",
+      "mime": "image/jpeg",
+      "width": 720,
+      "height": 960,
+      "bytes": 133779
+    },
+    {
+      "name": "book_terra",
+      "mime": "image/jpeg",
+      "width": 720,
+      "height": 960,
+      "bytes": 203784
+    },
+    {
+      "name": "book_materia",
+      "mime": "image/jpeg",
+      "width": 720,
+      "height": 960,
+      "bytes": 225221
+    },
+    {
+      "name": "ceramic_cream_diffuse",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 183604
+    },
+    {
+      "name": "ceramic_rust_diffuse",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 128340
+    },
+    {
+      "name": "ceramic_olive_diffuse",
+      "mime": "image/jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 103449
+    },
+    {
+      "name": "leaf_diffuse",
+      "mime": "image/jpeg",
+      "width": 512,
+      "height": 1024,
+      "bytes": 56340
+    },
+    {
+      "name": "bark_normal",
+      "mime": "image/jpeg",
+      "width": 512,
+      "height": 512,
+      "bytes": 40550
+    },
+    {
+      "name": "bark_diffuse",
+      "mime": "image/jpeg",
+      "width": 512,
+      "height": 512,
+      "bytes": 41898
+    },
+    {
+      "name": "bark_rough",
+      "mime": "image/png",
+      "width": 256,
+      "height": 256,
+      "bytes": 1428,
+      "orm_channel_means": [
+        255.0,
+        209.0,
+        255.0
+      ]
+    }
+  ],
+  "node_names": [
+    "Architecture_Floor",
+    "Architecture_EntryFloor",
+    "Architecture_Ceiling",
+    "Architecture_Ceiling_CoveSlot",
+    "Architecture_Ceiling_CoveGlow",
+    "Architecture_Wall_TV",
+    "Architecture_Wall_Right",
+    "Architecture_Wall_Window",
+    "Architecture_Skirting",
+    "Architecture_Window_Frame",
+    "Window_Glass",
+    "Architecture_Window_Sill",
+    "Fixture_Curtain_Track",
+    "Architecture_Door_Casing",
+    "Architecture_Door_Threshold",
+    "Architecture_Entry_Walls",
+    "Architecture_Entry_Ceiling",
+    "Architecture_Entry_Skirting",
+    "Architecture_TV_SlatBacking",
+    "Architecture_TV_SlatWall",
+    "Architecture_TV_BrassTrim",
+    "Architecture_TV_PanelReturn",
+    "Curtain_Left",
+    "Curtain_Right",
+    "Sheer_Curtain",
+    "Device_TV_Screen",
+    "Fixture_TV_Bezel",
+    "Fixture_TV_Body",
+    "Fixture_TV_Standby",
+    "Fixture_AC_Body",
+    "Fixture_AC_FrontPanel",
+    "Fixture_AC_LED",
+    "Fixture_AC_LEDBezel",
+    "Fixture_AC_Louver_0",
+    "Fixture_AC_Louver_1",
+    "Fixture_AC_Louver_2",
+    "Fixture_AC_Louver_3",
+    "Fixture_AC_Mark",
+    "Fixture_AC_Vent",
+    "Device_AC",
+    "Fixture_Chandelier_ArmA",
+    "Fixture_Chandelier_ArmB",
+    "Fixture_Chandelier_ArmC",
+    "Fixture_Chandelier_Canopy",
+    "Fixture_Chandelier_CollarA",
+    "Fixture_Chandelier_CollarB",
+    "Fixture_Chandelier_CollarC",
+    "Fixture_Chandelier_DropA",
+    "Fixture_Chandelier_DropB",
+    "Fixture_Chandelier_DropC",
+    "Fixture_Chandelier_FinialA",
+    "Fixture_Chandelier_FinialB",
+    "Fixture_Chandelier_FinialC",
+    "Fixture_Chandelier_GlobeA",
+    "Fixture_Chandelier_GlobeB",
+    "Fixture_Chandelier_GlobeC",
+    "Fixture_Chandelier_Hub",
+    "Fixture_Chandelier_HubCap",
+    "Fixture_Chandelier_KnuckleA",
+    "Fixture_Chandelier_Stem",
+    "Device_CeilingLight",
+    "Fixture_FloorLamp_Base",
+    "Fixture_FloorLamp_BaseRing",
+    "Fixture_FloorLamp_Bulb",
+    "Fixture_FloorLamp_Collar_120",
+    "Fixture_FloorLamp_Collar_55",
+    "Fixture_FloorLamp_Dimmer",
+    "Fixture_FloorLamp_Finial",
+    "Fixture_FloorLamp_Rim_1427",
+    "Fixture_FloorLamp_Rim_1738",
+    "Fixture_FloorLamp_Shade",
+    "Fixture_FloorLamp_Stem",
+    "Fixture_FloorLamp_TopStem",
+    "Device_FloorLamp",
+    "Fixture_EntrySconce",
+    "Decor_Art_Entry_Frame",
+    "Decor_Art_Entry",
+    "Furniture_Sofa",
+    "Furniture_Sofa_Legs_Walnut",
+    "Furniture_Sofa_Legs_Brass",
+    "Furniture_CoffeeTable_Top",
+    "Furniture_CoffeeTable_Base",
+    "Furniture_Armchair_Leather",
+    "Furniture_Armchair_Legs",
+    "Furniture_TVConsole_Body",
+    "Furniture_TVConsole_Top",
+    "Furniture_TVConsole_Reeded",
+    "Furniture_TVConsole_Pulls",
+    "Fixture_TVConsole_LED",
+    "Furniture_SideTable_Top",
+    "Furniture_SideTable_Base",
+    "Decor_Art_Main_Frame",
+    "Decor_Art_Main_BrassSlip",
+    "Decor_Art_Main",
+    "Decor_Rug",
+    "Decor_Rug_Fringe",
+    "Decor_Pillow_1_Kilim",
+    "Decor_Pillow_2_Olive",
+    "Decor_Pillow_3_Rust",
+    "Decor_Pillow_4_Cognac",
+    "Decor_Pillow_5_Waffle",
+    "Decor_Throw",
+    "Decor_Book_Coffee_1",
+    "Decor_Book_Coffee_2",
+    "Decor_Book_Console_1",
+    "Decor_Book_Console_2",
+    "Decor_Book_SideTable",
+    "Decor_Vase_CoffeeBud",
+    "Decor_Tray",
+    "Decor_Candles",
+    "Decor_Bowl_Coffee",
+    "Decor_Bowl_Orbs",
+    "Decor_Vase_ConsoleTall",
+    "Decor_Vase_ConsoleCream",
+    "Decor_Bowl_Console",
+    "Decor_Sculpture_Stack",
+    "Decor_Diffuser",
+    "Decor_Speaker",
+    "Decor_Cup_Saucer",
+    "Decor_Eucalyptus_Coffee",
+    "Decor_Eucalyptus_Console",
+    "Decor_OliveBranches_Console",
+    "Plant_FiddleLeafFig_Pot",
+    "Plant_FiddleLeafFig_Soil",
+    "Plant_FiddleLeafFig_Leaves",
+    "Plant_FiddleLeafFig_Trunk"
+  ],
+  "all_checks_passed": true,
+  "hard_failures": []
+}

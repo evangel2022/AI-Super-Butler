@@ -1,0 +1,12 @@
+{
+  "name": "its-fine",
+  "version": "2.1.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/its-fine",
+  "author": "Cody Bennett",
+  "description": "A collection of escape hatches for React.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-041",
+  "note": null
+}

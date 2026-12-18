@@ -1,0 +1,12 @@
+{
+  "name": "meshoptimizer",
+  "version": "1.1.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/zeux/meshoptimizer",
+  "author": "Arseny Kapoulkine",
+  "description": "Mesh optimization library that makes meshes smaller and faster to render",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-049",
+  "note": null
+}

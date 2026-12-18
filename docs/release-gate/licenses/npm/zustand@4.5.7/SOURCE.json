@@ -1,0 +1,12 @@
+{
+  "name": "zustand",
+  "version": "4.5.7",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/zustand",
+  "author": "Paul Henschel",
+  "description": "🐻 Bear necessities for state management in React",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-082",
+  "note": null
+}

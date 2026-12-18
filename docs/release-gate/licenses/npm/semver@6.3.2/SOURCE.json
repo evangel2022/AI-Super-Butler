@@ -1,0 +1,12 @@
+{
+  "name": "semver",
+  "version": "6.3.2",
+  "license": "ISC",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/npm/node-semver#readme",
+  "author": "GitHub Inc.",
+  "description": "The semantic version parser used by npm.",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-095",
+  "note": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "source-map-js",
+  "version": "1.3.0",
+  "license": "BSD-3-Clause",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/7rulnik/source-map-js",
+  "author": "Valentin 7rulnik Semirulnik",
+  "description": "Generates and consumes source maps",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-100",
+  "note": null
+}

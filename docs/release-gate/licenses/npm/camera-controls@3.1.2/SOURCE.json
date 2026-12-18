@@ -1,0 +1,12 @@
+{
+  "name": "camera-controls",
+  "version": "3.1.2",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/yomotsu/camera-controls#readme",
+  "author": "Yomotsu",
+  "description": null,
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-023",
+  "note": null
+}

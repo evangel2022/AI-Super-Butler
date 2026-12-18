@@ -1,0 +1,12 @@
+{
+  "name": "buffer",
+  "version": "6.0.3",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/feross/buffer",
+  "author": "Feross Aboukhadijeh",
+  "description": "Node.js Buffer API, for the browser",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-022",
+  "note": null
+}

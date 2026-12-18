@@ -1,0 +1,12 @@
+{
+  "name": "three-stdlib",
+  "version": "2.36.1",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/three-stdlib",
+  "author": "Paul Henschel",
+  "description": "stand-alone library of threejs examples",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-069",
+  "note": null
+}

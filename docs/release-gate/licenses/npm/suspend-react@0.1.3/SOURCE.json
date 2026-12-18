@@ -1,0 +1,12 @@
+{
+  "name": "suspend-react",
+  "version": "0.1.3",
+  "license": "MIT",
+  "scope": "production",
+  "homepage": "https://github.com/pmndrs/suspend-react#readme",
+  "author": "Paul Henschel",
+  "description": "Integrate React Suspense into your apps",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-066",
+  "note": null
+}

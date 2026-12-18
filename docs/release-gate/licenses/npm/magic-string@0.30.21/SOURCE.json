@@ -1,0 +1,12 @@
+{
+  "name": "magic-string",
+  "version": "0.30.21",
+  "license": "MIT",
+  "scope": "development/transitive-non-prod",
+  "homepage": "https://github.com/Rich-Harris/magic-string#readme",
+  "author": "Rich Harris",
+  "description": "Modify strings, generate sourcemaps",
+  "licenseFileSource": "installed-package",
+  "licenseTextId": "L-047",
+  "note": null
+}
